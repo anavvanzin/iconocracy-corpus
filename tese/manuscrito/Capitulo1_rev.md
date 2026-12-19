@@ -92,11 +92,13 @@ Esse mecanismo persiste para além do período moderno. Quando, nos séculos XIX
 
 ### 1.5 Proposição: o Contrato Sexual Visual
 
-Chegamos ao ponto em que os percursos de Pateman e de Goodrich se cruzam, num cruzamento que nenhum dos dois percorreu.
+Esta tese aproxima a crítica do contrato sexual e a investigação da autoridade visual do Direito para formular um problema comum: em que condições a presença de personificações femininas pode coexistir com restrições à participação das mulheres nas instituições?
 
-Pateman demonstrou que o contrato social pressupõe um contrato sexual: a subordinação das mulheres como condição da fraternidade entre homens. Mas Pateman analisou o contrato como texto — jurídico, filosófico, institucional. Goodrich demonstrou que o Direito opera como sistema de imagens: a autoridade é fabricada visualmente, e o *ius imaginum* é constitutivo de poder. Mas Goodrich analisou as imagens sem examinar o gênero que as estrutura.
+A aproximação não identifica de antemão dois mecanismos como uma única operação. Ela permite interrogar as relações entre representação, posições jurídicas e práticas institucionais, sem presumir que esses planos coincidam nem que um constitua prova dos outros.
 
-O conceito de **Contrato Sexual Visual**, proposto por esta tese, ocupa a interseção que nenhum dos dois autores alcançou. Ele designa uma configuração em que o contrato sexual, tal como Pateman o descreveu, não opera apenas no plano jurídico-político, pela exclusão formal, mas é *visualmente performado* pela inclusão alegórica. As alegorias femininas que povoam a iconografia oficial do Estado moderno não são ornamentos, nem heranças acidentais da tradição clássica, nem consequências do gênero gramatical dos substantivos abstratos. São a *materialização visual* do contrato sexual: a forma pela qual o Estado exibe um "rosto de mulher" enquanto mantém intacta a fraternidade masculina que o governa.
+As relações entre imagem, instituição e direito — imagem–instituição, instituição–direito e imagem–direito — serão tratadas como afirmações separadas, cada uma com seu próprio corpo de evidências, e não como consequências automáticas umas das outras.
+
+O conceito de **Contrato Sexual Visual** nomeia a hipótese interpretativa de que, em configurações historicamente determinadas, a inclusão alegórica possa participar da apresentação da ordem jurídica como universal apesar de restrições à participação das mulheres. Sua pertinência depende da leitura das imagens em contextos documentados. A presença de uma figura feminina não basta para afastar explicações como a tradição do repertório, a convenção do suporte ou o gênero gramatical, nem demonstra que a imagem tenha substituído uma reivindicação política.
 
 #### *As três propriedades do contrato visual*
 
@@ -110,15 +112,15 @@ A analogia com Pateman é estrutural — não causal. O contrato visual não *pr
 
 #### *As quatro modalidades*
 
-O Contrato Sexual Visual opera em quatro modalidades integradas, que os capítulos subsequentes demonstrarão empiricamente.
+As quatro modalidades — substituição, naturalização, sacralização e pedagogia — são hipóteses de leitura a confrontar com os casos, não efeitos já demonstrados nem etapas necessárias de um mesmo processo. As propriedades indicam aspectos a observar; os registros distinguem relações analíticas; as modalidades especificam questões sobre possíveis operações das imagens. Não é necessário que todas ocorram em cada objeto. Cada relação — imagem–instituição, instituição–direito ou imagem–direito — será formulada com evidência própria, sem conversão automática de uma em outra.
 
-A primeira é a **substituição**: a presença alegórica feminina ocupa preventivamente o lugar simbólico das mulheres reais, aniquilando a reivindicação de presença política. Quando a Marianne já está na praça, no selo, na moeda e no frontispício do código, a ausência das mulheres do parlamento é esteticamente naturalizada, dispensada de justificação.
+A primeira é a **substituição**: investiga-se se a personificação ocupa, em uma composição ou em um discurso institucional, o lugar reservado à presença de mulheres como sujeitos de direito. Essa operação de representação deve ser distinguida da supressão de reivindicações políticas. A ausência de mulheres de uma instituição, mesmo acompanhada de uma alegoria feminina, não comprova que a imagem tenha impedido demandas ou servido de compensação para seus públicos.
 
-A segunda é a **naturalização**: a repetição massiva das alegorias, em milhões de moedas, selos e monumentos, transforma a associação entre o feminino e os conceitos abstratos — Justiça, Liberdade, República, Nação — em evidência sensorial que dispensa argumentação. A alegoria não argumenta; ela *mostra*. E o que ela mostra é que o feminino já ocupa seu lugar adequado: idealizado, purificado, desprovido de agência.
+A segunda é a **naturalização**: pergunta-se em que situações a associação entre o feminino e abstrações como Justiça, Liberdade, República e Nação é apresentada ou recebida como evidente. A recorrência formal pode indicar a estabilidade de um repertório; sua aceitação, seus desacordos e seu eventual vínculo com a tolerância à exclusão exigem fontes específicas. Repetição em suportes distintos não demonstra uniformidade de recepção.
 
-A terceira é a **sacralização**: a alegoria eleva o feminino a um plano transcendente — o da deusa, da virtude, da personificação do absoluto — comunicando que as mulheres pertencem à esfera do sagrado e do simbólico, não à arena mundana da política. Como registrou *La Renaissance* em 1848, citado por Huygebaert (2015, p. 37), a "liberdade francesa saída das barricadas" era perigosa precisamente porque era uma mulher que *agia*, enquanto a Constituição belga era segura porque era uma mulher que *mostrava*.
+A terceira é a **sacralização**: examina-se a atribuição de qualidades transcendentes à figura e sua mobilização em programas institucionais ou rituais. A leitura de uma figura como deusa ou virtude não demonstra que os públicos a entendessem como prescrição do lugar social das mulheres. Essa relação deve ser documentada e pode comportar usos políticos divergentes.
 
-A quarta é a **pedagogia**: a exposição cotidiana e desde a infância — as moedas no bolso, os selos nas cartas, a Justiça no tribunal, a República na escola — ensina os cidadãos a reconhecer o corpo feminino como linguagem do poder abstrato e não como sujeito político concreto. O regime iconocrático forma o olhar antes de formar a opinião.
+A quarta é a **pedagogia**: procura-se identificar práticas de ensino e aprendizagem associadas às imagens, distinguindo exposição, orientação institucional e apropriação pelos públicos. Programas escolares, instruções cerimoniais, textos de divulgação ou registros de contestação podem sustentar vínculos específicos, conforme seu conteúdo. A mera circulação de moedas, selos ou monumentos não comprova uma aprendizagem compartilhada nem a formação prévia do olhar.
 
 #### *A dimensão racial e a extensão pós-colonial*
 
@@ -130,7 +132,7 @@ O contrato visual é, nesse sentido, não apenas um contrato de gênero, mas um 
 
 #### *A originalidade e os seus limites*
 
-A originalidade desta proposição não reside na descoberta de um fenômeno novo: as alegorias femininas são conhecidas e catalogadas desde, pelo menos, Warner (1985) e Agulhon (1979). Ela reside na articulação teórica: na demonstração de que o mecanismo descrito por Pateman e o mecanismo descrito por Goodrich são duas faces de uma mesma operação, e que essa operação só se torna inteligível quando os dois mecanismos são pensados em conjunto.
+A contribuição pretendida não se mede pela criação de um nome nem pela afirmação de que a articulação entre imagem, gênero e direito tenha sido ignorada. Ela consiste em especificar relações e operações analíticas, confrontá-las com interpretações precedentes e avaliar o que permitem compreender em casos historicamente delimitados. O valor do Contrato Sexual Visual dependerá desse ganho de precisão e de seus limites, não da equiparação entre coerência interpretativa e mecanismo histórico demonstrado. Nesta arquitetura de enunciado, a tese adota relações documentadas separadas; a explicação de mecanismo histórico demonstrado permanece uma hipótese a ser estabelecida, não um pressuposto.
 
 Três qualificações são necessárias. Primeira: o contrato visual é uma *hipótese hermenêutica*, não uma descoberta empírica. Ela não descreve uma intenção deliberada dos artistas ou juristas que produziram as imagens, mas uma *estrutura* que emerge da repetição e da naturalização — assim como o contrato sexual de Pateman não descreve uma conspiração masculina, mas uma lógica institucional (PATEMAN, 1988).
 
