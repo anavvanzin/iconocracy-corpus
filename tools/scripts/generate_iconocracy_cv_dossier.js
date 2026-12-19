@@ -270,7 +270,7 @@ async function build() {
       ], 7200, { fill: C.navy, borders: { top: border, bottom: border, left: border, right: border } })] })],
     }),
     new Paragraph({ spacing: { before: 500, after: 80 }, alignment: AlignmentType.CENTER, children: [tr("Ana Vitória Vanzin Mendes", { bold: true, size: 24 })] }),
-    new Paragraph({ spacing: { after: 80 }, alignment: AlignmentType.CENTER, children: [tr("PPGD/UFSC · ICONOCRACIA — Alegoria Feminina na História da Cultura Jurídica", { color: C.muted, size: 20 })] }),
+    new Paragraph({ spacing: { after: 80 }, alignment: AlignmentType.CENTER, children: [tr("PPGD/UFSC · Do Mármore à Margem", { color: C.muted, size: 20 })] }),
     new Paragraph({ spacing: { after: 500 }, alignment: AlignmentType.CENTER, children: [tr("Versão consolidada em 14 de agosto de 2026", { color: C.muted, size: 19 })] }),
     callout("STATUS DESTA VERSÃO", "O freeze público está íntegro como pacote de metadados. A coorte visual ainda precisa ser materializada, auditada e congelada antes de qualquer treino ou avaliação.", C.paleOrange, C.orange),
     new Paragraph({ spacing: { before: 700 }, alignment: AlignmentType.CENTER, children: [link("Dataset público no Hugging Face", "https://huggingface.co/datasets/warholana/iconocracy-corpus/tree/ICONOCRACIA-CV-2026-08-12")] }),
