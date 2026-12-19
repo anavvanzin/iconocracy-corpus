@@ -1,7 +1,7 @@
 # Atlas — Knowledge Graph ICONOCRACIA
 
 Camada de **mapa de conhecimento navegável** sobre o monorepo da tese
-*ICONOCRACIA: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)*.
+*Do Mármore à Margem*.
 
 > [!warning] Não confundir com o *Atlas Iconográfico*
 > Esta pasta `atlas/` é o **grafo de conhecimento do repositório** (meta-camada

@@ -5,7 +5,7 @@ encontro: 5
 tema: "Desenhos de Pesquisa e Métodos/Técnicas"
 data: 2026-04-09
 entrega: "Seção Metodologia v.1"
-tese: "ICONOCRACY — Alegoria Feminina na História da Cultura Jurídica (Sécs. XIX–XX)"
+tese: "Do Mármore à Margem"
 doutoranda: Ana Vanzin
 orientador: Arno Dal Ri Jr.
 programa: PPGD/UFSC

@@ -1,6 +1,6 @@
 ---
 titulo: "5.3 Estratificação da confiança e auditoria do corpus: uma epistemologia dos dados"
-tese: "Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)"
+tese: "Do Mármore à Margem"
 autora: "Ana Vitória Vanzin Mendes"
 programa: "PPGD/UFSC — Programa de Pós-Graduação em Direito, Universidade Federal de Santa Catarina"
 capitulo: 5

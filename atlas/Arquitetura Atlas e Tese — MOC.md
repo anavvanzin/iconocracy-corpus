@@ -26,10 +26,10 @@ updated: 2026-11-02
 > [!important] Princípio de Desacoplamento Ontológico
 > O site **`iconocracia.com`** e a **tese de doutorado** cumprem funções epistemológicas distintas e complementares:
 > 1. **`ICONOCRACIA` (`iconocracia.com`)** é o **Atlas de Iconologia Jurídica e Laboratório de Experimentação Visual** (transnacional, `1800–2000`, 17+ países, expansão crítica do *Iconclass* via **Contra-Arquivo**, painéis warburguianos de coexistência e experimentos interativos como a *FUNDIÇÃO*).
-> 2. **A Tese de Doutorado (Brasil, `1822–1922`)** é uma **trilha de pesquisa focada (*Strand*)** dentro do Atlas — com títulos provisórios em avaliação autoral:
->    - ***Do Mármore à Margem*** *(proposta provisória)*
->    - ***Muta Imago*** *(proposta provisória)*
->    - ***Lex Hysteria*** *(proposta provisória)*
+> 2. **A Tese de Doutorado (Brasil, `1822–1922`)** é uma **trilha de pesquisa focada (*Strand*)** dentro do Atlas — com título definido em dezembro de 2026:
+>    - ***Do Mármore à Margem*** *(título atual)*
+>    - ***Muta Imago*** *(alternativa descartada)*
+>    - ***Lex Hysteria*** *(alternativa descartada)*
 
 ---
 

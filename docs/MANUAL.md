@@ -29,7 +29,7 @@
 
 ## 1. Visão geral do projeto
 
-**Iconocracia** é a infraestrutura de pesquisa para a tese de doutorado *"Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)"*.
+**Iconocracia** é a infraestrutura de pesquisa para a tese de doutorado *"Do Mármore à Margem"*.
 
 O repositório integra:
 - **Corpus iconográfico** — 145 itens na fotografia local atual do `corpus-data.json`, com crescimento contínuo

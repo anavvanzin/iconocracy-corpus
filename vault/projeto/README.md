@@ -1,5 +1,5 @@
 # Iconocracia — Arquivo do Projeto
-## Alegoria Feminina na História da Cultura Jurídica (sécs. XIX–XX)
+## Do Mármore à Margem
 
 **Pesquisadora:** Doutoranda UFSC, Florianópolis  
 **Gerado em:** junho 2026  
