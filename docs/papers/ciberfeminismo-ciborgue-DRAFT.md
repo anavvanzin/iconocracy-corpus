@@ -5,8 +5,9 @@ author: "Ana Vanzin"
 lang: pt-BR
 abnt: "NBR 6023:2025"
 type: rascunho-artigo
-status: draft-completo-v1
+status: draft-v2
 created: 2026-06-26
+updated: 2026-12-21
 tags: [paper, ciberfeminismo, haraway, ciborgue, contra-alegoria, purificacao-classica]
 ---
 
@@ -14,24 +15,28 @@ tags: [paper, ciberfeminismo, haraway, ciborgue, contra-alegoria, purificacao-cl
 
 > [!note] Estatuto editorial
 > Paper **derivado** (pós/para-tese). Aqui "ciberfeminismo" é filiação **assumida** — ao
-> contrário do manuscrito da tese, onde o termo é vedado. **§1–§6 redigidas** (draft v1);
-> fontes ancoradas em piloto Elicit (2026-06-26). Blindagens de banca aplicadas
-> (anacronismo-como-método via *Nachleben*; contribuição = índice invertido; Latour como
-> mesmo par purificação/tradução).
+> contrário do manuscrito da tese, onde o termo é vedado. **Draft v2** (2026-12-21):
+> realinhado às decisões metodológicas da tese — aposentadoria do índice composto
+> (DEC-2026-07-28), remoção do campo `endurecimento_score` (DEC-2026-09-24) e reabertura
+> auditada da camada inferencial (DEC-2026-09-22). A contribuição deixa de ser um "índice
+> invertido" e passa a ser um **inventário a contrapelo**: os dez indicadores lidos como
+> léxico, caso a caso, **nunca somados**.
 
 ## Resumo
 A alegoria feminina do Estado — a mulher de pedra que personifica a justiça nas fachadas dos
 tribunais — é o produto exemplar de uma operação que a tese da qual este artigo deriva chamou
-de **Purificação Clássica** e tornou mensurável por um índice de **endurecimento**. Este
+de **Purificação Clássica** e tornou legível pelo eixo de **endurecimento**. Este
 artigo sustenta que essa operação tem um avesso preciso: o **ciborgue** de Donna Haraway,
 lido não como utopia tecnológica, mas como **operador de impureza** — a recusa programática
 das fronteiras puras (natureza/cultura, organismo/máquina) que a purificação produz. Onde a
 alegoria purifica, o ciborgue contamina; o ciborgue é, assim, a **contra-alegoria** por
-excelência, o resto que o endurecimento não consegue zerar. Mostra-se que essa impureza já
+excelência, o resto que o endurecimento não consegue apagar. Mostra-se que essa impureza já
 opera no direito (a pessoa jurídica ciborgue), relê-se sob essa ótica o Contrato Sexual Visual
 e a Feminilidade de Estado, e percorrem-se contra-alegorias contemporâneas (colagem de
-Wangechi Mutu, *glitch feminism*, xenofeminismo). Conclui-se propondo o índice de endurecimento
-**invertido** como métrica da contra-alegoria.
+Wangechi Mutu, *glitch feminism*, xenofeminismo), lidas ao lado de seu precedente brasileiro,
+a Antropofagia. Conclui-se propondo não uma métrica, mas uma **leitura a contrapelo** do
+inventário de endurecimento — um léxico para descrever, caso a caso, o que a contra-alegoria
+desfaz, com ênfase no eixo de formalização burocrática.
 
 **Palavras-chave:** ciberfeminismo; ciborgue; alegoria; cultura jurídica; purificação; contra-alegoria.
 
@@ -43,9 +48,9 @@ Há uma mulher de pedra na fachada de quase todo tribunal. De olhos vendados ou 
 empunhando balança e espada, ela personifica a justiça precisamente na medida em que deixa
 de ser uma mulher: seu corpo histórico — datável, desejante, mortal — foi extraído e
 substituído por um emblema eterno do Estado. A tese da qual este artigo deriva nomeou essa
-operação de **Purificação Clássica** e a tornou mensurável por um índice de
-**endurecimento** — dez indicadores ordinais que registram o grau em que a alegoria
-feminina foi depurada do feminino vivo e fixada como insígnia jurídico-política.
+operação de **Purificação Clássica** e a tornou legível pelo eixo de **endurecimento** —
+dez indicadores ordinais que descrevem, atributo por atributo, os gestos pelos quais a
+alegoria feminina foi depurada do feminino vivo e fixada como insígnia jurídico-política.
 
 Este artigo parte de uma intuição simples e de uma aposta teórica. A intuição: se existe
 uma operação que *purifica* a figura feminina do Estado, deve existir também seu **avesso**
@@ -62,19 +67,25 @@ A tese deste artigo é, portanto, que **a alegoria feminina do Estado e o ciborg
 respostas opostas a uma mesma operação**. A primeira é o produto exemplar da Purificação
 Clássica; o segundo é o seu sabotador. Disso decorre uma proposta conceitual: o ciborgue é
 a **contra-alegoria** por excelência — não uma alegoria a mais, mas a figura que desfaz, de
-dentro, o trabalho de purificação que o endurecimento mede. Se cada um dos dez indicadores
-registra um avanço da purificação (desincorporação, rigidez postural, dessexualização,
-serialidade, inscrição estatal…), o ciborgue nomeia o vetor que nenhum deles consegue
-zerar: a **impureza produtiva** do corpo que se recusa a virar emblema.
+dentro, o trabalho de purificação que o endurecimento descreve. Se cada um dos dez
+indicadores nomeia um gesto da purificação (desincorporação, rigidez postural,
+dessexualização, serialidade, inscrição estatal…), o ciborgue nomeia o gesto contrário que
+nenhum deles consegue apagar: a **impureza produtiva** do corpo que se recusa a virar emblema.
 
 Duas precisões evitam mal-entendidos. A primeira é de **método**: o ciborgue não é um item do
-corpus (1800–2000), mas uma **chave de leitura retroativa** — no sentido warburguiano do
-*Nachleben*, em que o presente reativa e relê formas do passado. Tratar o ciborgue como
-operador anacrônico não é deslize, é o próprio procedimento: é o presente impuro que torna
-legível a purificação que organizava a figura histórica. A segunda é de **contribuição**: o
-gesto original deste artigo não é "ler Haraway" — leitura já abundante —, mas **inverter o
-índice de endurecimento**, usando suas dez dimensões não para medir a pureza alcançada, e sim
-para cartografar a **impureza** que resiste. É uma métrica da contra-alegoria, e é nova.
+corpus histórico da tese (séculos XIX–XX), mas um **caso teórico** e uma **chave de leitura
+retroativa** — no sentido warburguiano do *Nachleben*, em que o presente reativa e relê
+formas do passado. Tratar o ciborgue como operador anacrônico não é deslize, é o próprio
+procedimento: é o presente impuro que torna legível a purificação que organizava a figura
+histórica, ao modo da leitura de indícios que Ginzburg (1989) chamou de paradigma
+indiciário. A segunda é de **contribuição**: o gesto original deste artigo não é "ler
+Haraway" — leitura já abundante —, mas **ler o inventário de endurecimento a contrapelo**.
+Os dez indicadores da tese não formam uma escala a ser somada: a tese aposentou
+explicitamente o índice composto e trata cada indicador como um atributo descrito
+verbalmente, caso a caso. É justamente por serem um *léxico*, e não uma *régua*, que eles se
+prestam a uma segunda leitura — cada um nomeia um gesto de purificação; lido ao avesso, nomeia
+o gesto que a contra-alegoria lhe opõe. A contribuição não é um número novo, mas uma
+**gramática do avesso**.
 
 O argumento se desenvolve em quatro tempos. A seção 2 reconstrói brevemente a Purificação
 Clássica e o endurecimento, situando-os na leitura latouriana da purificação. A seção 3
@@ -84,8 +95,9 @@ seção 4 reinterpreta dois conceitos autorais da tese — o Contrato Sexual Vis
 Feminilidade de Estado — sob a ótica ciborgue: do corpo-norma ao corpo-interface. A seção
 5 percorre **contra-alegorias ciborgues** concretas, da colagem de Wangechi Mutu (SMITH,
 2009) ao *glitch feminism* (RUSSELL, 2020) e ao xenofeminismo (LABORIA CUBONIKS, 2015),
-articulando-as ao corpus da tese (itens de baixo endurecimento, marcações
-`#contra-alegoria`). A conclusão propõe o ciborgue como **limite da purificação** e esboça
+lidas ao lado de seu precedente brasileiro — a Antropofagia — e articuladas ao corpus da
+tese (figuras cujo inventário registra baixa purificação, marcações `#contra-alegoria`). A
+conclusão propõe o ciborgue como **limite da purificação** e esboça
 uma agenda.
 
 ## 2. A Purificação Clássica e o endurecimento
@@ -107,19 +119,30 @@ de produzir híbridos.
 
 Transposta para o regime visual, a purificação latouriana ilumina o que a alegoria estatal
 faz com o corpo feminino: ela o **separa** — extrai-o do contínuo histórico para alojá-lo
-num eterno sem mistura. A tese operacionaliza esse processo num índice de **endurecimento**,
-composto por dez indicadores ordinais (0–3): desincorporação, rigidez postural,
-dessexualização, uniformização facial, heraldicização, enquadramento arquitetônico,
-apagamento narrativo, monocromatização, serialidade e inscrição estatal. Quanto mais alto o
-escore, mais "pura" — mais endurecida — a figura: menos mulher histórica, mais emblema de
-Estado. O endurecimento é, nesse sentido, a **métrica empírica da purificação**.
+num eterno sem mistura. A tese operacionaliza esse processo no eixo de **endurecimento** — o
+eixo de fixidez de sua iconometria —, articulado em dez indicadores ordinais (0–3):
+desincorporação, rigidez postural, dessexualização, uniformização facial, heraldicização,
+enquadramento arquitetônico, apagamento narrativo, monocromatização, serialidade e inscrição
+estatal. Importa a forma desse instrumento. A tese chegou a agregá-los num índice composto e o
+**aposentou**: os valores somados revelaram-se artefatos de processamento, não medições, e a
+leitura vigente é a de um **inventário verbal de atributos**, indicador por indicador,
+**nunca somado**. Cada indicador descreve um gesto — o corpo que se ausenta, a pose que se
+imobiliza, o rosto que se padroniza, a figura que vira brasão. O endurecimento é, nesse
+sentido, a **gramática empírica da purificação**: não uma régua, mas um léxico.
+
+Desse léxico, o catálogo da tese extrai um padrão observado — descritivo, não um teste de
+hipótese: o eixo de **formalização burocrática** (serialidade, heraldicização, inscrição
+estatal) é o que mais distingue os regimes iconocráticos entre si. A alegoria se purifica,
+sobretudo, *burocratizando-se*: repetindo-se em série, convertendo-se em brasão,
+assinando-se como Estado. Guardemos esse eixo; é sobre ele que a contra-alegoria incidirá
+com mais força.
 
 Dois pontos preparam a virada do artigo. Primeiro: a purificação nunca é total. Como em
 Latour, o trabalho de purificação é assombrado pelo de tradução — sempre há híbrido
-recalcado, resto de corpo que a forma não absorve. Segundo: se o endurecimento mede o
-avanço da purificação, ele é, por isso mesmo, **reversível como instrumento** — pode
-localizar não só onde a purificação triunfou, mas onde ela **falha** ou é **contestada**.
-É nessa falha, nesse resto impuro, que entra o ciborgue.
+recalcado, resto de corpo que a forma não absorve. Segundo: justamente porque o endurecimento
+é um léxico e não uma régua, ele pode ser **lido nos dois sentidos** — descrever não só onde a
+purificação triunfou, mas onde ela **falha** ou é **contestada**. É nessa falha, nesse resto
+impuro, que entra o ciborgue.
 
 ---
 
@@ -190,10 +213,25 @@ o seu avesso. É nessa dobra que mora a contra-alegoria. O panorama das mulheres
 "de Britannia a Mãe Rússia" (CUSACK, 2003), mostra a regularidade da figura purificada — e,
 por contraste, torna legível o que a rompe.
 
+<!-- TODO(Ana): critério de contra-alegoria — ver sessão de 2026-12-21 -->
+**O que torna uma imagem contra-alegoria?** [CRITÉRIO A REDIGIR PELA AUTORA — 3 a 5 frases.
+Ponto de partida possível: o "vetor invertido" de `docs/contra-alegoria-abaporu-antropofagia.md`.]
+
+O caso brasileiro antecipa o ciborgue em meio século. Quando Tarsila do Amaral pinta o
+*Abaporu* e Oswald de Andrade publica o *Manifesto Antropófago* (1928) — seis anos depois do
+marco com que se encerra o recorte da tese, a Semana de Arte Moderna —, a operação alegórica
+é retomada com o vetor invertido: onde a alegoria jurídica *consagra*, a antropofágica
+*destrona*; onde a primeira *legitima* o poder pelo corpo feminino purificado, a segunda
+*deslegitima* pela devoração. A Antropofagia não entra no corpus como alegoria feminina, mas
+como caso teórico de contra-alegoria — exatamente o estatuto que este artigo reivindica para
+o ciborgue. Devorar e hibridizar são gestos aparentados: ambos recusam a pureza da forma
+herdada e fazem da mistura um método. O ciborgue de Haraway pode ser lido, assim, como um
+avatar tardio de um gesto que a cultura brasileira já havia formulado.
+
 Três figuras contemporâneas encarnam essa ruptura como **impureza ciborgue**. A primeira é a
 colagem de **Wangechi Mutu**: corpos femininos montados a partir de fragmentos humanos,
 animais, vegetais e maquínicos que Smith (2009) lê, com Haraway, como ciborgues feministas —
-o avesso exato da figura purificada, serial e monocromática que o endurecimento mede. A
+o avesso exato da figura purificada, serial e monocromática que o endurecimento descreve. A
 segunda é o **glitch feminism** de Russell (2020): o *erro*, a falha de função, como recusa
 do corpo-emblema; se a desincorporação alegórica apaga o corpo para produzir pureza, o glitch
 desincorpora para produzir *ruído* — impureza, não insígnia. A terceira é o **xenofeminismo**
@@ -201,34 +239,41 @@ de Laboria Cuboniks (2015/2018): "se a natureza é injusta, mude a natureza" —
 antinaturalismo militante que é o oposto polar do "eterno natural" sobre o qual a alegoria
 estatal se ergue.
 
-O ganho de ler essas figuras pelo **índice invertido** é que a oposição deixa de ser
-impressionista e passa a ser *dimensão a dimensão*. A colagem de Mutu pontua no avesso de
-**uniformização facial** (rostos singulares, heterogêneos), **serialidade** (peça única,
-irrepetível) e **monocromatização** (saturação, matéria); o *glitch* de Russell ataca a
-**desincorporação** e o **apagamento narrativo** — não suprime o corpo para produzir emblema,
-mas o fragmenta para produzir história e ruído; o xenofeminismo desarma a **heraldicização** e
-a **inscrição estatal**, recusando que o corpo se converta em brasão ou legenda do Estado.
-Onde o endurecimento somava pontos rumo à pureza, a contra-alegoria os **subtrai** — e é essa
-subtração que o índice invertido mede.
+O ganho de ler essas figuras **a contrapelo do inventário** é que a oposição deixa de ser
+impressionista e passa a ser articulada *atributo por atributo* — sem que nada seja somado. A
+colagem de Mutu desfaz a **uniformização facial** (rostos singulares, heterogêneos), a
+**serialidade** (peça única, irrepetível) e a **monocromatização** (saturação, matéria); o
+*glitch* de Russell desfaz a **desincorporação** e o **apagamento narrativo** — não suprime o
+corpo para produzir emblema, mas o fragmenta para produzir história e ruído; o xenofeminismo
+desarma a **heraldicização** e a **inscrição estatal**, recusando que o corpo se converta em
+brasão ou legenda do Estado. Note-se a convergência: as três incidem sobre o eixo que o
+catálogo da tese aponta como o mais distintivo entre regimes — o da **formalização
+burocrática**. Onde a alegoria estatal se *burocratiza* para se purificar, a contra-alegoria
+ciborgue se *desburocratiza* para se contaminar. Cada caso é descrito em sua singularidade; o
+que se compara é a direção dos gestos, nunca uma soma de pontos.
 
-Essas contra-alegorias não pertencem ao corpus histórico da tese (1800–2000): são **releitura
-contemporânea**, e é assim que devem ser tratadas, sob pena de anacronismo. O corpus entra de
-dois modos: como **contraste** (o arquivo da purificação contra o qual a impureza se recorta)
-e como **reservatório** de figuras de baixa purificação — itens de `endurecimento_score`
-baixo, marcações `#contra-alegoria` e `#ausencia-alegorica` —, lidos por montagem
-warburguiana (*Zwischenraum*) que aproxima a figura histórica e a contra-figura ciborgue para
-fazer ver o intervalo entre elas.
+Essas contra-alegorias não pertencem ao corpus histórico da tese (séculos XIX–XX): são
+**releitura contemporânea**, e é assim que devem ser tratadas, sob pena de anacronismo. O
+corpus entra de dois modos: como **contraste** (o arquivo da purificação contra o qual a
+impureza se recorta) e como **reservatório** de figuras cujo inventário registra baixa
+purificação — marcações `#contra-alegoria` e `#ausencia-alegorica`, atributos descritos como
+vivos, singulares, narrativos —, lidas por montagem warburguiana (*Zwischenraum*) que
+aproxima a figura histórica e a contra-figura ciborgue para fazer ver o intervalo entre elas.
+Uma cautela de honestidade metodológica: esse reservatório se restringe aos itens com dossiê
+documentado. Onde o inventário verbal ainda não existe, a hipótese permanece explicitamente
+pendente — não se fabricam descrições a partir de números.
 
 ## 6. Conclusão
 
 O ciborgue é o **limite da purificação**: o resto impuro que nenhuma das dez dimensões do
-endurecimento consegue zerar, porque é feito exatamente daquilo que elas medem como ausência.
-Disso decorre uma inversão metodológica produtiva: o mesmo índice que registra o avanço da
-purificação pode ser lido **ao contrário**, como cartografia da **impureza** — uma métrica da
-contra-alegoria. Onde a tese mediu o quanto a mulher virou emblema, um programa ciborgue
-mediria o quanto o emblema volta a vazar corpo.
+endurecimento consegue apagar, porque é feito exatamente daquilo que elas descrevem como
+ausência. Disso decorre uma inversão metodológica produtiva: o mesmo léxico que descreve o
+avanço da purificação pode ser lido **ao contrário**, como gramática da **impureza** — não
+uma métrica, mas um vocabulário da contra-alegoria. Onde a tese descreveu como a mulher virou
+emblema, uma leitura ciborgue descreve como o emblema volta a vazar corpo.
 
-Fica esboçada uma agenda: codificar um corpus de **contra-alegorias** com o índice invertido;
+Fica esboçada uma agenda: descrever um corpus de **contra-alegorias** com o inventário a
+contrapelo, caso a caso;
 montar um dossiê visual *glitch*/colagem em chave warburguiana; e levar a teologia política de
 Kantorowicz ao seu limite contemporâneo — dos **dois corpos do rei** aos *dois corpos do
 ciborgue*, em que o corpo político deixa de ser perpétuo e puro para se assumir parcial,
@@ -236,24 +281,32 @@ conectado e mortal.
 
 ---
 
-## Referências *(ABNT — a consolidar; ✚ = inserir no references.bib)*
+## Referências *(ABNT NBR 6023:2025 — chaves do `references.bib`; ✚ = inserir)*
 
-BERGHAHN, Daniela. Do the right thing? Female allegories of nation… **Historical Journal of Film, Radio and Television**, 2006. ✚
+ANDRADE, Oswald de. Manifesto antropófago. **Revista de Antropofagia**, São Paulo, ano 1, n. 1, maio 1928. ✚ `#verificar` (paginação e edição a citar)
 
-CUSACK, Tricia (org.). **Art, Nation and Gender**: Ethnic Landscapes, Myths and Mother-Figures. London: Routledge, 2003. ✚
+BERGHAHN, Daniela. Do the right thing? Female allegories of nation… **Historical Journal of Film, Radio and Television**, 2006. `@berghahn2006`
+
+CUSACK, Tricia; BHREATHNACH-LYNCH, Síghle (org.). **Art, Nation and Gender**: Ethnic Landscapes, Myths and Mother-Figures. London: Routledge, 2003. `@cusack2003`
+
+GINZBURG, Carlo. **Mitos, emblemas, sinais**: morfologia e história. Tradução de Federico Carotti. São Paulo: Companhia das Letras, 1989. `@ginzburg1989`
 
 HARAWAY, Donna. A manifesto for cyborgs… **Socialist Review**, n. 80, 1985. `@haraway1985`
 
-LABORIA CUBONIKS. **The Xenofeminist Manifesto**: a politics for alienation. London: Verso, 2018 [orig. 2015]. ✚
+JONES, Emily. **Feminist Theory and International Law**: Posthuman Perspectives. London: Routledge, 2023. `@jones2023`
+
+LABORIA CUBONIKS. **The Xenofeminist Manifesto**: a politics for alienation. London: Verso, 2018 [orig. 2015]. `@laboriacuboniks2018`
 
 LATOUR, Bruno. **Nous n'avons jamais été modernes**. Paris: La Découverte, 1991. `@latour1991`
 
-RENZ, Flora. The Boundaries of Legal Personhood: Disability, Gender and the Cyborg. **Law and Critique**, 2023. ✚
+OLIVEIRA, Ana. Subject (in) Trouble: Humans, Robots, and Legal Imagination. **Laws**, v. 9, n. 2, p. 10, 2020. `@oliveira2020`
 
-RUSSELL, Legacy. **Glitch Feminism**: a manifesto. Brooklyn: Verso, 2020. ✚
+RENZ, Flora. The Boundaries of Legal Personhood: Disability, Gender and the Cyborg. **Law and Critique**, 2023. `@renz2023`
 
-SMITH, Nicole R. **Wangechi Mutu: Feminist Collage and the Cyborg**. (Dissertação) Georgia State University, 2009. ✚
+RUSSELL, Legacy. **Glitch Feminism**: a manifesto. Brooklyn: Verso, 2020. `@russell2020`
 
-VILJANEN, Mika. A Cyborg Turn in Law? **German Law Journal**, v. 18, n. 5, 2017. ✚
+SMITH, Nicole R. **Wangechi Mutu**: Feminist Collage and the Cyborg. Dissertação (Mestrado) – Georgia State University, Atlanta, 2009. `@smith2009`
+
+VILJANEN, Mika. A Cyborg Turn in Law? **German Law Journal**, v. 18, n. 5, 2017. `@viljanen2017`
 
 *(+ Kantorowicz 1957, Legendre 1994, Hespanha 2005, Mondzain 2002 — já no `references.bib`)*
