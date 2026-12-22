@@ -34,8 +34,8 @@ de dez indicadores de endurecimento apurado para o item no corpus.
 
 Cada seção abre com a sua **tese parcial** — uma proposição jurídico-visual falsificável, e não uma
 descrição —, porque o risco maior de um capítulo de casos não é o erro, mas o descritivismo: a
-sucessão de belas leituras sem argumento. As seções percorrem, deliberadamente, os quatro regimes
-iconocráticos: da alegoria fundacional que ainda respira (Marianne na barricada) à forma normativa
+sucessão de belas leituras sem argumento. As seções percorrem, deliberadamente, os três regimes
+iconocráticos e o seu teste crítico: da alegoria fundacional que ainda respira (Marianne na barricada) ao teto normativo
 de pedra (o Palais de Justice de Bruxelas), do endurecimento militar (a Piastre, a Justiça de
 Ceschiatti) à contra-alegoria que devolve o corpo à figura (a Marianne mutilada de 2018).
 
@@ -188,59 +188,77 @@ expõe o contrato visual *por dentro*. Quando a mulher real reocupa o corpo que 
 usurpado, a substituição naturalizada torna-se, por um instante, visível como escolha. É a
 contra-alegoria não pela destruição (como a Marianne de 2018), mas pela reencarnação.
 
-## 7.4 — A Justiça de Ceschiatti e a República sobre coluna
+## 7.4 — A República, a Justiça e as formas de inscrição da autoridade
 
-> **Tese parcial.** A *Justiça* de Alfredo Ceschiatti diante do Supremo Tribunal Federal (1961) é o
-> ponto de chegada brasileiro da Purificação Clássica: sentada, cega, armada e silenciosa, ela realiza
-> a Feminilidade de Estado em estado quase puro. Comparada às alegorias republicanas anteriores, ela
-> fecha um arco de endurecimento de meio século — e o faz importando um corpo cuja branquitude
-> classicizante é, nos termos do Cap. 3, condição de operabilidade, não acidente estético.
+> **Tese parcial.** A centralidade da figura feminina e a capacidade de agir que a cena lhe
+> atribui podem variar independentemente. Quem recebe a coroa, quem elege e quem defende
+> a República são perguntas distintas, mesmo quando a figura feminina ocupa o centro da imagem.
 
-No nível pré-iconográfico, a *Justiça* de Ceschiatti (1961; corpus item `9eecda17`) é
-uma figura monolítica de granito de Petrópolis, sentada, de formas modernistas simplificadas,
-**olhos vendados, seios expostos**, espada apoiada sobre os joelhos — conforme o inventário do IPHAN
-(p. 59), que contradiz a nota interna anterior segundo a qual os olhos estariam apenas cerrados e a
-espada apontaria verticalmente para baixo. Dois cuidados decorrem. Primeiro, o seio exposto da figura
-refuta, como condição necessária, a equação automática entre supressão da corporeidade e eficácia
-institucional: a autoridade oficial, aqui, *não* exigiu a remoção do corpo. Segundo, a data de 1961
-precede o golpe de 1964: um eventual uso militar posterior da imagem exige história própria, e a
-espada somada à localização judiciária não estabelece o regime da encomenda original. O vetor é alto
-e homogêneo — apagamento narrativo 3, serialidade 3, inscrição estatal 3 — e a leitura de nível 3
-anotada no corpus condensa a tese: "sentada (contida), cega
-(passiva), armada (violência delegada), silenciosa" (nota de codificação do item BR-009, citada verbatim). Cada atributo é uma subtração: a contenção
-subtrai o movimento, a venda subtrai o olhar, a delegação subtrai a agência, o silêncio subtrai a
-voz. O que resta é a forma — e a forma, no cânone que a produz, é a da deusa neoclássica transplantada
-para o cerrado, exatamente o corpo impossível que o Cap. 3 analisou em Villares.
+Na capa da *Revista Illustrada* de 16 de novembro de 1889, uma figura masculina se curva
+diante da República de pé e lhe oferece a coroa imperial. A legenda desloca o olhar de quem
+recebe a coroa para os “heroes do dia 15 de novembro”. A composição permite distinguir duas
+formas de reconhecimento. À mulher alegórica cabe receber os atributos da soberania.
+Aos heróis da proclamação, a legenda atribui a honra do feito.[^74proclamacao]
 
-> **[RECHECAGEM PENDENTE — 29/09/2026]** Comparações e trajetórias deste trecho são hipóteses qualitativas. A afirmação baseada em agregado foi retirada; justificar a leitura por atributos nomeados, indicadores separados, imagem, suporte e proveniência antes de tratá-la como resultado.
+Na prancha *O Congresso e a Constituição*, de 1891, a disposição dos corpos muda. Duas
+urnas repousam sobre a Constituição aberta. Homens de rostos individualizados exibem os
+papéis da eleição. Em primeiro plano, figuras femininas trazem nas vestes os nomes dos
+estados. Acima da assembleia, vê-se um busto feminino. A legenda celebra a eleição para as
+duas magistraturas supremas. Já antes da posse de Floriano na Presidência, portanto, a revista
+podia conferir às figuras femininas a tarefa de tornar visíveis os entes da federação e reservar
+aos homens o gesto de decidir em seu nome.[^74congresso]
 
-A "República sobre coluna" materializa-se no Monumento à República de Belém (corpus item
-`ae8876ff`): figura feminina no alto de uma
-coluna, elevada acima do espaço cívico. A datação corrigida importa: o registro da UFPA data a
-inauguração em 15 de novembro de 1897, após concurso de 1891, e nomeia Michele Sansebastiano como
-autor; a data de 1940, antes associada ao monumento, refere-se a fotografias, não à criação. Duas
-complicações documentais incidem sobre a leitura: a escrita da História e as inscrições do conjunto
-falam contra qualquer alegação de ausência narrativa, e a substituição documentada de um ramo de
-oliveira por uma espada é um caso produtivo de agência de encomenda — embora os motivos dos
-comitentes exijam registros adicionais. Não é só a
-figura que purifica; é o modo como ela é vista, elevada, recortada. A coluna faz, no eixo vertical, o
-que a serialidade faz no eixo da reprodução: afasta o corpo do alcance, converte-o em ponto de fuga.
+A sucessão de novembro de 1891 permite testar se essa distribuição se acentuou. Em desenho
+atribuído a Pereira Netto, publicado no nº 634, de 5 de dezembro, a República maneja uma tocha
+para afastar dois morcegos. É ela quem intervém na cena. Esse caso contraria a hipótese de
+uma passivização imediata e uniforme da alegoria sob Floriano. A frequência dessa solução
+e sua persistência durante a crise de 1893–1894 permanecem em aberto.[^74tocha]
 
-> **[RECHECAGEM PENDENTE — 29/09/2026]** Comparações e trajetórias deste trecho são hipóteses qualitativas. A afirmação baseada em agregado foi retirada; justificar a leitura por atributos nomeados, indicadores separados, imagem, suporte e proveniência antes de tratá-la como resultado.
+A comparação exige distinguir a agência que o desenhista concede à República da autoridade
+que as instituições reconhecem às mulheres concretas. Em que circunstâncias a exaltação de
+uma figura feminina pôde conviver com a desautorização da fala, da vontade ou da recusa de
+mulheres? Para sustentar a hipótese do Contrato Sexual Visual, seria preciso identificar quem
+mobilizou essa figura, em qual prática institucional e com que consequências documentáveis.
 
-E, como em 7.1, o arco não termina em pedra intacta. A versão interna da *Justiça* de Ceschiatti —
-um bronze separado, de 1975, 70 × 60 × 40 cm, segundo o registro institucional do STF (corpus item
-`e0399402`, sem codificação
-quantitativa) — foi danificada durante os atos de 8 de janeiro de 2023. Aqui a disciplina de unidades
-é decisiva: a criação do bronze (1975), o ataque (2023) e a recuperação e restauração registradas na
-conta do STF de 24 de janeiro de 2023 são **eventos distintos**, e a condição do objeto em novembro
-de 2026 não está estabelecida por esse registro. Chamar o ataque de **contra-alegoria** é, portanto,
-uma *interpretação de um evento*, não a identidade intrínseca da escultura de 1975: o gesto
-iconoclasta que, ao atingir a
-figura, reencena publicamente o que a Purificação Clássica havia recalcado — que a serenidade da
-alegoria é uma produção, não um dado natural. A Justiça só parece imparcial enquanto ninguém lhe toca
-a face de bronze. A iconoclastia é, aqui, a prova negativa da tese — lida como evento datado, com
-status próprio.
+A passagem da página impressa à praça altera as condições de observação. Em Belém, a coluna
+do Monumento à República (corpus item `ae8876ff`) eleva a figura feminina acima de quem
+atravessa o espaço cívico. A datação corrigida importa: o registro da UFPA data a inauguração
+em 15 de novembro de 1897, após concurso de 1891, e nomeia Michele Sansebastiano como autor;
+a data de 1940, antes associada ao monumento, refere-se a fotografias, não à criação. Duas
+complicações documentais incidem sobre a leitura: a escrita da História e as inscrições do
+conjunto falam contra qualquer alegação de ausência narrativa, e a substituição documentada de
+um ramo de oliveira por uma espada é um caso produtivo de agência de encomenda — embora os
+motivos dos comitentes exijam registros adicionais. No eixo vertical, a coluna distancia o corpo
+do alcance imediato.
+
+Em Brasília, a *Justiça* externa de Alfredo Ceschiatti diante do Supremo Tribunal Federal
+(1961; corpus item `9eecda17`) é uma figura monolítica de granito de Petrópolis, sentada, de
+formas modernistas simplificadas, **olhos vendados, seios expostos**, espada apoiada sobre os
+joelhos — conforme o inventário do IPHAN (p. 59), que contradiz a nota interna anterior segundo
+a qual os olhos estariam apenas cerrados e a espada apontaria verticalmente para baixo. Dois
+cuidados decorrem. Primeiro, o seio exposto da figura refuta, como condição necessária, a
+equação automática entre supressão da corporeidade e eficácia institucional: a autoridade
+oficial, aqui, *não* exigiu a remoção do corpo. Segundo, a data de 1961 precede o golpe de
+1964: um eventual uso militar posterior da imagem exige história própria, e a espada somada à
+localização judiciária não estabelece o regime da encomenda original. A relação entre branquitude,
+idealização clássica e Feminilidade de Estado, discutida no Capítulo 3 a propósito de Villares,
+requer aqui novo exame das escolhas formais, das encomendas e dos usos de cada obra.
+
+A versão interna da *Justiça* de Ceschiatti — um bronze separado, de 1975, 70 × 60 × 40 cm,
+segundo o registro institucional do STF (corpus item `e0399402`, sem codificação quantitativa) —
+foi danificada durante os atos de 8 de janeiro de 2023. Aqui a disciplina de unidades é decisiva:
+a criação do bronze (1975), o ataque (2023) e a recuperação e restauração registradas na conta
+do STF de 24 de janeiro de 2023 são **eventos distintos**, e a condição do objeto em novembro de
+2026 não está estabelecida por esse registro. Trata-se de um **teste de contra-alegoria** —
+interpretação de um evento datado, não da identidade intrínseca da escultura de 1975. O dano
+documenta uma intervenção sobre a figura; o sentido que os participantes atribuíram ao gesto e
+as leituras que dele fizeram outros públicos dependem de testemunhos e registros de recepção.
+
+[^74proclamacao]: *Revista Illustrada*, Rio de Janeiro, ano 14, nº 569, 16 nov. 1889, capa. Ver [reprodução, p. 82](https://pas.unb.br/images/pas/acervo/revista_saber_pas_2017.pdf#page=82) e [atribuição a Pereira Neto, imagem 3, p. 91](https://periodicos.ufs.br/revec/article/download/18508/13406#page=7).
+
+[^74congresso]: *Revista Illustrada*, Capital Federal, ano 16, nº 615, 1891, prancha central. [Biblioteca Nacional, Hemeroteca Digital Brasileira, imagem 4624](https://memoria.bn.gov.br/docreader/DocReader.aspx?bib=332747b&pagfis=4624).
+
+[^74tocha]: *Revista Illustrada*, nº 634, 5 dez. 1891, conforme [estudo da ABRALIC, imagem 11](https://abralic.org.br/downloads/e-books/e-book07.pdf#page=112). As pranchas servem aqui ao cotejo documental externo. A cena designada “A República nos braços de Floriano” na ficha de prospecção SCOUT-414 continua sem identificação segura. A referência ao nº 644 em novembro de 1891 é incompatível com a datação de [Lopes, nota 29](https://www.scielo.br/j/topoi/a/d5kfjwSF3Mkh7b8wD9ych6N/?format=pdf&lang=pt#page=12), que situa o número em maio de 1892.
 
 ## 7.5 — O Palais de Justice de Bruxelas
 
