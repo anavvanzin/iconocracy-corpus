@@ -146,9 +146,10 @@ um procedimento para produzir retratos compósitos, combinando os retratos de mu
 diferentes numa única figura resultante, conforme anuncia o próprio título do artigo (GALTON,
 1879, tradução nossa do título). A técnica consistia em expor sucessivamente a mesma chapa
 fotográfica a vários rostos alinhados, de modo que os traços comuns se reforçassem e os
-individuais esmaecessem. Galton aplicou o procedimento a diferentes grupos, entre eles
-retratos de condenados, na expectativa de fazer aparecer um tipo [VERIFICAR grupos e páginas
-no texto de 1879].
+individuais esmaecessem. Os primeiros compósitos que apresenta foram feitos com retratos de
+condenados por assassinato, homicídio culposo ou roubo com violência, que Sir Edmund Du Cane,
+diretor-geral das prisões, lhe cedera para a investigação de tipos criminais (GALTON, 1879,
+p. 134-135).
 
 Allan Sekula leu esse arquivo, ao lado do sistema de identificação de Alphonse Bertillon, como
 dois polos de um mesmo projeto: a fotografia posta a serviço da definição do corpo criminoso,
@@ -164,12 +165,15 @@ fixa o ideal que o direito diz encarnar. O indicador de uniformização facial g
 um parentesco penal que a tese ainda não explorou, e a história do rosto ideal da Justiça
 passa a correr ao lado da história do rosto suspeito.
 
-Há um detalhe que torna a aproximação menos forçada do que parece. Galton teria observado que,
-nos compósitos de condenados, as marcas individuais de vilania desapareciam e restava uma
-humanidade comum [VERIFICAR passagem; fonte provável: GALTON, *Inquiries into Human Faculty*,
-1883]. Se a observação se confirmar, a operação penal e a operação alegórica se tocam no
-próprio laboratório de Galton, onde a média que deveria produzir o criminoso produzia um rosto
-apresentável.
+Há um detalhe que torna a aproximação menos forçada do que parece, e ele está no próprio artigo
+de 1879. Sobre os compósitos de condenados, Galton escreve: "observar-se-á que os traços dos
+compósitos são muito mais bem-apessoados do que os dos componentes. As irregularidades vilãs
+particulares destes últimos desapareceram, e a humanidade comum que lhes subjaz prevaleceu"
+(GALTON, 1879, p. 135, tradução nossa). Logo adiante, generaliza: todo compósito é mais
+bem-apessoado do que seus componentes, porque o retrato médio está livre das irregularidades
+que marcam cada rosto (GALTON, 1879, p. 135). A operação penal e a operação alegórica se tocam,
+assim, no próprio laboratório de Galton, onde a média que deveria produzir o criminoso produzia
+um rosto apresentável.
 
 A genealogia tem uma dimensão racial que a tese já nomeou. O Contrato Racial Visual, conceito
 da tese, designa a branquitude constitutiva da alegoria dita universal. Galton é também o
@@ -190,23 +194,31 @@ dúvida, anterior à fotografia, e isso enfraquece a versão forte da hipótese,
 genealogia direta. Sobrevive uma versão mais modesta e talvez mais interessante. No século
 XIX, a média ganha estatuto científico com o homem médio de Adolphe Quetelet (QUETELET, 1835)
 e ganha técnica com a chapa de Galton, e a alegoria feminina passa a ser produzida sob esse
-regime, ainda que tenha nascido antes dele. A explicação rival é a convergência independente:
+regime, ainda que tenha nascido antes dele. O próprio Galton autoriza a aproximação no plano do
+discurso. O compósito, escreve ele, representa a imagem que surgiria diante do olho da mente de
+quem tivesse o dom da imaginação pictórica em grau elevado; os artistas, porém, nunca concordam
+em suas formas típicas, e a fotografia compósita teria a seu favor a precisão mecânica (GALTON,
+1879, p. 134). A média fotográfica se apresenta, nas palavras de seu inventor, como herdeira
+mecânica da idealização artística. A explicação rival é a convergência independente:
 duas tradições, a idealização acadêmica e a estatística antropométrica, que se parecem sem
 compartilhar uma causa.
 
 ## 4. Do mármore ao modelo
 
 Modelos generativos de imagem aprendem com grandes conjuntos de exemplos e produzem imagens
-novas a partir das regularidades que extraem deles. A leitura que este artigo propõe, e que
-precisa ser confrontada com a literatura técnica [VERIFICAR], é que os rostos produzidos por
-esses modelos tendem a gravitar em torno do mais provável no conjunto de treinamento. Se for
-assim, o rosto sintético seria o *Nachleben* da alegoria em escala industrial, a média
+novas a partir das regularidades que extraem deles. Diante do próprio resultado, o de que os
+rostos sintéticos são avaliados como mais confiáveis do que os reais, Nightingale e Farid
+arriscam uma explicação: esses rostos tenderiam a se parecer com rostos médios, que já são
+julgados mais confiáveis (NIGHTINGALE; FARID, 2022). Apoiam-se em Sofer e colegas, para quem o
+julgamento de confiabilidade atinge o máximo em torno do rosto típico, enquanto a atratividade
+continua a crescer para além dele (SOFER et al., 2015). Se for assim, o rosto sintético seria o *Nachleben* da alegoria em escala industrial, a média
 convertida em modo de produção.
 
-O que mais aproxima o rosto sintético da alegoria, porém, é a função. Nightingale e Farid
-(2022) registraram que rostos sintéticos são avaliados como mais confiáveis do que rostos
-reais. A tese trata a alegoria feminina como operador epistêmico da legitimidade jurídica, a
-figura que empresta credibilidade a um poder que, por definição, não tem rosto. O rosto
+O que mais aproxima o rosto sintético da alegoria é a função. A tese trata a alegoria feminina
+como operador epistêmico da legitimidade jurídica, a figura que empresta credibilidade a um
+poder que, por definição, não tem rosto. O achado de Sofer e colegas sugere, em leitura deste
+artigo, algo sobre o modo dessa operação: para inspirar confiança, a alegoria de Estado
+precisaria sobretudo de tipicidade, e a beleza viria como acréscimo. O rosto
 sintético parece herdar essa tarefa, agora fora do Estado: credibilidade produzida sem
 ninguém por trás, distribuída em perfis e anúncios. A pergunta jurídica que daí decorre fica
 aberta neste artigo e talvez seja a mais urgente. O que acontece com a legitimidade quando a
@@ -315,18 +327,18 @@ AMARAL, Tarsila do. **Abaporu**. 1928. 1 original de arte, óleo sobre tela, 85 
 Acervo do Museu de Arte Latino-Americano de Buenos Aires (MALBA). `@amaral1928abaporu`
 
 ANDRADE, Oswald de. Manifesto antropófago. **Revista de Antropofagia**, São Paulo, ano 1,
-n. 1, maio 1928. [VERIFICAR paginação] `@oswald1928`
+n. 1, p. 3, 7, maio 1928. `@oswald1928`
 
 GALTON, Francis. Composite portraits, made by combining those of many different persons into
 a single resultant figure. **The Journal of the Anthropological Institute of Great Britain
-and Ireland**, v. 8, p. 132-144, 1879. DOI: 10.2307/2841021. [VERIFICAR página final]
+and Ireland**, v. 8, p. 132-144, 1879. DOI: 10.2307/2841021.
 `@galton1879`
 
 GINZBURG, Carlo. **Mitos, emblemas, sinais**: morfologia e história. Tradução de Federico
 Carotti. São Paulo: Companhia das Letras, 1989. `@ginzburg1989`
 
 HARAWAY, Donna. A manifesto for cyborgs: science, technology, and socialist feminism in the
-1980s. **Socialist Review**, n. 80, 1985. [VERIFICAR paginação] `@haraway1985`
+1980s. **Socialist Review**, v. 15, n. 2 (n. 80), p. 65-107, mar./abr. 1985. `@haraway1985`
 
 KANTOROWICZ, Ernst H. **The King's Two Bodies**: a study in mediaeval political theology.
 Princeton: Princeton University Press, 1957. `@kantorowicz1957`
@@ -346,7 +358,8 @@ faces and more trustworthy. **Proceedings of the National Academy of Sciences**,
 e2120481119, 2022. DOI: 10.1073/pnas.2120481119. `@nightingalefarid2022`
 
 QUETELET, Adolphe. **Sur l'homme et le développement de ses facultés, ou Essai de physique
-sociale**. Paris: Bachelier, 1835. [VERIFICAR edição consultada] `@quetelet1835`
+sociale**. Paris: Bachelier, 1835. 2 v. Disponível em:
+https://archive.org/details/surlhommeetled00quet. Acesso em: 22 dez. 2026. `@quetelet1835`
 
 RENZ, Flora. The boundaries of legal personhood: disability, gender and the cyborg. **Law and
 Critique**, 2023. DOI: 10.1007/s10978-023-09350-9. `@renz2023`
@@ -354,10 +367,14 @@ Critique**, 2023. DOI: 10.1007/s10978-023-09350-9. `@renz2023`
 RUSSELL, Legacy. **Glitch Feminism**: a manifesto. Brooklyn: Verso, 2020. `@russell2020`
 
 SEKULA, Allan. The body and the archive. **October**, v. 39, p. 3-64, 1986. DOI:
-10.2307/778312. [VERIFICAR página final] `@sekula1986`
+10.2307/778312. `@sekula1986`
 
 SMITH, Nicole R. **Wangechi Mutu**: feminist collage and the cyborg. 2009. Dissertação
 (Mestrado) – Georgia State University, Atlanta, 2009. `@smith2009`
+
+SOFER, Carmel *et al.* What is typical is good: the influence of face typicality on perceived
+trustworthiness. **Psychological Science**, v. 26, n. 1, p. 39-47, 2015. DOI:
+10.1177/0956797614554955. `@sofer2015`
 
 VILJANEN, Mika. A cyborg turn in law? **German Law Journal**, v. 18, n. 5, 2017.
 `@viljanen2017`
@@ -365,5 +382,6 @@ VILJANEN, Mika. A cyborg turn in law? **German Law Journal**, v. 18, n. 5, 2017.
 WARBURG, Aby. **Der Bilderatlas Mnemosyne**. Organização de Martin Warnke. Berlin: Akademie
 Verlag, 2000. `@warburg2000`
 
-WINCKELMANN, Johann Joachim. **Geschichte der Kunst des Alterthums**. Dresden: Walther, 1764.
-[VERIFICAR edição consultada] `@winckelmann1764`
+WINCKELMANN, Johann Joachim. **Geschichte der Kunst des Alterthums**. Dresden: Walther, 1764. 2 v.
+Disponível em: https://www.deutschestextarchiv.de/book/show/winckelmann_kunstgeschichte01_1764.
+Acesso em: 22 dez. 2026. `@winckelmann1764`
