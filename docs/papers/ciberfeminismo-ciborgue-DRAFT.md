@@ -222,11 +222,8 @@ oferece carne visível a um corpo que talvez nem seja político, e que mora num 
 
 ### O que torna uma imagem contra-alegoria
 
-<!-- TODO(Ana): critério provisório, redigido a partir do brainstorm de 2026-12-22.
-Confirmar, ajustar ou reescrever na tua voz. -->
-
 Se a alegoria é um híbrido que esconde o próprio enxerto, a contra-alegoria seria a imagem que
-o expõe. O critério que este artigo propõe, ainda provisório, combina dois elementos. O
+o expõe. O critério que este artigo propõe combina dois elementos. O
 primeiro vem do trabalho da tese sobre a Antropofagia: a contra-alegoria retoma a operação
 alegórica com o vetor invertido, e onde a alegoria jurídica consagra, ela destrona. O segundo
 é a confissão, pela qual a contra-alegoria torna visível a maquinaria que a alegoria trabalha
