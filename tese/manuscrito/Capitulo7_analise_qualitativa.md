@@ -35,7 +35,7 @@ de dez indicadores de endurecimento apurado para o item no corpus.
 Cada seção abre com a sua **tese parcial** — uma proposição jurídico-visual falsificável, e não uma
 descrição —, porque o risco maior de um capítulo de casos não é o erro, mas o descritivismo: a
 sucessão de belas leituras sem argumento. As seções percorrem, deliberadamente, os três regimes
-iconocráticos e o seu teste crítico: da alegoria fundacional que ainda respira (Marianne na barricada) ao teto normativo
+iconocráticos e o seu teste crítico: da alegoria fundacional que ainda respira (Marianne na barricada) à forma normativa
 de pedra (o Palais de Justice de Bruxelas), do endurecimento militar (a Piastre, a Justiça de
 Ceschiatti) à contra-alegoria que devolve o corpo à figura (a Marianne mutilada de 2018).
 
@@ -220,39 +220,32 @@ uma figura feminina pôde conviver com a desautorização da fala, da vontade ou
 mulheres? Para sustentar a hipótese do Contrato Sexual Visual, seria preciso identificar quem
 mobilizou essa figura, em qual prática institucional e com que consequências documentáveis.
 
-A passagem da página impressa à praça altera as condições de observação. Em Belém, a coluna
-do Monumento à República (corpus item `ae8876ff`) eleva a figura feminina acima de quem
-atravessa o espaço cívico. A datação corrigida importa: o registro da UFPA data a inauguração
-em 15 de novembro de 1897, após concurso de 1891, e nomeia Michele Sansebastiano como autor;
-a data de 1940, antes associada ao monumento, refere-se a fotografias, não à criação. Duas
-complicações documentais incidem sobre a leitura: a escrita da História e as inscrições do
-conjunto falam contra qualquer alegação de ausência narrativa, e a substituição documentada de
-um ramo de oliveira por uma espada é um caso produtivo de agência de encomenda — embora os
-motivos dos comitentes exijam registros adicionais. No eixo vertical, a coluna distancia o corpo
-do alcance imediato.
+A passagem da página impressa à praça altera as condições de observação. Em Belém, a coluna do
+Monumento à República (item `ae8876ff`) eleva a figura feminina acima de quem atravessa a praça. O
+concurso foi aberto em 1891, o projeto escolhido foi o de Michele Sansebastiano e a inauguração
+ocorreu em 15 de novembro de 1897. Antes da conclusão, o ramo de oliveira previsto para a mão da
+República foi substituído por uma espada. A troca documenta uma escolha feita no processo de
+encomenda; seus motivos exigem registros adicionais.[^74belem] Em Brasília, a *Justiça* de Alfredo
+Ceschiatti diante do Supremo Tribunal Federal (1961, item `9eecda17`) apresenta um corpo de granito,
+sentado, de olhos vendados e seios expostos, com a espada apoiada sobre os joelhos.[^74ceschiatti]
+No primeiro caso, a distância se produz pela elevação. No segundo, a posição da espada permite
+perguntar de que modo a força se apresenta em repouso diante do tribunal. A exposição dos seios
+impede tratar a supressão da corporeidade como condição necessária da eficácia institucional. A data
+da obra, anterior ao golpe de 1964, impede atribuir à encomenda original um sentido militar derivado
+de usos posteriores. A relação entre branquitude, idealização clássica e Feminilidade de Estado,
+discutida no Capítulo 3 a propósito de Villares, requer aqui novo exame das escolhas formais, das
+encomendas e dos usos de cada obra.
 
-Em Brasília, a *Justiça* externa de Alfredo Ceschiatti diante do Supremo Tribunal Federal
-(1961; corpus item `9eecda17`) é uma figura monolítica de granito de Petrópolis, sentada, de
-formas modernistas simplificadas, **olhos vendados, seios expostos**, espada apoiada sobre os
-joelhos — conforme o inventário do IPHAN (p. 59), que contradiz a nota interna anterior segundo
-a qual os olhos estariam apenas cerrados e a espada apontaria verticalmente para baixo. Dois
-cuidados decorrem. Primeiro, o seio exposto da figura refuta, como condição necessária, a
-equação automática entre supressão da corporeidade e eficácia institucional: a autoridade
-oficial, aqui, *não* exigiu a remoção do corpo. Segundo, a data de 1961 precede o golpe de
-1964: um eventual uso militar posterior da imagem exige história própria, e a espada somada à
-localização judiciária não estabelece o regime da encomenda original. A relação entre branquitude,
-idealização clássica e Feminilidade de Estado, discutida no Capítulo 3 a propósito de Villares,
-requer aqui novo exame das escolhas formais, das encomendas e dos usos de cada obra.
+O ataque de 8 de janeiro de 2023 à versão interna da *Justiça*, um bronze separado, de
+1975 (item `e0399402`, sem codificação quantitativa), oferece um teste de **contra-alegoria**. A
+criação do bronze, o ataque e a restauração iniciada em janeiro de 2023 são eventos distintos, e
+o termo qualifica a leitura do ataque, sem definir a escultura. O dano documenta uma
+intervenção sobre a figura. O sentido que os participantes atribuíram ao gesto e as leituras
+que dele fizeram outros públicos dependem de testemunhos e registros de recepção.
 
-A versão interna da *Justiça* de Ceschiatti — um bronze separado, de 1975, 70 × 60 × 40 cm,
-segundo o registro institucional do STF (corpus item `e0399402`, sem codificação quantitativa) —
-foi danificada durante os atos de 8 de janeiro de 2023. Aqui a disciplina de unidades é decisiva:
-a criação do bronze (1975), o ataque (2023) e a recuperação e restauração registradas na conta
-do STF de 24 de janeiro de 2023 são **eventos distintos**, e a condição do objeto em novembro de
-2026 não está estabelecida por esse registro. Trata-se de um **teste de contra-alegoria** —
-interpretação de um evento datado, não da identidade intrínseca da escultura de 1975. O dano
-documenta uma intervenção sobre a figura; o sentido que os participantes atribuíram ao gesto e
-as leituras que dele fizeram outros públicos dependem de testemunhos e registros de recepção.
+[^74belem]: SILVA, Carmen; MELO, Ana Cláudia. *Monumento à República*: marco de uma nova era política. Belém: UFPA, Monumentos de Belém, [s.d.]. Disponível em: https://www.monumentosdebelem.ufpa.br/index.php/monumento/republica. Acesso em: 23 dez. 2026. A data de 1940, antes associada ao item, refere-se a fotografias do monumento.
+
+[^74ceschiatti]: Descrição conforme o inventário do IPHAN, p. 59 [VERIFICAR: título e dados completos do inventário].
 
 [^74proclamacao]: *Revista Illustrada*, Rio de Janeiro, ano 14, nº 569, 16 nov. 1889, capa. Ver [reprodução, p. 82](https://pas.unb.br/images/pas/acervo/revista_saber_pas_2017.pdf#page=82) e [atribuição a Pereira Neto, imagem 3, p. 91](https://periodicos.ufs.br/revec/article/download/18508/13406#page=7).
 

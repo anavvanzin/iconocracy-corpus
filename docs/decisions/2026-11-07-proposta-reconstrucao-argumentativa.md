@@ -1,4 +1,16 @@
-proposta de reconstrução argumentativa, não um parecer de originalidade concluído nem uma tese já demonstrada. Foi preparada a partir dos resultados da auditoria anterior e de nova leitura da introdução, dos capítulos 1 e 2 e da série documental na versão auditada do projeto. Não altera o repositório.
+---
+documento: proposta
+id: DEC-2026-11-07-RECONSTRUCAO
+data: "2026-11-07"
+escopo: "reconstrução argumentativa da tese (introdução, capítulos 2, 4 e 7)"
+status: proposta
+---
+
+# Proposta de reconstrução argumentativa
+
+> **Nota editorial (2026-12-23):** o início da primeira frase faltava no texto recebido. As palavras entre colchetes foram acrescentadas para completar a leitura.
+
+[Este documento é uma] proposta de reconstrução argumentativa, não um parecer de originalidade concluído nem uma tese já demonstrada. Foi preparada a partir dos resultados da auditoria anterior e de nova leitura da introdução, dos capítulos 1 e 2 e da série documental na versão auditada do projeto. Não altera o repositório.
 
 ## 1. A decisão intelectual recomendada
 
