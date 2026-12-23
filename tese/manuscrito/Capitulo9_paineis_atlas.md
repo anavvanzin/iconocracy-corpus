@@ -518,7 +518,7 @@ Commerce*, Marianne assentada entre fasces, Indochina, 1885–1928 (`34be13f9`).
 > presente*: representa um Brasil que não existe por um corpo que não poderia habitá-lo. A branquitude
 > não é acidente do gosto do artista; é a condição sob a qual a universalidade jurídica se torna
 > visualmente legível no vocabulário do neoclassicismo oitocentista — hipótese estrutural da tese,
-> não prerequisito universal demonstrado (ver auditoria, Claim 4).
+> não pré-requisito universal demonstrado (ver auditoria, Claim 4).
 
 > **[RECHECAGEM PENDENTE — 29/09/2026]** Comparações e trajetórias deste trecho são hipóteses qualitativas. A afirmação baseada em agregado foi retirada; justificar a leitura por atributos nomeados, indicadores separados, imagem, suporte e proveniência antes de tratá-la como resultado.
 
