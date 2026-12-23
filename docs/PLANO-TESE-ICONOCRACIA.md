@@ -1,7 +1,7 @@
 # ICONOCRACIA: Plano de Tese
 
 **UFSC | PPGD | Doutorado em Direito**
-**Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)**
+**Do Mármore à Margem**
 **Orientador: Arno Dal Ri Jr. | Doutoranda: Ana Vanzin**
 
 > Documento de referência — versão compilada em 2026-05-24.

@@ -1,6 +1,4 @@
-# ICONOCRACIA
-
-## Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)
+# Do Mármore à Margem
 
 **Universidade Federal de Santa Catarina — Programa de Pós-Graduação em Direito**
 
@@ -16,7 +14,7 @@ Inclui Atlas Iconocrático (8 Painéis Warburguianos) · Métodos Mistos (QUAN �
 
 ## Nota sobre esta proposta
 
-Este documento apresenta uma proposta detalhada de sumário para a tese de doutorado "Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)", desenvolvida no PPGD/UFSC.
+Este documento apresenta uma proposta detalhada de sumário para a tese de doutorado "Do Mármore à Margem", desenvolvida no PPGD/UFSC.
 
 A proposta integra as três dimensões do projeto: **(a)** a fundamentação teórica que articula contrato sexual, iconocracia e visiocracia; **(b)** o método misto sequencial explanatório com iconometria quantitativa e iconologia qualitativa; e **(c)** a síntese visual na forma de um Atlas Iconocrático inspirado no método de montagem warburguiano.
 

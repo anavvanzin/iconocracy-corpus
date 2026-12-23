@@ -1,4 +1,4 @@
-# Iconocracia: Alegoria Feminina na História da Cultura Jurídica (sécs. XIX–XX)
+# Do Mármore à Margem
 ## Projeto de Tese — Versão 2.0 (junho 2026)
 
 ---

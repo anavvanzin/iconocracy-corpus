@@ -1,6 +1,6 @@
 # ICONOCRACIA — Resumo Executivo do Projeto de Tese v3
 
-**Título provisório:** *Iconocracia*: Alegoria Feminina na História da Cultura Jurídica nos Séculos XIX e XX
+**Título:** *Do Mármore à Margem*
 **Pesquisadora:** Ana Vanzin
 **Programa:** PPGD/UFSC — Linha Historicismo, Conhecimento Crítico e Controle Social
 **Orientador:** Prof. Arno Dal Ri Júnior, PhD

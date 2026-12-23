@@ -6,11 +6,13 @@ Formatação ABNT NBR 14724: Times New Roman 12pt, margens 3/2/3/2 cm, espaço 1
 """
 
 
+import os
+
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
 from docx.shared import Cm, Pt, RGBColor
 
-OUTPUT = "/Users/ana/iconocracy-corpus/PHD/Metodologia_v1_ICONOCRACY.docx"
+OUTPUT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "archive", "Metodologia_v1_ICONOCRACY.docx"))
 
 doc = Document()
 
@@ -77,7 +79,7 @@ r.font.name = 'Times New Roman'; r.font.size = Pt(14); r.bold = True
 
 p_sub = doc.add_paragraph()
 p_sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r2 = p_sub.add_run("ICONOCRACIA: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)")
+r2 = p_sub.add_run("Do Mármore à Margem")
 r2.font.name = 'Times New Roman'; r2.font.size = Pt(12); r2.bold = True
 
 abnt_paragraph(doc, "Doutoranda: Ana Vanzin | Programa de Pós-Graduação em Direito — PPGD/UFSC",

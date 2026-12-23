@@ -4,7 +4,7 @@
 O tipo penal de bruxaria construído nas Seções 1–4 **não é apenas** uma categoria jurídica. É também um **tipo alegórico-visual**: a bruxa como figura que organiza a visibilidade do poder. A tese ICONOCRACIA (Vanzin 2026) argumenta que a alegoria feminina (Justiça, República, Liberdade, Bruxa) é **tecnologia de poder** que torna visível a soberania. Este artigo mostra que o **tipo penal de bruxaria** é o **lado penal** da mesma moeda alegórica: onde a alegoria *mostra* a soberania, o tipo penal *pune* a sua transgressão.
 
 ## Fontes principais
-- VANZIN, Ana. *ICONOCRACIA: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)*. Tese de doutorado, PPGD/UFSC, 2026 (em andamento).
+- VANZIN, Ana. *Do Mármore à Margem*. Tese de doutorado, PPGD/UFSC, 2026 (em andamento).
 - DIDI-HUBERMAN, Georges. *O que vemos, o que nos olha*. Ed. 34, 2017.
 - COHEN, Jeffrey Jerome. *Monster Theory: Reading Culture*. Minnesota UP, 1996.
 - DIDI-HUBERMAN, Georges. *Imagem Sobrevivente*. Ed. 34, 2017.

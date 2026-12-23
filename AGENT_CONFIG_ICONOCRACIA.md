@@ -8,7 +8,7 @@
 
 ## 1. IDENTIDADE DO PROJETO
 
-**Tese:** ICONOCRACIA: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)  
+**Tese:** Do Mármore à Margem  
 **Autora:** Ana Vanzin  
 **Programa:** PPGD/UFSC (Programa de Pós-Graduação em Direito, Universidade Federal de Santa Catarina)  
 **Orientador:** Prof. Dr. Arno Dal Ri Júnior  

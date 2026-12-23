@@ -4,7 +4,8 @@ projeto: ICONOCRACIA
 recorte: "Brasil, 1822–1922"
 arquitetura: C (passo 3 da ordem de operações)
 data_abertura: 2026-09-22
-data_ultima_verificacao: 2026-11-06 (revisão P1 da auditoria: reclassificação de 1885; remoção da razão "12×"; vigência do CC em 1917; par visual de 1871 suspenso; "decalque" rebaixado a teste negativo delimitado)
+data_ultima_verificacao: 2026-11-06
+nota_ultima_verificacao: 'revisão P1 da auditoria: reclassificação de 1885; remoção da razão "12×"; vigência do CC em 1917; par visual de 1871 suspenso; "decalque" rebaixado a teste negativo delimitado'
 estatuto: EXPLORAÇÃO EM CURSO — instrumento de trabalho, não registro a fechar. A matriz cresce, muda de forma e pode ser reorganizada conforme a pesquisa anda; os estados descrevem o que foi lido, não atestam qualidade
 legenda_estado: "[TI] = título/registro localizado, texto integral a ler · [RD] = leitura direta feita · [RL] = leitura registrada (com página/trecho)"
 antecessor: "iconocracia/pacote-tese-iconocracia/SERIE-DOCUMENTAL-levantamento-2026-09-08.md (escopo 1850–1929; substituído pelo recorte 1822–1922)"
@@ -294,7 +295,8 @@ fragilidade):** a remoção de 1885 mostra que a contagem de ausências e
 presenças **não é um indicador válido** antes de definida a unidade de análise
 (o que conta como "presença do atributo": lexema, condição operativa,
 justificativa legislativa, subscrição?) e de concluída a varredura. Quatro
-ausências contra três presenças, numa busca assistemática e com uma
+ausências (1888, 1889, 1891, 1920) contra quatro presenças (1871, 1885, 1890,
+1916), numa busca assistemática e com uma
 classificação já derrubada, não autorizam conclusão alguma: minhas ausências
 podem ser buracos da minha procura ou erros de classificação, não silêncios do
 ordenamento. Distinguir os três exige a varredura de §7, e é justamente o que
