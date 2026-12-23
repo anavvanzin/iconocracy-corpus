@@ -2,7 +2,7 @@ UNIVERSIDADE FEDERAL DE SANTA CATARINA
 CENTRO DE CIÊNCIAS JURÍDICAS  
 PROGRAMA DE PÓS-GRADUAÇÃO EM DIREITO   
 
- ***ICONOCRACIA*****: ALEGORIA FEMININA NA HISTÓRIA DA CULTURA JURÍDICA NOS SÉCULOS XIX E XX** 
+**DO MÁRMORE À MARGEM**
 
 Projeto de tese submetido ao Programa de Pós-Graduação em Direito do Centro de Ciências Jurídicas da Universidade Federal de Santa Catarina \- PPGD/UFSC, Edital 08/PPGD/2025. 
 
@@ -14,9 +14,9 @@ FLORIANÓPOLIS
 
 **1\. INFORMAÇÕES GERAIS**
 
-**1.1 Título provisório**
+**1.1 Título**
 
-*Iconocracia*: Alegoria Feminina na História da Cultura Jurídica nos Séculos XIX e XX 
+*Do Mármore à Margem*
 
 	
 

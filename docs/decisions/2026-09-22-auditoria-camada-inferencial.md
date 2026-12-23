@@ -3,7 +3,7 @@ documento: auditoria e decisão
 id: DEC-2026-09-22-REABERTURA-INFERENCIAL
 data: 2026-09-22
 autora: Ana Vitória Vanzin Mendes (auditoria executada por agente Kimi Code, a pedido)
-tese: "Iconocracia: Alegoria Feminina na História da Cultura Jurídica (séculos XIX–XX)"
+tese: "Do Mármore à Margem"
 programa: PPGD/UFSC
 status: vigente
 reafirma:

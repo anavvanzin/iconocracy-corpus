@@ -3,7 +3,7 @@ documento: decisão metodológica
 id: DEC-2026-07-29-APARATO-MINIMO
 data: 2026-07-29
 autora: Ana Vitória Vanzin Mendes
-tese: "Iconocracia: Alegoria Feminina na História da Cultura Jurídica (séculos XIX–XX)"
+tese: "Do Mármore à Margem"
 programa: PPGD/UFSC
 status: vigente
 substitui: pipeline "teoria → codebook → amostragem → piloto → confiabilidade → freeze → análise"

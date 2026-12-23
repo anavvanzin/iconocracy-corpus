@@ -1,6 +1,6 @@
 ---
 title: "Glossário"
-subtitle: "ICONOCRACIA: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)"
+subtitle: "Do Mármore à Margem"
 author: "Ana Vanzin"
 lang: pt-BR
 type: glossario
