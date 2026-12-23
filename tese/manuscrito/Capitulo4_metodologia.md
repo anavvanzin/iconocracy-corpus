@@ -180,7 +180,7 @@ As duas rodadas mostram que a mudança de entrada alterou as saídas nesses 20 i
 
 ### 4.7 O corpus: composição e fontes
 
-O corpus é um catálogo documentado em expansão. O instantâneo de trabalho de 2026-09-21 registra 336 itens no ledger operacional e 286 linhas no registro de codificação de purificação. Esses são os denominadores das distribuições descritivas apresentadas neste capítulo e no Capítulo 6, sem pressupor que todas as linhas tenham igual cobertura de justificação visual. As referências históricas a N=145 e N=165 designam etapas anteriores (N=145 está documentado no Capítulo 6, §6.3); N=106 identifica o lote inicial de março de 2026, e N=20 identifica as duas rodadas de §4.6. Esses conjuntos não devem ser intercambiados nem tratados como o tamanho definitivo da pesquisa.
+O corpus é um catálogo documentado em expansão (337 registros no ledger operacional em dezembro de 2026). O instantâneo analítico de 2026-09-21 registra 336 itens no ledger operacional e 286 linhas no registro de codificação de purificação. Esses são os denominadores das distribuições descritivas apresentadas neste capítulo e no Capítulo 6, sem pressupor que todas as linhas tenham igual cobertura de justificação visual. As referências históricas a N=145 e N=165 designam etapas anteriores (N=145 está documentado no Capítulo 6, §6.3); N=106 identifica o lote inicial de março de 2026, e N=20 identifica as duas rodadas de §4.6. Esses conjuntos não devem ser intercambiados nem tratados como o tamanho definitivo da pesquisa.
 
 | País | N | Fontes principais |
 |------|---|------------------|
