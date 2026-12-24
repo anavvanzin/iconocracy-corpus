@@ -32,7 +32,7 @@ Descreve o que é *visível* sem interpretação: figuras (número, gênero, pos
 
 #### Nível 2 — Iconográfico (identificação convencional)
 
-Identifica o significado convencional: qual alegoria é representada (Marianne, Britannia, Germania, Columbia, La Belgique, A República, Justitia, Libertas), qual tradição iconográfica é citada (romana, revolucionária, neoclássica, Art Nouveau), qual *Pathosformel* é ativa (sentada/em pé, dinâmica/estática, armada/pacífica). Neste nível integra-se a codificação ICONCLASS (VAN DE WAAL, 1973–1985), com atenção especial ao código 48C51 — taxonomia interna do projeto para a personificação feminina em contexto político-jurídico [VERIFICAR: no sistema oficial Iconclass, 48C51 = 'painting'; códigos oficiais presentes no corpus: 44B62, 11M44].
+Identifica o significado convencional: qual alegoria é representada (Marianne, Britannia, Germania, Columbia, La Belgique, A República, Justitia, Libertas), qual tradição iconográfica é citada (romana, revolucionária, neoclássica, Art Nouveau), qual *Pathosformel* é ativa (sentada/em pé, dinâmica/estática, armada/pacífica). Neste nível integra-se a codificação ICONCLASS (VAN DE WAAL, 1973–1985). Nota de namespace, verificada na API oficial do Iconclass em 2026-06-26: **48C51 é um namespace interno do projeto** para a personificação feminina em contexto político-jurídico; no Iconclass oficial, a notação 48C51 corresponde a 'painting'. Os códigos oficiais pertinentes presentes no corpus são 44B62 e 11M44.
 
 #### Nível 3 — Iconológico (interpretação jurídico-política)
 
@@ -73,7 +73,7 @@ O caso do *enquadramento arquitetônico* é análogo. Esculturas alemãs em edif
 
 ### 4.4 A tipologia dos regimes iconocráticos
 
-Os 10 indicadores não operam independentemente: eles se agrupam em perfis morfológicos característicos, que a tese denomina *regimes iconocráticos*. A tipologia foi construída por leitura densa de casos exemplares; o diagnóstico do instrumento revelou-se compatível com os três regimes propostos (Capítulo 6), sem confirmá-los como fato estatístico, e a análise qualitativa acrescentou um quarto.
+Os 10 indicadores não operam independentemente: eles se agrupam em perfis morfológicos característicos, que a tese denomina *regimes iconocráticos*. A tipologia foi construída por leitura densa de casos exemplares; o diagnóstico do instrumento revelou-se compatível com os três regimes propostos (Capítulo 6), sem confirmá-los como fato estatístico. A contra-alegoria não integra a tipologia como quarto regime: funciona como seu teste crítico — o grupo cuja existência obriga os três regimes a demonstrarem o que afirmam (ver *Contra-alegoria* abaixo).
 
 #### Regime FUNDACIONAL
 
@@ -180,7 +180,7 @@ As duas rodadas mostram que a mudança de entrada alterou as saídas nesses 20 i
 
 ### 4.7 O corpus: composição e fontes
 
-O corpus é um catálogo documentado em expansão. O instantâneo de trabalho de 2026-09-21 registra 336 itens no ledger operacional e 286 linhas no registro de codificação de purificação. Esses são os denominadores das distribuições descritivas apresentadas neste capítulo e no Capítulo 6, sem pressupor que todas as linhas tenham igual cobertura de justificação visual. As referências históricas a N=145 e N=165 designam etapas anteriores (N=145 está documentado no Capítulo 6, §6.3); N=106 identifica o lote inicial de março de 2026, e N=20 identifica as duas rodadas de §4.6. Esses conjuntos não devem ser intercambiados nem tratados como o tamanho definitivo da pesquisa.
+O corpus é um catálogo documentado em expansão (337 registros no ledger operacional em dezembro de 2026). O instantâneo analítico de 2026-09-21 registra 336 itens no ledger operacional e 286 linhas no registro de codificação de purificação. Esses são os denominadores das distribuições descritivas apresentadas neste capítulo e no Capítulo 6, sem pressupor que todas as linhas tenham igual cobertura de justificação visual. As referências históricas a N=145 e N=165 designam etapas anteriores (N=145 está documentado no Capítulo 6, §6.3); N=106 identifica o lote inicial de março de 2026, e N=20 identifica as duas rodadas de §4.6. Esses conjuntos não devem ser intercambiados nem tratados como o tamanho definitivo da pesquisa.
 
 | País | N | Fontes principais |
 |------|---|------------------|
@@ -213,7 +213,7 @@ O corpus é mantido em regime de ciência aberta no repositório GitHub `anavvan
 
 O pipeline de codificação opera em duas etapas: o agente *WebScout* pesquisa e cataloga candidatos em acervos digitais, gerando notas de pesquisa com metadados e URLs; o agente *IconoCode* aplica o protocolo de três níveis, pontua os 10 indicadores, classifica o regime e produz o registro JSON. Os dados processados são exportados para `data/processed/corpus_dataset.csv`, que alimenta o notebook descritivo do corpus (Jupyter/Python); os notebooks exploratórios 02–08 estão congelados como artefatos de diagnóstico interno do instrumento (decisão registrada em 2026-09-22).
 
-As referências bibliográficas seguem a norma ABNT NBR 6023:2025. A codificação ICONCLASS utiliza os códigos do sistema de Van de Waal, com atenção especial ao código 48C51 — taxonomia interna do projeto para a personificação feminina em contexto político-jurídico [VERIFICAR: oficialmente 48C51 = 'painting'].
+As referências bibliográficas seguem a norma ABNT NBR 6023:2025. A codificação ICONCLASS utiliza os códigos do sistema de Van de Waal, com a ressalva de namespace verificada em 2026-06-26: 48C51 é namespace interno do projeto para a personificação feminina em contexto político-jurídico (no Iconclass oficial, 48C51 = 'painting'; códigos oficiais pertinentes no corpus: 44B62, 11M44).
 
 ---
 
