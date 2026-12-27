@@ -44,9 +44,10 @@ feita por igualdade do rótulo curto.
 
 ### BR-017 — frontispício do Decreto n.º 1
 
-A [URL registrada no DocVirt](http://docvirt.com/docreader/DocReader.aspx?bib=ACDigital&pagfis=11894)
-retornou HTTP 404 nesta sessão, tanto por HTTP quanto por HTTPS. Isso é uma
-observação de acesso, não prova de inexistência histórica do objeto. A descrição
+A consulta ao DocVirt retornou HTTP 404 tanto por HTTP quanto por HTTPS.
+O endereço registrado foi `http://docvirt.com/docreader/DocReader.aspx?bib=ACDigital&pagfis=11894`.
+O erro documenta uma falha de acesso e não prova a inexistência histórica do objeto.
+A descrição
 minuciosa da nota SCOUT-205 não foi corroborada por reprodução. Uma cópia do texto
 do decreto não comprovaria, por si, a existência do frontispício alegórico descrito.
 

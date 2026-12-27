@@ -99,7 +99,7 @@ Cada dossiê conterá identificação do objeto; cronologia; proveniência; agen
 - **Convenção artística:** a figura pode decorrer de repertório disponível, sem programa específico de gênero demonstrado.
 - **Circulação de modelos:** reprodução ou adaptação pode explicar atributos melhor do que uma resposta direta à política local.
 - **Representação partidária ou de regime:** uma escolha pode distinguir monarquia, república ou facções sem constituir uma política dirigida às mulheres.
-- **Uso institucional de gênero:** documentos ou articulação contextual suficientemente forte podem indicar que virtude, maternidade ou outra qualificação genderizada participou da apresentação da autoridade.
+- **Uso institucional de gênero:** documentos ou articulação contextual suficientemente forte podem indicar que virtude, maternidade ou outra qualificação generificada participou da apresentação da autoridade.
 - **Recepção divergente:** uma mesma imagem pode permitir adesão, indiferença ou crítica. Não selecionar apenas leituras compatíveis com a hipótese.
 
 Essas explicações podem coexistir. O objetivo não é eliminar toda convenção para admitir política, mas mostrar a contribuição de cada dimensão no caso estudado.
