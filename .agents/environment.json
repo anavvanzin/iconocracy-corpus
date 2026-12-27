@@ -1,0 +1,3 @@
+{
+  "install": "(command -v pandoc >/dev/null 2>&1 || (sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq pandoc)) && python3 -m pip install --no-input 'jsonschema>=4.23,<5' 'referencing>=0.35,<1' 'rpds-py>=0.20,<1' 'rich>=10.0' 'krippendorff>=0.8' 'numpy>=1.24' 'pillow>=10.0' 'python-docx>=1.1' 'pytest>=8.0' 'requests>=2.31' google-genai 'nltk>=3.8.1' 'pyyaml>=6.0' 'pydantic>=2.0' 'openai>=1.0' 'anthropic>=0.30' && (command -v pyenv >/dev/null && pyenv rehash || true) && npm ci --prefix shared --no-audit --no-fund && npm ci --prefix deploy/iconocracia-companion --no-audit --no-fund && npm ci --prefix deploy/tropical-atlas --no-audit --no-fund"
+}
