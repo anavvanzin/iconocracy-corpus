@@ -6,7 +6,7 @@
 
 | Field family | Authority | Current count |
 |---|---|---|
-| Identity, evidence, description, IconoCode claims | `data/processed/records.jsonl` | 336 items |
+| Identity, evidence, description, IconoCode claims | `data/processed/records.jsonl` | 337 items |
 | Endurecimento observations and coding provenance | `data/processed/purification.jsonl` | 286 rows |
 | Raw binary identity and storage | `data/raw/drive-manifest.json` + Drive | manifest |
 | Catalogue navigation | `vault/candidatos/` | auxiliary mirror |
@@ -62,6 +62,7 @@ python tools/scripts/build_hf_release.py
 
 ## Guardrails
 
+- Atribuições territoriais, políticas e institucionais seguem o [critério transversal de 2026-10-29](docs/methodology/atribuicao-territorial-politica-institucional.md), da seleção à revisão. Explicitar a relação e o alcance da fonte: autoria, produção, guarda, tema, encomenda, jurisdição, circulação e recepção não se substituem. `place_hint`/`country`/prefixo de ID não provam nacionalidade do objeto nem pertinência ao núcleo Brasil 1822–1922. Lacuna limita a afirmação, sem excluir o item do catálogo ou provar ausência histórica; preservar o legado e registrar propostas de revisão por ID.
 - `tese/manuscrito/*_original` is read-only; work on `*_rev` copies
 - `data/raw/` is metadata-only in git (ADR-001); binaries on Google Drive
 - Never edit `corpus/corpus-data.json` directly — use Python scripts
@@ -82,3 +83,6 @@ Every corpus item must exist in three places: (1) Google Drive + `data/raw/drive
 - **Pathosformel**, **Zwischenraum**, **Nachleben** — always in German (Warburg)
 - Citations: ABNT NBR 6023:2025; Mondzain = 2002 edition
 - 10 purification indicators (ordinal 0–3) + 3 iconocratic regimes → see [`CLAUDE.md`](CLAUDE.md)
+- Thesis title: *Do Mármore à Margem*. Regimes: **3** (Fundacional, Normativo, Militar); contra-alegoria is a `teste_critico`, **not** a 4th regime
+- Public site stats (`site/data/stats.json`, Dec 2026): 337 total, 332 com imagem, 53 BR 1822–1922 — re-check before citing counts
+- Thesis build: `make -C vault/tese bib-check && make -C vault/tese docx` (there is no `tools/scripts/compile_thesis.py`)

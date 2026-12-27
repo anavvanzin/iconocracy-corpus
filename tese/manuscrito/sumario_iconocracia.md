@@ -163,7 +163,7 @@ Cada entrada do sumário é acompanhada de uma **anotação descritiva** (em it�
 
 #### 5.1 — O corpus como catálogo documentado: critérios de inclusão e exclusão
 
-> ▸ *Catálogo documentado, não amostra estatística (DEC-2026-07-29): critérios de inclusão explícitos e auditáveis — alegoria feminina, função jurídico-política, 1800–2000, suportes aceitos. Ledger em expansão (336 registros em setembro de 2026). Fontes: Gallica, Europeana, Library of Congress, Brasiliana Fotográfica, BND Portugal, acervos nacionais.*
+> ▸ *Catálogo documentado, não amostra estatística (DEC-2026-07-29): critérios de inclusão explícitos e auditáveis — alegoria feminina, função jurídico-política, 1800–2000, suportes aceitos. Ledger em expansão (337 registros em dezembro de 2026; 336 no instantâneo analítico de setembro de 2026). Fontes: Gallica, Europeana, Library of Congress, Brasiliana Fotográfica, BND Portugal, acervos nacionais.*
 
 #### 5.2 — O protocolo de 10 indicadores ordinais de purificação
 
