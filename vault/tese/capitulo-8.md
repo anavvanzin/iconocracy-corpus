@@ -5,7 +5,7 @@ capitulo: 8
 status: "esqueleto"
 palavras: 2049
 citacoes: 0
-updated: "2026-10-21"
+updated: "2026-12-28"
 pandoc:
   reference-doc: "template.docx"
   csl: "abnt.csl"

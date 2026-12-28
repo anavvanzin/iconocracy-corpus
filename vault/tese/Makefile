@@ -33,7 +33,7 @@ PANDOC_COMMON = --citeproc \
                 --toc \
                 --toc-depth=3 \
                 --metadata lang=pt-BR \
-                --metadata title="Iconocracia: Alegoria Feminina na História da Cultura Jurídica (Séculos XIX–XX)"
+                --metadata title="Mármore à Margem: Alegorias femininas no Brasil (1822–1922)"
 
 PANDOC_DOCX = $(PANDOC_COMMON) \
               --reference-doc=$(REF_DOC)

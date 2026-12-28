@@ -3,9 +3,9 @@ titulo: "O Corpus: Construção, Codificação e Infraestrutura"
 parte: "II — Método e Corpus"
 capitulo: 5
 status: "esqueleto"
-palavras: 1524
+palavras: 1528
 citacoes: 0
-updated: "2026-10-21"
+updated: "2026-12-28"
 pandoc:
   reference-doc: "template.docx"
   csl: "abnt.csl"
@@ -73,6 +73,6 @@ O corpus é mantido em regime de ciência aberta no repositório GitHub `anavvan
 |-------|-------------|---------|
 | Imagem original | SSD externo + IIIF | JPEG/TIFF |
 | Nota de pesquisa | `vault/candidatos/` | Obsidian Markdown |
-| Registro canônico | `corpus/corpus-data.json` | JSON |
+| Registro canônico | `data/processed/records.jsonl` (export: `corpus/corpus-data.json`) | JSONL / JSON |
 
 O pipeline de codificação opera em duas etapas: o agente *WebScout* pesquisa e cataloga candidatos em acervos digitais, gerando notas de pesquisa com metadados e URLs; o agente *IconoCode* aplica o protocolo de três níveis, pontua os 10 indicadores, classifica o regime e produz o registro JSON. Os dados processados são exportados automaticamente para `data/processed/corpus_dataset.csv`, que alimenta os notebooks estatísticos (Jupyter/Python: pandas, scipy, scikit-posthocs).
