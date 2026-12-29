@@ -74,3 +74,60 @@ def test_original_bibtex_entries_render_with_citeproc():
     )
     assert actual.count("Disponível em:") == 2
     assert actual.count("Acesso em: 6 out. 2026.") == 2
+
+
+def test_csl_regression_fixes(tmp_path):
+    bib = tmp_path / "regressions.bib"
+    bib.write_text(
+        """
+@article{huygebaert2015a,
+  author  = {Huygebaert, Stefan},
+  title   = {Monumentale maagd, man of moeder?},
+  journal = {Pro Memorie},
+  pages   = {3--9},
+  year    = {2015}
+}
+
+@article{huygebaert2015b,
+  author  = {Huygebaert, Stefan},
+  title   = {Unshakeable foundations},
+  journal = {Journal of Belgian History},
+  volume  = {45},
+  number  = {4},
+  pages   = {10--39},
+  year    = {2015}
+}
+
+@misc{aguilar2015,
+  author  = {Aguilar, Gonzalo},
+  title   = {Oswald de Andrade, Tarsila do Amaral y la antropofagia},
+  year    = {2015},
+  url     = {https://malba.org.ar/oswald-de-andrade-tarsila-do-amaral-y-la-antropofagia/},
+  urldate = {2026-12-29}
+}
+
+@book{agamben2025,
+  author     = {Agamben, Giorgio},
+  title      = {The Signature of All Things: On Method},
+  translator = {d'Isanto, Luca and Attell, Kevin},
+  edition    = {1. ed. em brochura},
+  publisher  = {Zone Books},
+  address    = {Brooklyn, NY},
+  year       = {2025}
+}
+""",
+        encoding="utf-8",
+    )
+    actual = pandoc(
+        "--citeproc", "--csl", STYLE, "--bibliography", bib,
+        "--metadata=lang:pt-BR", "--wrap=none", "-t", "plain",
+        source="---\nnocite: '@*'\n---\n\n[@huygebaert2015a; @huygebaert2015b]\n",
+    )
+    assert "a2015" not in actual
+    assert "b2015" not in actual
+    assert "2015a" in actual
+    assert "2015b" in actual
+    assert ".," not in actual
+    assert "brochura ed." not in actual
+    assert "1. ed. em brochura." in actual
+    assert "Tradução: Luca D’Isanto; Kevin Attell." in actual
