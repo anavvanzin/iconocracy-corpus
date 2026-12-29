@@ -136,7 +136,7 @@ pandoc:
 
 #### [C] Polo direito — O corpo normativo
 
-**Imagem:** Louis-Oscar Roty, *La Semeuse*, 1897. Moeda de 1 franc (FR-038, enriquecido pela ficha LPAI com URL). Objeto distinto do *selo definitivo* de 1903 (item `4e0ca57a`), discutido em 7.1.
+**Imagem:** Louis-Oscar Roty, *La Semeuse*, 1897. Moeda de 1 franc (FR-SEM-1898, enriquecido pela ficha LPAI com URL). Objeto distinto do *selo definitivo* de 1903 (item `4e0ca57a`), discutido em 7.1.
 
 **Texto de painel (250 palavras):**
 
@@ -215,7 +215,7 @@ pandoc:
 
 #### [D] Contraponto inferior — A travessia bem-sucedida
 
-**Imagem:** Louis-Oscar Roty, *La Semeuse*, 1897. Moeda de 1 franc. (FR-038)
+**Imagem:** Louis-Oscar Roty, *La Semeuse*, 1897. Moeda de 1 franc. (FR-SEM-1898)
 
 **Texto de painel (250 palavras):**
 
@@ -229,7 +229,7 @@ pandoc:
 >
 > O Zwischenraum, neste painel, é o *cemitério das alegorias mal-nascidas*. Corpos que nele persistem apodrecem como moeda circulante que não pode ser exibida. As objeções morais e práticas documentadas contra o Educational Series e a sua substituição pela série de 1899 — sem ordem de recolhimento verificada — são o gesto forense de um sistema que reconhece, em sua própria produção, a impossibilidade de realizar o Contrato Racial Visual como contrato cumprido: o corpo ali presente é demasiado branco para ser exótico, demasiado vivo para ser abstrato, demasiado educador para ser inocente. A solução americana — o deslocamento relativo da Feminilidade de Estado para figuras masculinas ou abstrações espectrais no papel-moeda e na propaganda — desloca o problema para fora do campo iconocrático feminino, sem resolvê-lo; a moeda corrente (Standing Liberty, Walking Liberty) e o cartaz civil (Columbia Calls) conservam o corpo feminino que o papel-moeda abandonou.
 >
-> Na travessia francesa exemplificada por FR-038, a dessexualização é conquista operacional; o caso americano demonstra que a incompletude é mais grave que a ausência. A *Seated Liberty* incompleta é mais perigosa que a *Semeuse* completa porque oferece, como promessa, uma corporalidade que não pode cumprir — e é dessa promessa frustrada que nasce o recalque. O limiar da dessexualização opera, neste painel, como fronteira de *suporte*: as alegorias que o cruzam persistem no meio em que cruzaram; as que falham são substituídas ou redesenhadas — enterradas vivas apenas no arquivo daquele suporte.
+> Na travessia francesa exemplificada por FR-SEM-1898, a dessexualização é conquista operacional; o caso americano demonstra que a incompletude é mais grave que a ausência. A *Seated Liberty* incompleta é mais perigosa que a *Semeuse* completa porque oferece, como promessa, uma corporalidade que não pode cumprir — e é dessa promessa frustrada que nasce o recalque. O limiar da dessexualização opera, neste painel, como fronteira de *suporte*: as alegorias que o cruzam persistem no meio em que cruzaram; as que falham são substituídas ou redesenhadas — enterradas vivas apenas no arquivo daquele suporte.
 
 ### 9.4.3 — Itens corpus identificados
 
@@ -238,7 +238,7 @@ pandoc:
 | Gobrecht / Hughes, *Seated Liberty* | US-SEATED-1840 | normativo (falho) | estimado — não validado | Polo esquerdo: limiar inacabado, corpo que resiste à purificação |
 | Low, *History Instructing Youth* | US-EDUC-1896-01 | fundacional (regresso em regime normativo) | estimado — não validado | Polo direito: catástrofe performativa do corpo pedagógico vivo |
 | Flagg, *Wake Up America* (Columbia adormecida) | US-011 | militar (convocação pelo sono) | estimado — não validado | Polo direito: sono como chamado ao despertar (leitura da tese: desistência) |
-| Roty, *La Semeuse* | FR-038 | normativo (traj. → militar) | estimado — não validado | Contraponto: travessia bem-sucedida do limiar da dessexualização |
+| Roty, *La Semeuse* | FR-SEM-1898 | normativo (traj. → militar) | estimado — não validado | Contraponto: travessia bem-sucedida do limiar da dessexualização |
 
 ---
 
