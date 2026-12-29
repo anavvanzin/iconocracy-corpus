@@ -5,7 +5,7 @@ capitulo: 9
 status: "rascunho"
 palavras: 9384
 citacoes: 0
-updated: "2026-12-28"
+updated: "2026-12-29"
 pandoc:
   reference-doc: "template.docx"
   csl: "abnt.csl"
@@ -116,7 +116,7 @@ pandoc:
 
 #### [A] Polo esquerdo — O corpo fundacional
 
-**Imagem:** Décio Villares, *Cabeça da República*, s.d. ("[19–]" no registro do custodiante; c. 1900 no registro NYU). Óleo sobre tela. Museu Histórico Nacional, inv. 6411, Rio de Janeiro. (BR-005)
+**Imagem:** Décio Villares, *Cabeça da República*, s.d. ("[19–]" no registro do custodiante; c. 1900 no registro NYU). Óleo sobre tela, 97,40 × 76,70 cm. Museu Histórico Nacional, inv. 6411 (Proc. 16/1941), Rio de Janeiro. (BR-005)
 
 **Texto de painel (300 palavras):**
 
@@ -199,7 +199,7 @@ pandoc:
 
 #### [C] Polo direito — A catástrofe performativa e a morte programática
 
-**Imagens:** (1) Will Hicok Low (desenho), *History Instructing Youth*, nota de 1 dólar, Educational Series, 1896. (US-EDUC-1896-01); (2) James Montgomery Flagg, *Wake Up America* (Columbia adormecida; modelo: Mary Arthur), 1917. Propaganda de guerra. (US-011)
+**Imagens:** (1) Will Hicok Low (desenho) / Charles Schlecht (gravura, BEP), *History Instructing Youth*, nota de 1 dólar, Educational Series, 1896. (US-EDUC-1896-01); (2) James Montgomery Flagg, *Wake Up America* (Columbia adormecida; modelo: Mary Arthur), 1917. Propaganda de guerra. (US-011)
 
 **Texto de painel (550 palavras):**
 
@@ -236,7 +236,7 @@ pandoc:
 | Item | ID | Regime | Codificação (status) | Função no painel |
 |:---|:---|:---|:---|:---|
 | Gobrecht / Hughes, *Seated Liberty* | US-SEATED-1840 | normativo (falho) | estimado — não validado | Polo esquerdo: limiar inacabado, corpo que resiste à purificação |
-| Low, *History Instructing Youth* | US-EDUC-1896-01 | fundacional (regresso em regime normativo) | estimado — não validado | Polo direito: catástrofe performativa do corpo pedagógico vivo |
+| Low / Schlecht (BEP), *History Instructing Youth* | US-EDUC-1896-01 | fundacional (regresso em regime normativo) | estimado — não validado | Polo direito: catástrofe performativa do corpo pedagógico vivo |
 | Flagg, *Wake Up America* (Columbia adormecida) | US-011 | militar (convocação pelo sono) | estimado — não validado | Polo direito: sono como chamado ao despertar (leitura da tese: desistência) |
 | Roty, *La Semeuse* | FR-SEM-1898 | normativo (traj. → militar) | estimado — não validado | Contraponto: travessia bem-sucedida do limiar da dessexualização |
 
@@ -345,7 +345,7 @@ pandoc:
 
 #### [A] Polo esquerdo — O corpo impossível (a origem)
 
-**Imagem:** Décio Villares, *Cabeça da República*, s.d. ("[19–]" no registro do custodiante; c. 1900 no registro NYU). Óleo sobre tela. Museu Histórico Nacional, inv. 6411, Rio de Janeiro. (BR-005)
+**Imagem:** Décio Villares, *Cabeça da República*, s.d. ("[19–]" no registro do custodiante; c. 1900 no registro NYU). Óleo sobre tela, 97,40 × 76,70 cm. Museu Histórico Nacional, inv. 6411 (Proc. 16/1941), Rio de Janeiro. (BR-005)
 
 **Texto de painel (300 palavras):**
 
