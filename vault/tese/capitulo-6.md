@@ -1,17 +1,3 @@
----
-titulo: "Análise Quantitativa: Padrões Iconométricos"
-parte: "III - Resultados"
-capitulo: 6
-status: "rascunho"
-palavras: 1141
-citacoes: 0
-updated: "2026-12-28"
-pandoc:
-  reference-doc: "template.docx"
-  csl: "abnt.csl"
-  bibliography: "references.bib"
----
-
 # CAPÍTULO 6
 
 ## ANÁLISE QUANTITATIVA: O PANORAMA ICONOMÉTRICO
@@ -44,45 +30,50 @@ Os Estados Unidos (9,5%), a Alemanha (8,0%) e o Reino Unido (6,8%) completam o n
 
 #### 6.1.2 Distribuição por Regime Iconocrático
 
-A classificação dos itens conforme a tipologia proposta no Capítulo 2 revela que o **Regime FUNDACIONAL** é a categoria mais populosa, com **164 registros (48,8%)**. Isso reflete a natureza do corpus, focado em momentos de ruptura e estabelecimento de novas ordens jurídicas (Revoluções, Proclamações, Constituições), onde a imagem feminina é convocada para personificar a soberania nascente.
+A classificação dos itens conforme a tipologia proposta no Capítulo 2 distribui 321 registros pelos três regimes analíticos da tese. O **Regime FUNDACIONAL** é a categoria mais populosa, com **164 registros (48,8% do instantâneo de 336 itens)**. Isso reflete a natureza do corpus, atento a momentos de ruptura e estabelecimento de novas ordens jurídicas (Revoluções, Proclamações, Constituições), em que a imagem feminina é convocada para personificar a soberania nascente.
 
-O **Regime NORMATIVO**, responsável pela rotinização burocrática da imagem em selos, moedas e repartições, representa **30,7% (103 registros)**. O **Regime MILITAR**, que assinala o endurecimento morfológico em contextos de crise ou projeção imperial, compõe **16,1% (54 registros)** do catálogo. Por fim, as **CONTRA-ALEGORIAS** (4,5%, 15 registros) funcionam como o grupo de controle que demonstra, por subversão, os limites da "purificação" estatal.
+O **Regime NORMATIVO**, associado à rotinização burocrática da imagem em selos, moedas e repartições, representa **103 registros (30,7%)**. O **Regime MILITAR**, que reúne imagens vinculadas a mobilização bélica, propaganda de guerra ou projeção imperial, compõe **54 registros (16,1%)** — subconjunto sujeito à revisão documental de cada dossiê antes de generalizações comparativas mais amplas. À parte dos três regimes analíticos, **15 registros (4,5%)** classificados como **contra-alegoria** operam exclusivamente como teste crítico da tipologia, e não como quarto regime nem grupo de controle estatístico, permitindo examinar por subversão, sátira ou reencarnação os limites da purificação estatal.
 
 #### 6.1.3 Arco Temporal e Densidade Iconográfica
 
-O arco temporal do catálogo estende-se por mais de sete séculos (1239–2021) — os itens fora do recorte 1800–2000 funcionam como comparadores arqueológicos e contemporâneos —, mas sua densidade analítica concentra-se entre **1860 e 1920** (mais da metade dos 295 itens datados), período que coincide com a consolidação do Estado-nação moderno e a expansão industrial da imagem estatal. A década de **1910**, marcada pela Primeira Guerra Mundial, é o ponto de maior densidade (**36 registros datados**), evidenciando a mobilização máxima do corpo alegórico em contextos de conflito (Regime MILITAR).
+O arco temporal do catálogo estende-se por mais de sete séculos (1239–2021) — os itens fora do recorte 1800–2000 funcionam como comparadores arqueológicos e contemporâneos. No instantâneo analítico de 21 de setembro de 2026 (336 itens; o catálogo operacional alcançou 337 registros com uma adição posterior em dezembro de 2026), **295 itens possuem datação fechada** e **41 registros (12,2%) permanecem sem datação fechada**. A densidade analítica concentra-se entre **1860 e 1920** (mais da metade dos 295 itens datados), período que coincide com a consolidação do Estado-nação moderno e a expansão industrial da imagem estatal. A década de **1910**, marcada pela Primeira Guerra Mundial, é o ponto de maior densidade (**36 registros datados**).
 
-Em termos de conteúdo iconográfico, o código **ICONCLASS 48C51** — namespace interno do projeto para a personificação feminina em contexto político (nota verificada na API oficial do Iconclass em 2026-06-26: no sistema oficial, 48C51 = `'painting'`; os códigos oficiais pertinentes presentes no corpus são 44B62 e 11M44) — é a âncora do corpus, aparecendo em **22,6%** das ocorrências codificadas (76 de 336 registros no instantâneo de 2026-09-21). Essa convergência demonstra que, independentemente das variações nacionais, o uso da feminilidade como tecnologia de representação política segue um léxico compartilhado, o que justifica a aplicação de um protocolo comparativo global.
+No plano descritivo da indexação iconográfica, **76 de 336 registros (22,6% do catálogo total)** traziam a etiqueta interna `48C51`, utilizada no projeto para sinalizar personificações femininas em contexto político. Conforme verificado na API oficial do Iconclass em junho de 2026, `48C51` não corresponde a essa categoria no sistema oficial (onde designa `'painting'`), razão pela qual não é tratado aqui como classe Iconclass oficial nem como prova de um léxico iconográfico compartilhado; para a indexação controlada, o protocolo remete aos códigos oficiais pertinentes presentes no corpus (`44B62` e `11M44`).
 
 ---
 
 ### 6.2 O Endurecimento sob Exame: a matriz dos itens âncora
 
-A Tabela 2 apresenta observações ordinais por dimensão, sem escore global. As comparações são hipóteses a verificar no ledger de codificação e nos dossiês; não estabelecem correlação ou gradiente agregado.
+A Tabela 1 apresenta observações ordinais por dimensão para quatro registros exemplares, sem escore global. As comparações constituem hipóteses de trabalho a verificar nos inventários verbais e nos dossiês documentais; não estabelecem correlação ou gradiente agregado.
 
-**Tabela 2 — Matriz de Endurecimento dos 4 Itens Âncora**
+**Tabela 1 — Matriz de Endurecimento dos 4 Itens Âncora**
 
-| Indicador | Justiça STF (BR-009) | Brasão República (SCOUT-562) | British Trade Dollar (UK-TRADE-1895) | Navigation et Commerce (FR-094) |
+| Indicador | Justiça STF (BR-009) | Brasão República (SCOUT-562) | British Trade Dollar (UK-TRADE-1895)* | Navigation et Commerce (FR-094) |
 |---|:---:|:---:|:---:|:---:|
-| Desincorporação | 2 | 3 | 2 | 0 [Codificação pendente] |
-| Rigidez postural | 2 | 0 | 2 | 0 [Codificação pendente] |
-| Dessexualização | 2 | 0 | 2 | 0 [Codificação pendente] |
-| Uniformização facial | 2 | 0 | 1 | 0 [Codificação pendente] |
-| Heraldização | 1 | 3 | 1 | 0 [Codificação pendente] |
-| Enquadramento arquitetônico | 2 | 0 | 0 | 0 [Codificação pendente] |
-| Apagamento narrativo | 3 | 3 | 2 | 0 [Codificação pendente] |
-| Monocromatização | 2 | 2 | 0 | 0 [Codificação pendente] |
-| Serialidade | 3 | 3 | 2 | 0 [Codificação pendente] |
-| Inscrição estatal | 3 | 3 | 1 | 0 [Codificação pendente] |
+| Desincorporação | 2 | 3 | 2 | — |
+| Rigidez postural | 2 | 0 | 2 | — |
+| Dessexualização | 2 | 0 | 2 | — |
+| Uniformização facial | 2 | 0 | 1 | — |
+| Heraldicização | 1 | 3 | 1 | — |
+| Enquadramento arquitetônico | 2 | 0 | 0 | — |
+| Apagamento narrativo | 3 | 3 | 2 | — |
+| Monocromatização | 2 | 2 | 0 | — |
+| Serialidade | 3 | 3 | 2 | — |
+| Inscrição estatal | 3 | 3 | 1 | — |
 
-Os valores separados sugerem perguntas sobre formalização burocrática e corporalidade. A relação com universalidade jurídica e dominação ultramarina exige comparação qualitativa de casos, sem inferir correlação a partir de um número agregado. [RECHECAGEM PENDENTE: conferir proveniência das observações e inventários verbais.]
+*\*Codificação preliminar pendente de revisão.*  
+*Nota: Em `FR-094`, o travessão (`—`) indica codificação pendente de importação — sem inserção de zeros para observação ausente, conforme regra metodológica. Em `SCOUT-562` (brasão não figurativo codificado sem figura humana feminina), os zeros nas dimensões corporais (rigidez postural, dessexualização, uniformização facial e enquadramento arquitetônico) registram inaplicabilidade figurativa. Em `UK-TRADE-1895` (codificação preliminar pendente de revisão), o valor `0` em monocromatização reflete registro preliminar não validado visualmente.*
+
+Os valores separados sugerem perguntas sobre formalização burocrática e corporalidade. A relação com universalidade jurídica e dominação ultramarina exige comparação qualitativa de casos, sem inferir correlação a partir de um número agregado.[^cap6-ledger]
 
 ---
 
 ### 6.3 Nota metodológica: o congelamento analítico de N=145
 
-As distribuições deste capítulo referem-se ao instantâneo de trabalho de setembro de 2026: 336 itens no ledger operacional, dos quais 286 com codificação de purificação. **N=145 designa um recorte anterior e menor** — o congelamento analítico sobre o qual foi conduzida a primeira análise estatística da pesquisa, e sobre o qual se fez o diagnóstico do instrumento descrito no Capítulo 4, §2.6.
+As distribuições deste capítulo referem-se ao instantâneo de trabalho de setembro de 2026: 336 itens no catálogo operacional, dos quais 286 com codificação de purificação. **N=145 designa um recorte anterior e menor** — o congelamento analítico sobre o qual foi conduzida a primeira análise estatística da pesquisa, e sobre o qual se fez o diagnóstico do instrumento descrito no Capítulo 4, §4.6.
 
-Esse congelamento não é o tamanho da pesquisa e não deve ser lido como denominador dos percentuais apresentados em §6.1. Ele antecede a incorporação dos itens que elevaram o corpus ao patamar atual e permanece registrado como a etapa em que o instrumento de dez indicadores estava em calibragem. Os demais conjuntos citados na tese seguem a mesma lógica: N=165 designa uma etapa intermediária, N=106 o lote inicial de março de 2026 e N=20 as duas rodadas de recodificação de abril de 2026 (Capítulo 4, §4.6). Nenhum desses números deve ser intercambiado com os 336 itens do instantâneo analítico de 2026-09-21 (o ledger operacional alcançou 337 registros em dezembro de 2026), nem tratado como tamanho definitivo da pesquisa.
+Esse congelamento não é o tamanho da pesquisa e não deve ser lido como denominador dos percentuais apresentados em §6.1. Ele antecede a incorporação dos itens que elevaram o corpus ao patamar atual e permanece registrado como a etapa em que o instrumento de dez indicadores estava em calibragem. Os demais conjuntos citados na tese seguem a mesma lógica: N=165 designa uma etapa intermediária, N=106 o lote inicial de março de 2026 e N=20 as duas rodadas de recodificação de abril de 2026 (Capítulo 4, §4.6). Nenhum desses números deve ser intercambiado com os 336 itens do instantâneo analítico de 21 de setembro de 2026 (o catálogo operacional alcançou 337 registros com a adição posterior de dezembro de 2026), nem tratado como tamanho definitivo da pesquisa.
 
-A verificação que motivou a separação entre indicadores morfológicos e materiais (Capítulo 4, §2.3) foi feita sobre esse recorte: a *monocromatização*, computada sobre o conjunto, não distinguia os regimes; controlada pelo suporte, distinguia-os com força. O resultado tem estatuto de calibragem interna, não de prova. Ele não é reproduzido aqui como escore agregado, porque a agregação dos dez indicadores foi aposentada como afirmação probatória em 28 de julho de 2026 (Capítulo 4, §2.3).
+A verificação que motivou a separação entre indicadores morfológicos e materiais (Capítulo 4, §4.3) foi feita sobre esse recorte: a *monocromatização*, computada sobre o conjunto, não distinguia os regimes; controlada pelo suporte, distinguia-os com força. O resultado tem estatuto de calibragem interna, não de prova. Ele não é reproduzido aqui como escore agregado, porque a agregação dos dez indicadores foi aposentada como afirmação probatória em 28 de julho de 2026 (Capítulo 4, §4.3).
+
+[^cap6-ledger]: Auditoria do ledger (dezembro de 2026): `data/processed/records.jsonl` soma 337 registros (o registro adicional `dfe19295` corresponde a uma segunda entrada catalográfica de *Alegoria à Lei de 13 de Maio de 1888 (estudo)*, sem codificação de purificação, distinta de `06ffa064`, elevando o Brasil a 73 registros e o rótulo interno `48C51` a 77 ocorrências); o instantâneo analítico de 21 de setembro de 2026 (336 itens; 286 linhas em `purification.jsonl`, incluindo entradas pendentes ou marcadas `vault-import`) permanece o denominador fixo das distribuições de §6.1.

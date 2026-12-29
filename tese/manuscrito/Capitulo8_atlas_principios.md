@@ -12,24 +12,24 @@ pandoc:
   bibliography: "references.bib"
 ---
 
-# Capítulo 8 — O Atlas Iconocrático: Princípios e Arquitetura
+# CAPÍTULO 8
 
-> **Estado:** rascunho autoral de 2026-07-08. Este capítulo expõe os *princípios* de construção do
-> Atlas; os oito painéis concretos que deles resultam são desenvolvidos no Capítulo 9. `<!-- CITAÇÃO
-> PENDENTE -->` marca pontos que exigem inserir referência antes da entrega.
+## O ATLAS ICONOCRÁTICO: PRINCÍPIOS E ARQUITETURA
+
+---
 
 Os capítulos anteriores forneceram a moldura conceitual (Parte I), o protocolo iconométrico (Parte II)
-e os resultados — a distribuição quantitativa do endurecimento (Cap. 6) e a leitura iconológica dos
+e os resultados — a distribuição descritiva do corpus (Cap. 6) e a leitura iconológica dos
 casos paradigmáticos (Cap. 7). Resta o problema da *síntese*: como apresentar, num só dispositivo, um
 argumento que é simultaneamente serial (o mesmo motivo repetido em milhares de suportes) e singular
 (cada objeto uma leitura), quantitativo (dez indicadores ordinais) e qualitativo (três níveis de
-Panofsky), diacrônico (1800–2000) e estrutural (uma operação atemporal de Purificação Clássica)? A
+Panofsky), diacrônico (1800–2000) e estrutural (uma operação recorrente na modernidade de Purificação Clássica)? A
 prosa linear do capítulo não dá conta: ela obriga a narrar em sequência o que se dá em simultaneidade.
 É para esse problema que a tese recorre a um dispositivo herdado de Aby Warburg — o *Bilderatlas* — e o
 reconstrói como **Atlas Iconocrático**. Este capítulo expõe os princípios dessa reconstrução; o
 Capítulo 9 apresenta os oito painéis que dela resultam.
 
-## 8.1 — Do Mnemosyne ao Atlas Iconocrático: herança e adaptação
+### 8.1 Do Mnemosyne ao Atlas Iconocrático: herança e adaptação
 
 > **Tese parcial.** O Atlas Iconocrático não é uma aplicação do método de Warburg a um novo material,
 > mas uma *reoperação jurídica* dele: herda a montagem, a Pathosformel e o Nachleben, mas substitui a
@@ -42,11 +42,11 @@ O *Bilderatlas Mnemosyne*, deixado inacabado por Warburg em 1929, propõe uma fo
 não passa pela frase: pranchas de tela negra sobre as quais se justapõem fotografias de obras de épocas
 e suportes heterogêneos — moedas antigas ao lado de gravuras renascentistas, selos ao lado de recortes
 de jornal —, agrupadas não por escola, autor ou cronologia, mas por *afinidade de gesto*
-[@warburg2000]. O conceito que organiza essas afinidades é o de **Pathosformel**: fórmulas visuais de
+(WARBURG, 2000). O conceito que organiza essas afinidades é o de **Pathosformel**: fórmulas visuais de
 intensidade afetiva — a ninfa em movimento, o corpo em lamento — que sobrevivem e retornam através dos
 séculos, migrando de suporte em suporte. Essa sobrevivência é o **Nachleben**: não a permanência inerte
 de um motivo, mas o seu retorno como revenant, carregado de uma energia que a cultura oficial julgava
-sepultada [@didihuberman2002]. E o lugar onde essa energia se torna legível não é a imagem isolada, mas
+sepultada (DIDI-HUBERMAN, 2002). E o lugar onde essa energia se torna legível não é a imagem isolada, mas
 o intervalo entre duas imagens — o **Zwischenraum**, o "espaço-entre" cuja teorização própria a §8.3
 retoma.
 
@@ -68,7 +68,7 @@ exige documentação histórica; a cronologia e a cardinalidade não a demonstra
 O inventário verbal ainda incompleto mantém essas comparações como hipóteses a
 verificar nos dossiês.
 
-## 8.2 — Critérios de composição dos painéis
+### 8.2 Critérios de composição dos painéis
 
 > **Tese parcial.** Um painel do Atlas Iconocrático não é uma coleção temática de imagens semelhantes,
 > mas a *encenação de uma transição de regime*: sua composição é governada por uma regra única — polos
@@ -85,23 +85,21 @@ as Mariannes juntas, todas as Justiças juntas. Reúne-as por *deslocamento de r
 é sempre uma passagem entre dois dos regimes iconocráticos definidos no Capítulo 2 (fundacional,
 normativo, militar) ou a sua interrupção pela contra-alegoria. O Painel III do Capítulo 9, por exemplo,
 não é "o painel da Marianne", mas o painel da passagem *do corpo vivo ao corpo-máquina* — a transição
-fundacional → normativo —, e por isso justapõe a República encarnada de Villares (1889) e a Semeuse
+fundacional → normativo —, e por isso justapõe a República encarnada de Villares (c. 1900) e a Semeuse
 perfilada de Roty (1897), objetos que a iconografia convencional jamais aproximaria. O motivo é o
 pretexto; o argumento é a trajetória.
 
 **Segundo, o critério dos polos e do contraponto.** A arquitetura material do painel — herdada da
 prancha warburguiana, mas disciplinada — dispõe os objetos em posições argumentativas, não decorativas.
-Um **polo esquerdo** marca o ponto de partida da transição (o corpo menos endurecido); um **polo
-direito** marca o ponto de chegada (o corpo mais endurecido); e um **contraponto inferior** exibe um
+Um **polo esquerdo** marca o polo de menor fixidez formal e maior carga narrativa na passagem examinada; um **polo
+direito** marca o polo de maior fixidez institucional e serialidade; e um **contraponto inferior** exibe um
 objeto que *falha* ou *resiste* à operação — a alegoria que não cruza o limiar, a figura que conserva
-corporalidade, a contra-alegoria que subverte a fórmula. A escolha dos polos deve ser justificada por atributos nomeados, suporte e contexto, sem ordenar casos por intensidade agregada.
-
-> **[RECHECAGEM PENDENTE — 29/09/2026]** A passagem acima conserva uma hipótese de leitura, sem valor probatório de agregado. Qualquer comparação de intensidade, gradiente ou trajetória permanece suspensa até ser justificada por indicadores separados, imagem, suporte e inventário verbal documentado. Não usar os valores ou rankings das versões anteriores.
+corporalidade, a contra-alegoria que subverte a fórmula. A escolha dos polos é justificada por indicadores separados, atributos nomeados, suporte e contexto, sem ordenar casos por intensidade agregada.
 
 **Terceiro, o critério do texto de painel.** À imagem justapõe-se o texto — não uma legenda descritiva,
 mas um bloco curto (200–500 palavras) que enuncia a operação em curso. É aqui que a leitura iconológica
 do Capítulo 7 é condensada em argumento: o texto de polo lê o objeto nos três níveis de Panofsky
-[@panofsky1939], e o texto central — associado ao intervalo, e não a nenhuma imagem — enuncia a
+(PANOFSKY, 1939), e o texto central — associado ao intervalo, e não a nenhuma imagem — enuncia a
 *operação* que se dá entre os polos. A regra editorial, decorrente do critério da transição, é que o
 centro do painel frequentemente *não tem imagem*: o que ali se mostra não é um objeto, mas a passagem
 entre objetos. O Zwischenraum, como se verá, é literalmente um vazio composicional carregado de sentido.
@@ -113,20 +111,11 @@ falha americana do limiar da dessexualização, a petrificação em pedra e bron
 argumento imperial, a branquitude constitutiva e as fissuras contra-alegóricas. Cada painel é um teorema
 visual: uma proposição que a montagem *demonstra* em vez de apenas afirmar.
 
-## 8.3 — O Zwischenraum como princípio estruturante
+### 8.3 O Zwischenraum como princípio estruturante
 
-> **Tese parcial.** No Atlas Iconocrático, o Zwischenraum deixa de ser o "espaço-entre" contemplativo de
-> Warburg — o intervalo onde o pensamento respira — e torna-se o *lugar da operação*: o vazio entre os
-> polos do painel não separa duas imagens, mas nomeia o sítio onde a Purificação Clássica se realiza como
-> negociação invisível. O Zwischenraum é, na tese, um conceito jurídico-visual: o espaço em que o corpo
-> feminino histórico é extraído e substituído pela sua fórmula de Estado, sem que a substituição jamais
-> se dê a ver como ato.
+> **Tese parcial.** No Atlas Iconocrático, o *Zwischenraum* deixa de ser apenas o "espaço-entre" contemplativo de Warburg — o intervalo onde o pensamento mantém distância crítica — e torna-se o *lugar da operação*: o vazio entre os polos do painel não separa duas imagens, mas nomeia o sítio onde a Purificação Clássica se realiza como negociação invisível. O *Zwischenraum* é, na tese, um conceito jurídico-visual: o espaço em que o corpo feminino histórico é extraído e substituído pela sua fórmula de Estado, sem que a substituição jamais se dê a ver como ato.
 
-Warburg concebia o *Denkraum* — o espaço de pensamento — e o *Zwischenraum* como intervalos de
-distância: a civilização, para ele, media-se pela capacidade de manter distância entre o sujeito e o
-objeto de terror, e o intervalo entre as imagens da prancha era o correlato metodológico dessa distância
-[@warburg2000; @didihuberman2002] [VERIFICAR: "Zwischenraum" como termo do próprio Warburg é mais elaboração didi-hubermaniana do que uso documentado; conferir as passagens citadas]. O Atlas Iconocrático conserva a topologia — o sentido está no
-intervalo, não nos termos — mas inverte a sua função. O Zwischenraum iconocrático não é o espaço onde o
+Warburg recorria ao *Denkraum der Besonnenheit* (espaço de pensamento da ponderação) e cunhou, em nota de trabalho de 1929 reconstruída via Gombrich, a expressão *"Ikonologie des Zwischenraumes"* (iconologia do intervalo), articulada por Didi-Huberman (2002) na leitura do *Bilderatlas Mnemosyne* (cf. CIRLOT, 2018; GOMBRICH, 1970, p. 253).[^cap8-zwischenraum] O Atlas Iconocrático conserva a topologia — o sentido está no intervalo, não nos termos — mas inverte a sua função. O Zwischenraum iconocrático não é o espaço onde o
 pensamento se protege do páthos; é o espaço onde o *poder opera sem ser visto*. Entre a República
 encarnada e a Semeuse perfilada não há apenas uma distância a contemplar: há uma **operação** — a
 conversão do corpo em função, da carne em protocolo, do sujeito histórico em máquina de perpetuação
@@ -139,14 +128,11 @@ painel torna visível essa invisibilidade ao materializá-la como vazio central:
 *produzir*, no intervalo, a operação que a cultura oficial recalcou. A **segunda** é a *reversibilidade
 truncada*: o Zwischenraum tem direção. Ele conduz do corpo vivo ao corpo-máquina, e a resistência a essa
 direção — o corpo que se recusa a atravessar o intervalo — não o inverte, mas o interrompe, produzindo a
-contra-alegoria. O Painel IV do Capítulo 9 nomeia essa interrupção com precisão clínica: o Zwischenraum
-como "cemitério das alegorias mal-nascidas", onde os corpos que falham em cruzar o limiar da
-dessexualização apodrecem como moeda que não pode circular. A **terceira** é a *carga jurídica*: o que
+contra-alegoria. O Painel IV do Capítulo 9 analisa essa interrupção como zona de impasse das alegorias que não cruzam o limiar da dessexualização e sofrem deslocamento relativo para outros suportes. A **terceira** é a *carga jurídica*: o que
 atravessa o intervalo não é uma emoção que retorna, mas um contrato que se reencena. O Nachleben
 iconocrático é a sobrevivência do Contrato Sexual Visual — e, na sua dimensão racializada, do Contrato
 Racial Visual (Cap. 3) — através de cada nova cunhagem. O corpo que reaparece no polo direito do painel
-é o mesmo que foi excluído do foro no polo esquerdo: a alegoria sobrevive porque a mulher real
-desapareceu.
+corresponde ao contrato pelo qual as mulheres concretas permaneceram historicamente afastadas do foro decisório: a alegoria permanece estável mesmo onde o acesso efetivo das mulheres às instituições de poder é restrito ou tardio.
 
 É essa terceira propriedade que fecha o arco de toda a Parte IV e a religa à Parte I. Se o Contrato
 Sexual Visual é a estrutura (Cap. 1), a Feminilidade de Estado o seu regime (Cap. 2) e a Purificação
@@ -156,17 +142,6 @@ linear que a naturalizaria. Montar o Atlas é, nesse sentido, um gesto crítico 
 ao dispor a série no espaço e obrigar o olhar a percorrer o intervalo, o Atlas desfaz a naturalização
 que a circulação cotidiana das moedas, dos selos e dos monumentos havia consumado. Ele devolve à
 alegoria a sua história — e, com ela, a pergunta que o contrato visual tornara imperceptível: por que o
-poder tem rosto de mulher, e por que essa mulher jamais teve o poder.
+poder se figurou com rosto de mulher, e por que as mulheres concretas foram historicamente excluídas desse poder.
 
----
-
-> **Pendências deste capítulo (para polimento perto da entrega):**
-> 1. **Referências Warburg/Nachleben** — confirmar que `warburg2000` e `didihuberman2002` cobrem as
->    passagens citadas (Bilderatlas Mnemosyne; Pathosformel/Nachleben/Denkraum); inserir edição
->    específica do *Bilderatlas* se necessário via `zotero-cite`.
-> 2. **Coerência com o Cap. 9** — garantir que a numeração e os títulos dos oito painéis referenciados
->    aqui (Gênese, Justitia, Domesticação, endurecimento/limiar, Pedra e Bronze, Balança e Império,
->    Branquitude, Fissuras) permaneçam idênticos aos do Cap. 9 quando este for consolidado.
-> 3. **Não ceder autoria** dos quatro conceitos originais (Contrato Sexual Visual, Feminilidade de
->    Estado, Contrato Racial Visual, Purificação Clássica) a Warburg/Mondzain: Warburg fornece o
->    *dispositivo* (montagem), não os conceitos.
+[^cap8-zwischenraum]: Nota filológica: a reconstrução do *Bilderatlas Mnemosyne* de 2020 (Ohrt & Heil, Hatje Cantz; 63 pranchas e 971 imagens recuperadas a partir da coleção fotográfica do Warburg Institute) evidencia que os painéis físicos de 1929 não sobreviveram, constituindo a edição atual uma remontagem documental. A fórmula *"Ikonologie des Zwischenraumes"* é registrada por via secundária a partir de Gombrich (1970, p. 253), e sua ênfase como categoria metodológica central resulta sobretudo da leitura crítica de Didi-Huberman (2002) e da apropriação autoral desta tese.

@@ -139,7 +139,7 @@ A imagem que não apenas representa mas **institui** o sujeito jurídico — a f
 Governo **pela imagem**: regime de poder em que a autoridade se exerce pela produção e gestão de ícones. A tese desloca o termo de Mondzain para o campo **jurídico-penal**.
 
 ### Visiocracia
-🔸 **Mobilizado** (Goodrich, 2013) · *Cap. 1* <!-- corrigido 2026-09-22: o verbete dizia 2014, divergindo da tabela terminológica, da referência @goodrich2013a e do Cap. 1; [VERIFICAR dados exatos da publicação na fonte] -->
+🔸 **Mobilizado** (Goodrich, 2013a) · *Cap. 1* <!-- confirmado 2026-12-29: 'Visiocracy: On the Futures of the Fingerpost' foi publicado em Critical Inquiry, v. 39, n. 3, p. 498–531, 2013 (goodrich2013a); obra distinta de Legal Emblems and the Art of Law (Cambridge UP, online out. 2013 / impresso 2014, goodrich2013b) -->
 
 Poder exercido pelo **visual** na cultura jurídica; a dimensão estética do direito. Interlocução com a estética jurídica de Peter Goodrich.
 

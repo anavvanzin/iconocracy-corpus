@@ -4,17 +4,17 @@
 
 ---
 
-> *"Es ist der Raum zwischen den Bildern, in dem man denken muß."*
-> — Aby Warburg, sobre o Atlas Mnemosyne (reconstrução de Didi-Huberman, 2002 [VERIFICAR: obra e página da reconstrução])
+> *"Ikonologie des Zwischenraumes."*
+> — Aby Warburg, nota de trabalho de 1929 (cit. em GOMBRICH, 1970, p. 253; cf. DIDI-HUBERMAN, 2002)[^cap4-epigrafe-warburg]
 
 > *"L'économie de l'icône est une économie du regard et du pouvoir."*
-> — Marie-José Mondzain, *Image, icône, économie* (2002, p. 28) [VERIFICAR: conferir citação e página]
+> — Paráfrase programática a partir de Marie-José Mondzain, *Image, icône, économie* (1996; trad. ingl. 2005)[^cap4-epigrafe-mondzain]
 
 ---
 
 ### 4.1 Por que medir o corpo alegórico: uma iconometria para o Direito
 
-Se o Capítulo 1 demonstrou que o contrato sexual possui uma dimensão visual — que a hipervisibilidade alegórica feminina compensa a invisibilidade cívica das mulheres reais —, resta agora a questão de *como* tornar essa hipótese verificável. Como medir, de maneira auditável e replicável, o grau em que o corpo alegórico feminino é instrumentalizado pelo Estado?
+Se o Capítulo 1 formulou a hipótese interpretativa de que o contrato sexual possui uma dimensão visual — na qual a hipervisibilidade alegórica feminina pode operar como contrapartida estética da invisibilidade cívica das mulheres reais —, resta agora a questão de *como* tornar essa hipótese analiticamente controlável e verificável. Como avaliar, de maneira auditável e replicável, o grau em que o corpo alegórico feminino é instrumentalizado pelo Estado?
 
 A resposta proposta por esta tese é uma *iconometria jurídica*: um protocolo de análise visual que combina a tradição iconológica de Erwin Panofsky com instrumentos quantitativos oriundos das humanidades digitais, produzindo dados ordinais sobre a morfologia do corpo alegórico que podem ser submetidos a testes estatísticos não-paramétricos. Não se trata de reduzir a imagem a números — a dimensão iconológica (o sentido profundo) permanece irredutível à contagem —, mas de criar uma camada de evidência que permita comparações sistemáticas entre países, períodos e regimes, e que identifique, por meios estatísticos, os casos paradigmáticos e os desvios que merecem análise qualitativa aprofundada.
 
@@ -32,19 +32,19 @@ Descreve o que é *visível* sem interpretação: figuras (número, gênero, pos
 
 #### Nível 2 — Iconográfico (identificação convencional)
 
-Identifica o significado convencional: qual alegoria é representada (Marianne, Britannia, Germania, Columbia, La Belgique, A República, Justitia, Libertas), qual tradição iconográfica é citada (romana, revolucionária, neoclássica, Art Nouveau), qual *Pathosformel* é ativa (sentada/em pé, dinâmica/estática, armada/pacífica). Neste nível integra-se a codificação ICONCLASS (VAN DE WAAL, 1973–1985). Nota de namespace, verificada na API oficial do Iconclass em 2026-06-26: **48C51 é um namespace interno do projeto** para a personificação feminina em contexto político-jurídico; no Iconclass oficial, a notação 48C51 corresponde a `'painting'`. Os códigos oficiais pertinentes presentes no corpus são 44B62 e 11M44.
+Identifica o significado convencional: qual alegoria é representada (Marianne, Britannia, Germania, Columbia, La Belgique, A República, Justitia, Libertas), qual tradição iconográfica é citada (romana, revolucionária, neoclássica, Art Nouveau), qual *Pathosformel* é ativa (sentada/em pé, dinâmica/estática, armada/pacífica). Neste nível integra-se a codificação ICONCLASS (VAN DE WAAL, 1973–1985). Nota de namespace, verificada na API oficial do Iconclass em junho de 2026: **48C51 é um rótulo interno do projeto** para a personificação feminina em contexto político-jurídico; no Iconclass oficial, a notação 48C51 corresponde a `'painting'`. Os códigos oficiais pertinentes presentes no corpus são 44B62 e 11M44.
 
 #### Nível 3 — Iconológico (interpretação jurídico-política)
 
 Interpreta o sentido profundo à luz da moldura teórica da tese: qual regime iconocrático está em operação (FUNDACIONAL, NORMATIVO, MILITAR), qual função jurídico-política a alegoria desempenha (legitimar fundação, estabilizar burocracia, projetar poder imperial), como opera o Contrato Sexual Visual, e, quando aplicável, como se manifesta a colonialidade do ver.
 
-Para ilustrar: a gravura *L'envoyé de la Justice* de Chifflart (1859, corpus FR-003) mostra, no Nível 1, uma figura masculina alada em posição cruciforme empunhando espada, com uma figura feminina luminosa segurando tocha ao fundo, a palavra "JUSTICE" inscrita no céu. No Nível 2, identifica-se uma estrutura de *delegação*: a Justiça (feminina) permanece no registro superior como presença divina, enquanto seu enviado (masculino) executa a punição no mundo material. No Nível 3, esta imagem torna explícito o mecanismo central do Contrato Sexual Visual: a alegoria feminina *autoriza* mas não *age*; o corpo masculino *executa* a violência que o corpo feminino *legitima*. O *Zwischenraum* entre as duas figuras — a distância espacial e luminosa que separa a Justiça transcendente do Enviado material — materializa a distância conceitual entre o direito abstrato e a força concreta.
+Para ilustrar: a gravura *L'envoyé de la Justice* de Chifflart (1859, corpus FR-003) mostra, no Nível 1, uma figura masculina alada em posição cruciforme empunhando espada, com uma figura feminina luminosa segurando tocha ao fundo, a palavra "JUSTICE" inscrita no céu. No Nível 2, identifica-se uma estrutura de *delegação*: a Justiça (feminina) permanece no registro superior como presença divina, enquanto seu enviado (masculino) executa a punição no mundo material. No Nível 3, esta imagem torna explícito o mecanismo central do Contrato Sexual Visual: a alegoria feminina *autoriza* mas não *age*; o corpo masculino *executa* a violência que o corpo feminino *legitima*. O *Zwischenraum* — conceito de matriz warburguiana reconstruído por Didi-Huberman (2002) — entre as duas figuras, isto é, a distância espacial e luminosa que separa a Justiça transcendente do Enviado material, materializa a distância conceitual entre o direito abstrato e a força concreta.
 
 ---
 
 ### 4.3 Os 10 indicadores de purificação
 
-O núcleo quantitativo da iconometria consiste em 10 indicadores ordinais que medem o grau de *purificação* do corpo alegórico feminino — isto é, o processo pelo qual o corpo vivo, dinâmico e individualizado é progressivamente transformado em signo estatal abstrato, rígido e serial. Cada indicador é pontuado numa escala de 0 a 3 (ausente, fraco, moderado, dominante).
+O núcleo quantitativo da iconometria consiste em 10 indicadores ordinais que registram dimensões da *purificação* do corpo alegórico feminino — isto é, da operação pela qual o corpo vivo, dinâmico e individualizado é convertido em signo estatal abstrato, rígido e serial. Cada indicador é pontuado numa rubrica ordinal de **0 a 3** (`0 = ausente`, `1 = fraco`, `2 = moderado`, `3 = dominante`). Nos indicadores morfológicos (1–7), o grau `0–1` corresponde à preservação de corpo pleno, movimento, traços individuais e cena narrativa, enquanto o grau `3` indica supressão corporal máxima, imobilidade hierática, face padronizada, recobrimento heráldico, moldura fechada ou ausência de ação. Nos indicadores materiais (8–10), o grau `0–1` assinala policromia, exemplar único ou ausência de legenda oficial, e o grau `3` designa suporte monocromático ou metálico, reprodução industrial em massa e inscrição estatal explícita.
 
 | # | Indicador | O que avalia |
 |---|-----------|-------------|
@@ -59,11 +59,11 @@ O núcleo quantitativo da iconometria consiste em 10 indicadores ordinais que me
 | 9 | **Serialidade** | Reprodução em massa (único → edição → industrial) |
 | 10 | **Inscrição estatal** | Texto/símbolos do Estado inscritos no/ao redor do corpo |
 
-O instrumento exploratório calculava um **score de endurecimento** pela média dos 10 indicadores. Esse composto foi aposentado como afirmação probatória em 28 de julho de 2026: seus valores são mantidos apenas como registro histórico. O endurecimento permanece como eixo de fixidez da iconometria, descrito por inventário verbal de atributos e indicadores distintos, sem nova agregação. Os números legados citados neste capítulo documentam etapas anteriores da pesquisa.
+Convém distinguir com precisão os dois termos conceituais deste protocolo: **Purificação Clássica** é o conceito teórico que nomeia a operação histórico-formal de extração da historicidade, da agência e da singularidade corporal; **endurecimento** designa exclusivamente a variação morfológica e material observável nos dez indicadores ordinais separados, sem constituir índice composto agregado. O instrumento exploratório inicial calculava uma pontuação composta pela média dos 10 indicadores. Esse composto foi aposentado como afirmação probatória em 28 de julho de 2026: seus valores são mantidos apenas como registro histórico. A análise trabalha, desde então, com inventário verbal de atributos e indicadores distintos, sem nova agregação. Os números legados eventualmente referidos na literatura interna do projeto documentam etapas anteriores da pesquisa.
 
 #### Indicadores morfológicos vs. indicadores materiais
 
-O diagnóstico do instrumento, aplicado aos instantâneos sucessivos do corpus (o ledger operacional, em expansão, registrou 336 itens em 2026-09-21, dos quais 286 com codificação de purificação; o congelamento analítico anterior, documentado em N=145, ver Capítulo 6, §6.3), revelou uma distinção metodologicamente importante entre dois grupos de indicadores. Os indicadores 1–7 (*desincorporação*, *rigidez*, *dessexualização*, *uniformização*, *heraldicização*, *enquadramento*, *apagamento*) medem propriedades do *corpo representado* — são indicadores **morfológicos** cuja variação reflete escolhas iconográficas deliberadas. Os indicadores 8–10 (*monocromatização*, *serialidade*, *inscrição estatal*) medem propriedades do *suporte material* — são indicadores **materiais** cuja variação pode ser determinada pelo meio (uma gravura é necessariamente monocromática; uma moeda é necessariamente serial) tanto quanto por uma escolha ideológica.
+O diagnóstico do instrumento, aplicado aos instantâneos sucessivos do corpus (o catálogo operacional registrou 336 itens em setembro de 2026, dos quais 286 no registro de purificação; o congelamento analítico anterior, documentado em N=145, ver Capítulo 6, §6.3), revelou uma distinção metodologicamente importante entre dois grupos de indicadores. Os indicadores 1–7 (*desincorporação*, *rigidez*, *dessexualização*, *uniformização*, *heraldicização*, *enquadramento*, *apagamento*) medem propriedades do *corpo representado* — são indicadores **morfológicos** cuja variação reflete escolhas iconográficas deliberadas. Os indicadores 8–10 (*monocromatização*, *serialidade*, *inscrição estatal*) medem propriedades do *suporte material* — são indicadores **materiais** cuja variação pode ser determinada pelo meio (uma gravura é necessariamente monocromática; uma moeda é necessariamente serial) tanto quanto por uma escolha ideológica.
 
 Essa distinção emergiu de forma inesperada durante o diagnóstico do instrumento, quando dois indicadores se mostraram sensíveis ao suporte material. Num instantâneo anterior do corpus (N=145, ver Capítulo 6, §6.3), a *monocromatização* não distinguia os regimes quando computada sobre o conjunto, mas passava a distinguí-los com força quando controlada pelo suporte (apenas gravuras). Essas verificações têm estatuto de calibragem interna, não de prova; o recorte N=145 está documentado no Capítulo 6, §6.3. O padrão subjacente é revelador: o regime MILITAR privilegiou cartazes policromos (propaganda requer cor para mobilizar), enquanto o regime NORMATIVO privilegiou moedas e selos monocromáticos (rotinização burocrática tende ao minimalismo cromático). O indicador mede, assim, uma interação real entre ideologia e materialidade — não um artefato.
 
@@ -81,7 +81,7 @@ Alegorias em momentos constituintes: revoluções, proclamações, rupturas cons
 
 #### Regime NORMATIVO
 
-Alegorias na rotina institucional: moedas, selos, bustos cívicos, decoração de edifícios públicos. O corpo é **estático**, **dessexualizado** e **serializado** — o busto de Marianne nos *mairies* da França (36 mil comunas [VERIFICAR: a presença universal do busto não está documentada — abrandar ou documentar]; FR-009) é o caso paradigmático. O formato do busto *é* a purificação: ele elimina fisicamente os membros, as mãos, o torso, reduzindo a figura a rosto + barrete + ombros — o mínimo semiótico.
+Alegorias na rotina institucional: moedas, selos, bustos cívicos, decoração de edifícios públicos. O corpo é **estático**, **dessexualizado** e **serializado** — o busto de Marianne difundido nas prefeituras (*mairies*) da França (como o registro `FR-009`) é o caso paradigmático. O formato do busto *é* a purificação: ele elimina fisicamente os membros, as mãos, o torso, reduzindo a figura a rosto + barrete + ombros — o mínimo semiótico.
 
 #### Regime MILITAR
 
@@ -91,13 +91,13 @@ Um achado inesperado dentro do regime MILITAR: a diferença entre artistas. O ca
 
 #### Contra-alegoria
 
-Imagens que subvertem deliberadamente o repertório alegórico oficial. O corpus inclui 7 itens classificados como contra-alegoria, que operam por três mecanismos distintos:
+Imagens que subvertem deliberadamente o repertório alegórico oficial. O corpus inclui 15 itens classificados como contra-alegoria no instantâneo de setembro de 2026, que operam por três mecanismos distintos:
 
-**Subversão por grotesco.** A *République aimable* de Félicien Rops (FR-005, 1871 [VERIFICAR: o ledger registra FR-005 como normativo — recodificação ou correção pendente]) — uma Marianne irônica, mão na cintura, lorgnette ao rosto — e a *Notre-Dame des colonies* de Jean Veber (FR-022, 1909) — uma Marianne grotescamente obesa, flanqueada por figuras colonizadas emaciadas, parodiando simultaneamente a iconografia republicana e religiosa a serviço da crítica anticolonial. A *Madame Anastasie* de André Gill (FR-031, 1874) personifica a censura como velha de tesoura — inversão deliberada de cada código da Feminilidade de Estado.
+**Subversão por grotesco.** A *République aimable* de Félicien Rops (`FR-005`, 1871)[^cap4-fr005] — uma Marianne irônica, mão na cintura, *lorgnette* ao rosto — e a *Notre-Dame des colonies* de Jean Veber (FR-022, 1909) — uma Marianne grotescamente obesa, flanqueada por figuras colonizadas emaciadas, parodiando simultaneamente a iconografia republicana e religiosa a serviço da crítica anticolonial. A *Madame Anastasie* de André Gill (FR-031, 1874) personifica a censura como velha de tesoura — inversão deliberada de cada código da Feminilidade de Estado.
 
 **Subversão por desmembramento.** *Liberty Is Not Anarchy* de Thomas Nast (US-019, 1886) — o caso mais radical de desincorporação do corpus: o corpo alegórico feminino é literalmente eliminado, reduzido a mãos gigantescas que esmagam anarquistas. A dessexualização, a uniformização facial e a desincorporação atingem o grau máximo (3) não por abstração institucional, mas por amputação — a purificação última é a ausência do corpo.
 
-**Hipótese de subversão por ausência.** *Looking Backward* (Joseph Keppler, 1893) está registrado no ledger pelo UUID `5fe9755f-2575-5eb6-8f58-914c20293cf9`, correspondente a `US-020` no registro de codificação. A entrada combina a marcação de Columbia como observada com um resumo que afirma sua ausência. Até a revisão da reprodução e das fontes, a leitura como contra-alegoria por ausência permanece uma hipótese. Para sustentá-la, será necessário demonstrar em uma série comparável a expectativa de presença de Columbia/Liberty; a temática da imigração, isoladamente, não estabelece essa convenção.
+**Hipótese de subversão por ausência.** *Looking Backward* (Joseph Keppler, 1893) está registrado no catálogo pelo código `US-020`. A entrada combina a marcação de Columbia como observada com um resumo que afirma sua ausência. Até a revisão da reprodução e das fontes, a leitura como contra-alegoria por ausência permanece uma hipótese. Para sustentá-la, será necessário demonstrar em uma série comparável a expectativa de presença de Columbia/Liberty; a temática da imigração, isoladamente, não estabelece essa convenção.
 
 Essas leituras de contra-alegoria interrogam a função das imagens: a sátira pode deslocar os atributos pelos quais a autoridade se apresenta. Cada caso exige conferir a reprodução e a documentação. A classificação e o valor composto legado não demonstram, por si, a intenção de subverter nem autorizam ordenar a força crítica das imagens.
 
@@ -109,25 +109,25 @@ Uma postura, uma inscrição e a destinação de uma estampa sustentam afirmaç�
 
 #### 4.5.1 Posição estratificada por nível panofskiano
 
-No **nível pré-iconográfico**, a descrição deve apontar os traços visíveis e as condições de acesso à reprodução. No **nível iconográfico**, a identificação de Justitia, Marianne ou de uma fórmula gestual precisa indicar o repertório histórico mobilizado e as alternativas plausíveis. No **nível iconológico**, a hipótese sobre a função jurídico-política da imagem deve articular esses registros ao contexto de produção, circulação e uso [@panofsky1939; @panofsky1955]. A estratificação distingue exigências de justificação; não dispensa a conferência factual em nenhum nível.
+No **nível pré-iconográfico**, a descrição deve apontar os traços visíveis e as condições de acesso à reprodução. No **nível iconográfico**, a identificação de Justitia, Marianne ou de uma fórmula gestual precisa indicar o repertório histórico mobilizado e as alternativas plausíveis. No **nível iconológico**, a hipótese sobre a função jurídico-política da imagem deve articular esses registros ao contexto de produção, circulação e uso (PANOFSKY, 1939; 1955). A estratificação distingue exigências de justificação; não dispensa a conferência factual em nenhum nível.
 
 A codificação assistida por IA está sujeita a erros de descrição, identificação e contextualização. A pesquisadora responde pelas interpretações incorporadas ao argumento. Um texto gerado pelo modelo pode registrar uma justificativa a conferir, mas não dá acesso ao processo interno que produziu a resposta. A existência de um campo preenchido tampouco demonstra que cada indicador recebeu fundamentação visual suficiente.
 
 A auditabilidade é uma exigência do protocolo, cujo atendimento precisa ser examinado por item. Para uma afirmação usada na tese, importa poder localizar a reprodução, a fonte, o atributo descrito, a convenção interpretativa e a decisão da pesquisadora. Quando falta esse percurso, a afirmação permanece provisória. Conforme a decisão metodológica de 31 de julho de 2026, coeficientes de concordância não constituem requisito de rigor da pesquisa. A revisão das descrições, o registro das divergências e a justificação dos casos exemplares continuam necessários; o caráter interpretativo da leitura não protege um erro de verificação.
 
-A discussão de Mnookin sobre fotografia e prova permite interrogar a passagem entre ilustrar um argumento e sustentar uma afirmação factual [@mnookin1998]. Braman destaca as fronteiras instáveis entre ilustração, argumento e evidência, e a importância da proveniência e da autoridade na produção do fato [@braman2023]. A aplicação dessas questões às alegorias históricas exige mediação: a imagem é uma fonte situada, e seu uso nesta tese depende da crítica documental e da explicitação da inferência.
+A discussão de Mnookin sobre fotografia e prova permite interrogar a passagem entre ilustrar um argumento e sustentar uma afirmação factual (MNOOKIN, 1998). Braman destaca as fronteiras instáveis entre ilustração, argumento e evidência, e a importância da proveniência e da autoridade na produção do fato (BRAMAN, 2023). A aplicação dessas questões às alegorias históricas exige mediação: a imagem é uma fonte situada, e seu uso nesta tese depende da crítica documental e da explicitação da inferência.
 
 #### 4.5.2 Inferência indiciária e montagem
 
-Em “Sinais: raízes de um paradigma indiciário”, Ginzburg examina formas de conhecimento que partem de detalhes para reconstruir relações não imediatamente acessíveis [@ginzburg1989]. Para esta pesquisa, isso orienta a atenção à postura, aos atributos, às inscrições e aos deslocamentos de uma fórmula visual. A recorrência permite formular uma hipótese; sua sustentação depende do confronto entre fontes, das diferenças entre os casos e das explicações concorrentes.
+Em “Sinais: raízes de um paradigma indiciário”, Ginzburg examina formas de conhecimento que partem de detalhes para reconstruir relações não imediatamente acessíveis (GINZBURG, 1989). Para esta pesquisa, isso orienta a atenção à postura, aos atributos, às inscrições e aos deslocamentos de uma fórmula visual. A recorrência permite formular uma hipótese; sua sustentação depende do confronto entre fontes, das diferenças entre os casos e das explicações concorrentes.
 
 O Contrato Sexual Visual permanece uma proposição autoral da tese. Sua relação com uma imagem deve ser construída no argumento, sem tomar a classificação produzida pelo próprio protocolo como confirmação independente da hipótese. Os valores compostos legados não desempenham função probatória: a decisão de 28 de julho de 2026 preservou-os como registro histórico do instrumento. A análise trabalha com inventários comparados de atributos e com a documentação de cada objeto.
 
-A montagem warburguiana aproxima imagens e torna perceptíveis persistências e transformações formais [@warburg2000; @didihuberman2002]. A aproximação também pode sugerir relações que a documentação não permite estabelecer. Os painéis do atlas precisam, por isso, identificar objetos, datas, fontes e o critério de justaposição. A semelhança visual abre uma pergunta sobre transmissão ou uso; não demonstra por si só uma genealogia, uma intenção institucional ou uma prescrição jurídica.
+A montagem warburguiana aproxima imagens e torna perceptíveis persistências e transformações formais (WARBURG, 2000; DIDI-HUBERMAN, 2002). A aproximação também pode sugerir relações que a documentação não permite estabelecer. Os painéis do atlas precisam, por isso, identificar objetos, datas, fontes e o critério de justaposição. A semelhança visual abre uma pergunta sobre transmissão ou uso; não demonstra por si só uma genealogia, uma intenção institucional ou uma prescrição jurídica.
 
 #### 4.5.3 Silêncios do arquivo e ausência figurativa
 
-Hartman e Fuentes interrogam os limites de arquivos constituídos pela violência escravista e colonial [@hartman2008; @fuentes2016]. Essa discussão exige atenção às condições históricas que determinam quem aparece no documento e como aparece. Sua aproximação à iconografia jurídica é delimitada: o apagamento documental de mulheres históricas, a representação de uma Mulher alegórica e a ausência de uma personagem numa composição são problemas distintos.
+Hartman e Fuentes interrogam os limites de arquivos constituídos pela violência escravista e colonial (HARTMAN, 2008; FUENTES, 2016). Essa discussão exige atenção às condições históricas que determinam quem aparece no documento e como aparece. Sua aproximação à iconografia jurídica é delimitada: o apagamento documental de mulheres históricas, a representação de uma Mulher alegórica e a ausência de uma personagem numa composição são problemas distintos.
 
 Para interpretar uma ausência figurativa, é preciso demonstrar por que a presença daquela figura seria esperável: uma série comparável, uma convenção documentada ou registros de encomenda e recepção podem sustentar essa expectativa. Também é preciso examinar explicações alternativas, como gênero satírico, escolha compositiva, conservação e seleção do acervo. A falta de uma figura só adquire sentido indiciário nesse confronto.
 
@@ -176,45 +176,14 @@ Para FR-023 e FR-027, as saídas por imagem produziram valores maiores e os asso
 
 As duas rodadas mostram que a mudança de entrada alterou as saídas nesses 20 itens. A divergência recomenda examinar diretamente as imagens e registrar quais atributos sustentam cada leitura. Os escores compostos não permitem concluir quais indicadores são confiáveis nem generalizar o resultado para outros países, suportes ou modelos. A conferência visual e documental pela pesquisadora permanece necessária para incorporar uma interpretação à tese.
 
----
-
-### 4.7 O corpus: composição e fontes
-
-O corpus é um catálogo documentado em expansão (337 registros no ledger operacional em dezembro de 2026). O instantâneo analítico de 2026-09-21 registra 336 itens no ledger operacional e 286 linhas no registro de codificação de purificação. Esses são os denominadores das distribuições descritivas apresentadas neste capítulo e no Capítulo 6, sem pressupor que todas as linhas tenham igual cobertura de justificação visual. As referências históricas a N=145 e N=165 designam etapas anteriores (N=145 está documentado no Capítulo 6, §6.3); N=106 identifica o lote inicial de março de 2026, e N=20 identifica as duas rodadas de §4.6. Esses conjuntos não devem ser intercambiados nem tratados como o tamanho definitivo da pesquisa.
-
-| País | N | Fontes principais |
-|------|---|------------------|
-| França | 102 | Gallica (BnF), Europeana |
-| Brasil | 72 | Brasiliana Fotográfica, Museu da República |
-| Estados Unidos | 32 | Library of Congress, Smithsonian |
-| Alemanha | 27 | Deutsche Digitale Bibliothek, Europeana |
-| Reino Unido | 23 | British Museum, Imperial War Museum |
-| Itália | 20 | Europeana, Numista |
-| Bélgica | 11 | Europeana, KBR |
-| Portugal | 11 | BND Portugal, Numista |
-| Holanda | 10 | Europeana, Numista |
-| Espanha | 10 | Numista, Europeana |
-| Demais | 18 | Diversos |
-
-A cobertura temporal estende-se de comparadores anteriores ao recorte (o mais antigo do século XIII) a itens do século XXI, com concentração no período 1860–1920; mais de três quartos dos 295 itens datados caem dentro do recorte 1800–2000. A distribuição por regime iconocrático no instantâneo de 2026-09-21 é: fundacional (164), normativo (103), militar (54) e contra-alegoria (15).
+O Capítulo 5 detalha a composição do corpus, sua fundamentação conceitual na Purificação Clássica e a infraestrutura digital e de rastreabilidade do projeto.
 
 ---
 
-### 4.8 Infraestrutura digital e rastreabilidade
+*O Capítulo 5 detalhará a construção, composição e infraestrutura do corpus.*
 
-O corpus é mantido em regime de ciência aberta no repositório GitHub `anavvanzin/iconocracy-corpus`, seguindo o princípio de rastreabilidade em três pontos:
+[^cap4-epigrafe-warburg]: Nota filológica: a expressão *"Ikonologie des Zwischenraumes"* consta em registros de 1929 reconstruídos pela tradição crítica (GOMBRICH, 1970, p. 253; cf. CIRLOT, 2018; DIDI-HUBERMAN, 2002). A formulação corrente *"pensar entre as imagens"* é empregada nesta tese como paráfrase metodológica, não como citação literal do manuscrito de Warburg.
 
-| Ponto | Localização | Formato |
-|-------|-------------|---------|
-| Imagem original | SSD externo + IIIF | JPEG/TIFF |
-| Nota de pesquisa | `vault/candidatos/` | Obsidian Markdown |
-| Registro canônico | `data/processed/records.jsonl` | JSONL |
-| Codificação e proveniência | `data/processed/purification.jsonl` | JSONL |
+[^cap4-epigrafe-mondzain]: A edição francesa original de *Image, icône, économie: les sources byzantines de l'imaginaire contemporain* é de Paris: Éditions du Seuil, 1996 (a tradução inglesa utilizada no Cap. 2 é Stanford University Press, 2005). A formulação acima sintetiza o argumento de Mondzain sem atribuir-lhe citação literal da p. 28, cuja conferência em exemplar impresso permanece pendente.
 
-O pipeline de codificação opera em duas etapas: o agente *WebScout* pesquisa e cataloga candidatos em acervos digitais, gerando notas de pesquisa com metadados e URLs; o agente *IconoCode* aplica o protocolo de três níveis, pontua os 10 indicadores, classifica o regime e produz o registro JSON. Os dados processados são exportados para `data/processed/corpus_dataset.csv`, que alimenta o notebook descritivo do corpus (Jupyter/Python); os notebooks exploratórios 02–08 estão congelados como artefatos de diagnóstico interno do instrumento (decisão registrada em 2026-09-22).
-
-As referências bibliográficas seguem a norma ABNT NBR 6023:2025. A codificação ICONCLASS utiliza os códigos do sistema de Van de Waal, com a ressalva de namespace verificada em 2026-06-26: 48C51 é namespace interno do projeto para a personificação feminina em contexto político-jurídico (no Iconclass oficial, 48C51 = `'painting'`; códigos oficiais pertinentes no corpus: 44B62, 11M44).
-
----
-
-*O Capítulo 6 apresentará o panorama iconométrico do corpus.*
+[^cap4-fr005]: Nota de ledger: em `records.jsonl`, a nota de reclassificação de `442ad547` (*Le hochet de la République*, Jean Veber) registra o deslocamento analítico `normativo → contra-alegoria` em paralelo a `FR-005`, embora o campo estruturado `regime_iconocratico` ainda conserve `normativo` até a rodada formal de adjudicação do ledger.

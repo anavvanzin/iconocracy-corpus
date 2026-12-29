@@ -21,4 +21,5 @@
 # habilita validação text-level automática (Pandoc erra em [@key] sem bib match).
 # Adiado para Fase 2.
 nocite: '@*'
+reference-section-title: "REFERÊNCIAS"
 ---
