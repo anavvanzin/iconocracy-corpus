@@ -1,327 +1,409 @@
 ---
-title: "Do Mármore ao Modelo: a alegoria feminina como primeiro rosto sintético do Estado"
-subtitle: "Paper derivado da tese ICONOCRACIA"
+title: "Do mármore ao modelo: a alegoria feminina e a fabricação do rosto sintético do Estado"
+subtitle: "Artigo derivado da tese Do mármore à margem, no âmbito do projeto ICONOCRACIA"
 author: "Ana Vanzin"
 lang: pt-BR
 abnt: "NBR 6023:2025"
 type: rascunho-artigo
-status: draft-v3
+status: draft-v4
 created: 2026-06-26
-updated: 2026-12-22
-tags: [paper, ciberfeminismo, haraway, ciborgue, contra-alegoria, purificacao-classica, galton, ia-generativa]
+updated: 2027-01-01
+tags: [paper, ciberfeminismo, haraway, ciborgue, contra-alegoria, purificacao-classica, galton, numismatica, ia-generativa]
 ---
 
-# Do Mármore ao Modelo
+# Do mármore ao modelo
 
-*A alegoria feminina como primeiro rosto sintético do Estado*
-
-> [!note] Estatuto editorial
-> Paper derivado da tese, com o ciberfeminismo assumido como filiação, ao contrário do
-> manuscrito, onde o termo é vedado. O draft v3 (2026-12-22) foi reconstruído sobre a espinha
-> escolhida no brainstorm da mesma data: H1 (a alegoria sempre foi ciborgue), H2 (a média de
-> Galton) e H7 (devorar o dataset). As hipóteses são candidatas, cada uma acompanhada da
-> explicação rival e do resultado que a derrubaria. A leitura do corpus segue as regras
-> vigentes da tese: indicadores lidos um a um, nunca somados, e apenas itens com dossiê
-> documentado (DEC-2026-07-28, DEC-2026-09-22, DEC-2026-09-24).
+*A alegoria feminina e a fabricação do rosto sintético do Estado*
 
 ## Resumo
 
-Num tribunal oitocentista, uma mulher de pedra empunha a balança; numa tela, um rosto gerado
-por modelo estatístico olha de frente para quem o vê. Nenhum dos dois pertence a alguém, e
-ambos pedem confiança. Este artigo propõe que a alegoria feminina do Estado foi, desde a
-origem, um híbrido de forma feminina e maquinaria estatal que se apresentava como figura pura,
-e que a operação que a tese chama de Purificação Clássica consiste em disfarçar esse híbrido
-de deusa. A hipótese se desdobra em duas. A primeira aproxima o rosto ideal da alegoria do
-retrato compósito com que Francis Galton procurou extrair, em 1879, um tipo a partir da
-sobreposição de muitos rostos: um mesmo procedimento de média, com sinal moral invertido. A
-segunda acompanha a média até os modelos generativos de imagem, cujos rostos sintéticos já
-foram avaliados como mais confiáveis do que rostos reais. O rosto sintético herdaria, assim,
-a tarefa que a alegoria cumpria, a de emprestar credibilidade a um poder sem rosto. A
-contra-alegoria, nesse quadro, é a figura que expõe a maquinaria que a alegoria esconde,
-linhagem que passa pela Antropofagia de 1928 e chega ao ciborgue de Haraway, ao *glitch* e ao
-xenofeminismo.
+Em 1879, Francis Galton apresentou um perfil feminino obtido pela sobreposição de seis retratos de
+romanas provenientes de moedas ou medalhas. No Brasil, a República também se deu um rosto de mulher.
+Que trabalho coube ao direito na fabricação desse rosto? Acompanho os 500 réis de prata brasileiros,
+da aprovação dos desenhos à inspeção das peças. Entre 1889 e 1907, o rosto aparece ora no metal, ora
+no texto da lei. O regulamento da Casa da Moeda de 1904 previa a refusão das peças defeituosas. O
+formulário que o acompanhava dificulta saber se algum defeito do rosto determinou a sorte de uma
+moeda. Proponho ler a alegoria como um ciborgue que oculta as condições materiais de sua autoridade.
+A comparação com os compósitos de Galton e com rostos gerados por inteligência artificial permite
+distinguir a formação de um tipo, a confiança que um observador lhe atribui e a autoridade para
+fazê-lo circular em nome do Estado.
 
-**Palavras-chave:** alegoria; ciborgue; Purificação Clássica; retrato compósito; rosto
-sintético; contra-alegoria.
+**Palavras-chave:** alegoria feminina, iconografia jurídica, moeda, retrato compósito, ciborgue,
+contra-alegoria.
 
 ---
 
-## 1. O rosto de ninguém
+## 1. A sétima mulher
 
-Há uma mulher de pedra na fachada de muitos tribunais construídos no século XIX. Venda,
-balança e espada dizem quem ela é. De mulher, resta o contorno. O corpo histórico que poderia
-ter servido de modelo, datado e mortal, foi retirado e substituído por uma forma que pretende
-durar tanto quanto o Estado. A tese da qual este artigo deriva chamou essa operação de
-Purificação Clássica e a descreveu pelo eixo de endurecimento, dez indicadores ordinais que
-registram, atributo por atributo, os gestos pelos quais a figura feminina se converte em
-insígnia jurídico-política.
+Seis mulheres cercam uma sétima que nunca existiu.
 
-Em 2022, Sophie Nightingale e Hany Farid publicaram um experimento em que rostos sintetizados
-por inteligência artificial se mostraram indistinguíveis de rostos reais e foram avaliados
-como mais confiáveis do que eles (NIGHTINGALE; FARID, 2022). O resultado costuma ser lido como
-alerta sobre fraude e desinformação, e os próprios autores o apresentam nesse registro. Para
-quem estuda alegorias jurídicas, ele soa familiar. Um rosto que não pertence a ninguém e que
-inspira mais confiança do que o rosto de alguém descreve, com alguma fidelidade, o que a
-alegoria feminina do Estado fez durante dois séculos.
+No
+[cartão fotográfico](https://jlupub.ub.uni-giessen.de/server/api/core/bitstreams/88ffe487-6e94-47de-90e7-b7fcd8cd4c87/content#page=202),
+todas olham para a direita. De uma para outra, o cabelo sobe, arma-se em fileiras de cachos,
+prende-se à nuca. No centro, ainda se distingue a linha que vai da testa à ponta do nariz. É mais
+difícil dizer de qual das seis veio o queixo.
 
-As primeiras versões deste artigo opunham as duas figuras que o título agora aproxima. A
-alegoria purificaria o corpo feminino, e o ciborgue de Donna Haraway o contaminaria,
-recusando as fronteiras entre humano e animal, organismo e máquina, físico e não físico
-(HARAWAY, 1985). A oposição tinha apelo e um defeito. Bruno Latour descreveu a constituição
-moderna como a convivência de dois trabalhos: a purificação, que separa natureza e sociedade
-em zonas estanques, e a tradução, que produz híbridos sem cessar e que a purificação precisa
-recalcar para se manter (LATOUR, 1991). Um texto que coloca a figura pura de um lado e a
-impura de outro refaz, na própria arquitetura, o gesto que pretendia expor.
+Em 25 de abril de 1879, na Royal Institution, em Londres, Francis Galton apresentou a mulher do
+centro. Chamou-a de “um encantador perfil ideal” (GALTON, 1879b, p. 165, tradução nossa). Para
+fazê-la, precisou de um curador, um fotógrafo e seis perfis já gravados em moedas ou medalhas. R.
+Stuart Poole, do British Museum, escolheu as peças e providenciou as moldagens. H. Reynolds
+fotografou-as. Galton ajustou as fotografias para a composição. Para a publicação, as imagens foram
+reduzidas e transferidas para a pedra. Houve um contratempo. A litografia saiu escura demais e a
+romana perdeu, a juízo de quem a fizera, parte da beleza. Sabemos disso por uma nota de rodapé
+(GALTON, 1879b, p. 164-165).
 
-A hipótese que este artigo sustenta desloca o problema. A alegoria feminina do Estado teria
-sido, desde a origem, um híbrido de forma feminina e maquinaria estatal que se apresentava
-como figura pura. O cunho que repete o perfil na moeda, a chapa que o imprime no selo, o molde
-de gesso que o multiplica nos edifícios públicos e o decreto que o encomenda pertencem ao
-corpo da alegoria tanto quanto o drapeado e o diadema. A Purificação Clássica, nessa leitura,
-nomearia o trabalho de esconder essas partes, e o que a tese descreveu como depuração do
-feminino seria também a dissimulação de uma máquina. Trata-se de uma leitura própria deste
-artigo, apoiada em Latour; o conceito de Purificação Clássica pertence à tese e não depende
-dela.
+[A prancha de *Generic Images*](https://www.galton.org/essays/1870-1879/galton-1879-ri-generic-images.pdf#page=9)
+fica entre as páginas 168 e 169 do impresso. O
+[cartão *Roman Faces*](https://wellcomecollection.org/works/tarma5ch), da University College London,
+conserva as seis imagens e o compósito, com anotações de Galton. A Wellcome Collection atribui ao
+cartão a data aproximada da década de 1880 (UNIVERSITY COLLEGE LONDON, [188-?], GALTON/2/8/1/12/3).
 
-O artigo segue a pista da média. A seção 2 procura os pontos de enxerto da máquina no corpo
-alegórico e os encontra no eixo que o catálogo da tese mostra como o mais distintivo entre
-regimes iconocráticos, o da formalização burocrática. A seção 3 aproxima o rosto ideal da
-alegoria do retrato compósito com que Francis Galton tentou extrair tipos humanos pela
-sobreposição de fotografias (GALTON, 1879). A seção 4 acompanha essa média até os modelos
-generativos de imagem, e a seção 5 pergunta o que seria, nesse quadro, uma contra-alegoria. A
-última seção reúne o que pode ser examinado no corpus e o que permanece especulação.
+É uma sorte que a sétima mulher tenha saído mal impressa. A queixa de Galton devolve à imagem ideal
+uma parte de sua história material. O que teria acontecido se, em vez de uma prancha destinada aos
+leitores de uma conferência, estivesse em causa uma moeda destinada a circular?
 
-Duas cautelas de método acompanham o argumento. O ciborgue e o rosto sintético não pertencem
-ao corpus histórico da tese; entram como chaves de leitura retroativas, no sentido do
-*Nachleben* warburguiano, em que formas do passado sobrevivem e são reativadas pelo presente
-(WARBURG, 2000). Usar o presente como instrumento de leitura do passado é um risco assumido,
-e a leitura de indícios que Carlo Ginzburg chamou de paradigma indiciário oferece um modo
-disciplinado de corrê-lo (GINZBURG, 1989). A outra cautela diz respeito ao estatuto das
-hipóteses. Todas são candidatas, e cada uma vem acompanhada da explicação rival que precisa
-permanecer no texto e do resultado que a derrubaria.
+No Brasil, essa pergunta cabia, entre outros, ao fiscal das balanças. O regulamento da Casa da Moeda
+de 1904 lhe confiava o exame do peso e da nitidez das peças. As defeituosas voltavam ao metal
+(BRASIL, 1904, art. 75). Interessa-me a distância entre o desgosto do autor diante de uma estampa e
+a competência de um funcionário para separar uma moeda das que seguiriam para a tesouraria.
+
+A mulher dos 500 réis tem nome. Chama-se República. Para saber o que o nome obriga a gravar, é
+preciso ler o que a lei diz do barrete, ver o que o gravador fez dos cabelos e descobrir o que o
+fiscal podia recusar.
 
 ## 2. Os pontos de enxerto
 
-A tese operacionaliza a Purificação Clássica pelo eixo de endurecimento, articulado em dez
-indicadores ordinais de 0 a 3: desincorporação, rigidez postural, dessexualização,
-uniformização facial, heraldicização, enquadramento arquitetônico, apagamento narrativo,
-monocromatização, serialidade e inscrição estatal. A tese chegou a agregá-los num índice
-composto e o aposentou, porque os valores somados se mostraram artefatos de processamento; a
-leitura vigente trata cada indicador como atributo descrito verbalmente, caso a caso, e não
-admite soma. Esse léxico serve aqui de mapa.
+Uma mulher de pedra empunha a balança na fachada de um tribunal. O corpo histórico que poderia ter
+servido de modelo, datado e mortal, cede lugar a uma forma que pretende durar tanto quanto o Estado.
+Na tese *Do mármore à margem*, desenvolvida no projeto ICONOCRACIA, chamo de Purificação Clássica a
+operação pela qual a figura feminina perde as marcas de sua singularidade e adquire a estabilidade
+de uma insígnia jurídico-política.
 
-Do catálogo, a tese extrai um padrão observado, que ela mesma trata como descrição, sem
-estatuto de teste: o eixo de formalização burocrática, composto por serialidade,
-heraldicização e inscrição estatal, é o que mais distingue os regimes iconocráticos entre si.
-A hipótese da seção anterior dá a esse padrão um sentido material. Serialidade é o lugar onde
-o cunho e a prensa repetem o rosto até apagar sua origem. Heraldicização é o ponto em que o
-corpo se converte em brasão, peça de um sistema de signos administrado. Inscrição estatal é a
-legenda que assina o corpo com o nome do Estado. Os três indicadores registrariam os lugares
-onde a máquina entra no corpo, e o padrão que sobreviveu à auditoria do catálogo seria um mapa
-das partes maquínicas da alegoria.
+À primeira vista, o ciborgue de Donna Haraway faria o caminho inverso. Recusa as fronteiras entre
+humano e animal, organismo e máquina, físico e não físico (HARAWAY, 1985). A oposição tem apelo e um
+defeito. Na descrição de Bruno Latour, os modernos separam natureza e sociedade ao mesmo tempo que
+multiplicam os híbridos que atravessam essa divisão (LATOUR, 1991). Colocar a deusa de um lado e o
+ciborgue de outro seria repetir, na arquitetura do argumento, o gesto que se pretendia expor.
 
-Haraway descreve os ciborgues como filhos ilegítimos do militarismo e do capitalismo
-patriarcal, e acrescenta que filhos ilegítimos costumam ser infiéis às suas origens (HARAWAY,
-1985). A frase permite situar a alegoria numa genealogia comum. Também ela é filha de uma
-máquina de poder, e é a filha que o pai reconhece, exibe nas moedas e coloca na fachada dos
-tribunais. A diferença entre as duas figuras passaria, então, pela legitimidade. A alegoria
-recebeu o reconhecimento do Estado e paga por ele emprestando-lhe credibilidade. O ciborgue,
-que nunca foi reconhecido, nada deve. A leitura é deste artigo e conversa com a tese, que
-trata a alegoria feminina como operador epistêmico da legitimidade jurídica.
+A hipótese deste artigo é que a alegoria feminina do Estado sempre foi ciborgue. O cunho que repete
+o perfil na moeda, a chapa que o imprime no selo, o molde de gesso que o multiplica nos edifícios
+públicos e o ato que aprova o desenho pertencem ao corpo da alegoria tanto quanto o drapeado e o
+diadema. A leitura ciberfeminista ensaiada aqui acrescenta uma pergunta à tese. O que a figura
+precisa esconder da própria fabricação para que se possa tomá-la por uma deusa?
 
-A hipótese tem um ponto de falha claro. Se os enxertos não puderem ser localizados na história
-material dos objetos, nas matrizes, chapas, editais e comissões que os produziram, ela fica
-reduzida a metáfora. Há também uma explicação rival que não pode ser descartada: o efeito de
-pureza poderia derivar inteiramente da doutrina estética neoclássica, da beleza ideal que
-Winckelmann atribuiu à escultura grega (WINCKELMANN, 1764), sem participação da maquinaria
-administrativa. As duas explicações fazem previsões distintas. Se a doutrina estética basta,
-a uniformização facial deveria aparecer com intensidade parecida em suportes únicos, como o
-monumento e a pintura, e em suportes seriais, como a moeda e o selo. Se a máquina participa,
-ela deveria se acentuar onde a reprodução mecânica intervém.
+Haraway escreve que os ciborgues são filhos ilegítimos do militarismo e do capitalismo patriarcal,
+muitas vezes infiéis às suas origens (HARAWAY, 1985). A alegoria seria a filha que o pai reconhece,
+exibe nas moedas e põe na fachada dos tribunais. A graça da metáfora acaba onde começa a dificuldade
+jurídica. O reconhecimento da filha pelo pai deixa papéis. O crédito que ela supostamente lhe
+devolve exige outra prova.
+
+O eixo de endurecimento da tese reúne dez indicadores ordinais de 0 a 3. São eles a desincorporação,
+a rigidez postural, a dessexualização, a uniformização facial, a heraldicização, o enquadramento
+arquitetônico, o apagamento narrativo, a monocromatização, a serialidade e a inscrição estatal. Leio
+cada atributo em separado e o descrevo em palavras, sem soma, apenas nos casos com dossiê
+documentado. No catálogo, a serialidade, a heraldicização e a inscrição estatal distinguem regimes
+no eixo da formalização burocrática. É um padrão descritivo. Para passar da descrição à história da
+peça, importa saber quem teve autoridade para mandar repetir uma figura e até onde essa ordem
+alcançou.
+
+A doutrina da beleza ideal, que Winckelmann reconhecia na escultura grega (WINCKELMANN, 1764),
+oferece uma explicação rival para a semelhança entre rostos. Um artista pode idealizar o perfil
+antes que a oficina receba o modelo. Um cunho pode repetir com extraordinária fidelidade o retrato
+de uma pessoa particular. A repetição de uma face e a supressão de seus traços individuais são
+operações separáveis. Procurarei a intervenção da oficina onde for possível confrontar o desenho, a
+prova e a peça aceita.
 
 ## 3. A média
 
-Em 1879, Francis Galton publicou no *Journal of the Anthropological Institute* a descrição de
-um procedimento para produzir retratos compósitos, combinando os retratos de muitas pessoas
-diferentes numa única figura resultante, conforme anuncia o próprio título do artigo (GALTON,
-1879, tradução nossa do título). A técnica consistia em expor sucessivamente a mesma chapa
-fotográfica a vários rostos alinhados, de modo que os traços comuns se reforçassem e os
-individuais esmaecessem. Os primeiros compósitos que apresenta foram feitos com retratos de
-condenados por assassinato, homicídio culposo ou roubo com violência, que Sir Edmund Du Cane,
-diretor-geral das prisões, lhe cedera para a investigação de tipos criminais (GALTON, 1879,
-p. 134-135).
+### Do metal à chapa
 
-Allan Sekula leu esse arquivo, ao lado do sistema de identificação de Alphonse Bertillon, como
-dois polos de um mesmo projeto: a fotografia posta a serviço da definição do corpo criminoso,
-Bertillon para individualizar e reconhecer o reincidente, Galton para generalizar e extrair o
-tipo (SEKULA, 1986). No caso de Galton, a média é o instrumento da tipificação. O rosto que
-resulta da sobreposição não pertence a nenhum dos retratados e pretende valer por todos.
+A conferência de Londres dá à comparação um ponto de partida material. Galton trabalhava com moedas
+ou medalhas. Para obter uma semelhança de Cleópatra, reuniu cinco representações de uma mesma
+pessoa. A seguir, entre os exemplos de sua série numismática, apresentou um compósito de cinco
+rostos femininos gregos e o das seis romanas. Mudou a pergunta feita à chapa. De Cleópatra se queria
+saber com quem se parecia. Das seis mulheres, o que restaria delas se nenhuma pudesse prevalecer
+sobre as outras (GALTON, 1879b, p. 164-165).
 
-A aproximação que este artigo propõe começa aí. A alegoria feminina do Estado aplica aos
-rostos femininos uma operação da mesma família: extrai, de muitos corpos possíveis, um rosto
-que deve valer pelo conjunto. O procedimento coincide, e o sinal moral se inverte. Em Galton,
-a média servia para fixar o tipo que o direito penal deveria reconhecer. Na alegoria, ela
-fixa o ideal que o direito diz encarnar. O indicador de uniformização facial ganha, com isso,
-um parentesco penal que a tese ainda não explorou, e a história do rosto ideal da Justiça
-passa a correr ao lado da história do rosto suspeito.
+As escolhas precederam a exposição da chapa. A coleção oferecia certos perfis. Poole separou os que
+lhe pareceram adequados. Com uma exceção, as moldagens foram fotografadas à mesma escala, fixada
+pela distância entre a pupila e a linha dos lábios. Quando necessário, inverteu-se a fotografia. A
+sobreposição já recebia uma série feita para coincidir. Raul Gschrey observou a assimetria com que
+Galton apreciava os homens e as mulheres dessas séries. Às mulheres, inclusive a uma soberana,
+cobrava beleza. E reservava para si a prerrogativa de julgá-la segundo o gosto inglês (GSCHREY,
+2023, p. 398-401).
 
-Há um detalhe que torna a aproximação menos forçada do que parece, e ele está no próprio artigo
-de 1879. Sobre os compósitos de condenados, Galton escreve: "observar-se-á que os traços dos
-compósitos são muito mais bem-apessoados do que os dos componentes. As irregularidades vilãs
-particulares destes últimos desapareceram, e a humanidade comum que lhes subjaz prevaleceu"
-(GALTON, 1879, p. 135, tradução nossa). Logo adiante, generaliza: todo compósito é mais
-bem-apessoado do que seus componentes, porque o retrato médio está livre das irregularidades
-que marcam cada rosto (GALTON, 1879, p. 135). A operação penal e a operação alegórica se tocam,
-assim, no próprio laboratório de Galton, onde a média que deveria produzir o criminoso produzia
-um rosto apresentável.
+Galton passou das romanas aos condenados por crimes violentos. O parentesco que interessa aqui tem a
+precisão e o limite dessa sequência. O mesmo conferencista empregou a composição fotográfica para
+produzir um perfil que considerava ideal e para procurar traços que julgava característicos de
+certos criminosos (GALTON, 1879b, p. 165). A passagem do metal à fotografia está documentada. A
+passagem da fotografia compósita à oficina de um gravador brasileiro continua por demonstrar. As
+seis romanas tampouco se tornam alegorias por terem sido reunidas numa chapa.
 
-A genealogia tem uma dimensão racial que a tese já nomeou. O Contrato Racial Visual, conceito
-da tese, designa a branquitude constitutiva da alegoria dita universal. Galton é também o
-fundador da eugenia, e a sua média nunca foi indiferente aos corpos que reunia e aos que
-deixava de fora. A hipótese, aqui, é que a branquitude da alegoria e a do tipo galtoniano saem
-de um mesmo regime da média. O presente oferece um dado inquietante para essa hipótese.
-Elizabeth Miller e colegas mostraram que algoritmos de geração de rostos são treinados de
-forma desproporcional com rostos brancos e que rostos brancos produzidos por inteligência
-artificial são julgados humanos com mais frequência do que rostos humanos reais, fenômeno que
-chamaram de hiper-realismo da IA (MILLER et al., 2023). O rosto sintético que passa por mais
-humano do que o humano é branco. A média continua a ter cor.
+### O que a média apaga
 
-A hipótese pode ser examinada num painel em chave warburguiana, um *Zwischenraum* que ponha lado
-a lado cabeças alegóricas do corpus datadas entre 1870 e 1900 e compósitos de Galton, hoje em
-domínio público. Se ela procede, as duas séries devem compartilhar procedimentos formais, como
-a frontalidade, a simetria e o apagamento de marcas individuais. A idealização do rosto é, sem
-dúvida, anterior à fotografia, e isso enfraquece a versão forte da hipótese, a de uma
-genealogia direta. Sobrevive uma versão mais modesta e talvez mais interessante. No século
-XIX, a média ganha estatuto científico com o homem médio de Adolphe Quetelet (QUETELET, 1835)
-e ganha técnica com a chapa de Galton, e a alegoria feminina passa a ser produzida sob esse
-regime, ainda que tenha nascido antes dele. O próprio Galton autoriza a aproximação no plano do
-discurso. O compósito, escreve ele, representa a imagem que surgiria diante do olho da mente de
-quem tivesse o dom da imaginação pictórica em grau elevado; os artistas, porém, nunca concordam
-em suas formas típicas, e a fotografia compósita teria a seu favor a precisão mecânica (GALTON,
-1879, p. 134). A média fotográfica se apresenta, nas palavras de seu inventor, como herdeira
-mecânica da idealização artística. A explicação rival é a convergência independente:
-duas tradições, a idealização acadêmica e a estatística antropométrica, que se parecem sem
-compartilhar uma causa.
+No artigo *Composite Portraits*, Galton explica como expunha sucessivamente uma única chapa a
+retratos alinhados. Reforçavam-se os traços comuns, esmaeciam os particulares. Os retratos de
+condenados haviam sido cedidos por Edmund Du Cane, diretor-geral das prisões (GALTON, 1879a, p.
+133-135). Allan Sekula situou essa busca pelo tipo no outro extremo do arquivo policial de Alphonse
+Bertillon, destinado a individualizar o reincidente (SEKULA, 1986).
+
+Ao ver desaparecerem as irregularidades que atribuía à vilania dos retratados, Galton deslocou o
+objeto de sua investigação. O compósito representaria o homem que ele supunha propenso a delinquir
+(GALTON, 1879a, p. 135). Na discussão publicada com o artigo, Hyde Clarke perguntou o que restava do
+tipo distintivo se a operação eliminava justamente os traços que deveriam distingui-lo (GALTON,
+1879a, p. 144). O mesmo desaparecimento que autorizava Galton a falar de propensão podia, para seu
+interlocutor, arruinar a pretensão de reconhecê-la.
+
+A possibilidade de converter uma média em ideal já fora enunciada por Adolphe Quetelet. Em 1835, o
+homem médio aparece como o tipo do belo e do bem relativo ao seu tempo e lugar (QUETELET, 1835, v.
+2, p. 274). Galton, por sua vez, aproximou o retrato compósito da imagem que um artista de
+excepcional imaginação formaria mentalmente (GALTON, 1879a, p. 134). Na conferência de abril,
+retomou a própria frase para corrigi-la. Cinquenta vezes mais exposição à luz e cinquenta vezes mais
+tempo diante de uma pessoa têm efeitos distintos. A imagem mental dá um peso desmedido ao
+excepcional. Galton distinguiu a média numérica, a composição óptica ou fotográfica e a imagem
+mental (GALTON, 1879b, p. 166-169).
+
+Retenho uma hipótese mais restrita. A alegoria e o compósito se aproximam no ponto em que a escolha
+de alguns rostos pode passar por uma propriedade de todos. Interessa saber quem recebe autoridade
+para fazer essa escolha e com que meios. Em Londres, conhecemos os nomes de quem escolheu,
+fotografou e compôs. No Rio de Janeiro, temos os cargos, a repartição e até o procedimento para
+resolver uma discordância. Há uma média que o direito manda calcular na Casa da Moeda. É a do teor
+de prata.
+
+### Os 500 réis e o fiscal das balanças
+
+Em 13 de dezembro de 1889, o Governo Provisório aprovou os “desenhos que com este baixam”, propostos
+pelo diretor interino da Casa da Moeda, e autorizou a cunhagem da primeira edição republicana. O
+Decreto nº 54-B manda substituir, nas moedas de ouro, um lema pela data de 15 de novembro de 1889.
+Para a prata, o texto deixa ao desenho a tarefa de dizer que figura se devia gravar. A denominação
+de 500 réis e a efígie feminina sequer aparecem no dispositivo (BRASIL, 1889).
+
+Cinco dias depois, *A Federação* pôs vinte e uma estrelas em torno da efígie e, na outra face da
+prata, uma coroa de folhagem em volta do Cruzeiro. O jornal se preocupava com a facilidade de
+confundir, pelo tamanho, a prata de 500 e 1.000 réis com o níquel de 100 e 200. Mencionava ainda a
+serrilha da borda (AS MOEDAS..., 1889, p. 2). O redator oferecia uma razão prática para distinguir
+os cunhos. Era preciso que se pudesse reconhecer, à vista ou ao toque, o que se tinha na mão.
+
+Vire-se o
+[exemplar de 500 réis com a data de 1889](https://www.moedasdobrasil.com.br/m_catalogo.asp?s=26&xm=185).
+As vinte e uma estrelas estão do lado do valor, cercando o Cruzeiro. Do lado da mulher, duas
+estrelas ladeiam a data. O perfil de barrete olha para a esquerda. Um pano cobre o ombro (MOEDAS DO
+BRASIL, [s. d.]a). Caffarelli (2002, p. 117, tipo 154, nota 7) registra a mesma data em peças
+cunhadas de 1889 a 1891. A notícia pode ter descrito mal a peça ou ter descrito bem uma proposta
+anterior. Para decidir entre as duas leituras, fazem falta os desenhos que acompanharam o decreto e
+o ofício que os encaminhou. Para sustentar que as Armas Nacionais chegaram a concorrer com a mulher,
+seria preciso encontrar a proposta do brasão para a mesma face dos mesmos 500 réis.
+
+O regulamento da Casa da Moeda aprovado pelo Decreto nº 5.169, de 17 de março de 1904, confiava a
+dois ensaiadores a determinação do título da liga, isto é, da proporção de metal fino. Se os
+resultados dos ensaios da liga divergissem, o chefe do laboratório faria a verificação. Se o
+terceiro resultado coincidisse com um dos dois, prevaleceria o coincidente. Se os três diferissem, o
+art. 71 mandava julgar pelo título médio dos três ensaios. O art. 72 reservava a possibilidade de
+novo ensaio determinante para o julgamento (BRASIL, 1904, arts. 69-72).
+
+Para examinar a impressão do cunho, o mesmo regulamento designou o fiscal das balanças. Cabia a ele
+verificar o peso, examinar a “nitidez da mutra” e separar as moedas defeituosas ou de peso
+insuficiente. Comunicada a providência ao diretor, as peças seriam refundidas na presença do fiscal.
+Lavravam-se termos. O modelo K identifica a partida e registra a quantidade, o valor nominal e o
+peso das moedas boas e das defeituosas. Falta uma casa onde se possa escrever que o barrete saiu mal
+(BRASIL, 1904, arts. 73 e 75, modelo K).
+
+Essa lacuna do formulário importa tanto quanto o comando de refundir. A repartição podia contar as
+peças que se perderam e conservar o silêncio sobre o ponto em que a gravação falhou. Uma legenda
+indistinta, uma estrela mal impressa e o contorno defeituoso de um rosto poderiam chegar à mesma
+rubrica. São exemplos de defeitos possíveis. Para atribuir a refusão de uma peça de 500 réis a uma
+falha na efígie, seria preciso ligar o termo da partida a um registro da oficina que
+individualizasse o defeito, desse conta do peso regular e indicasse por que se separou aquela peça.
+
+### O que a lei desenha
+
+Em 30 de dezembro de 1905, o art. 30 da Lei nº 1.453 fixou em cinco gramas o peso dos 500 réis de
+prata, admitindo no § 1º uma diferença de até 25 miligramas para mais ou para menos. No parágrafo
+seguinte, prescreveu para o anverso “a effigie da Republica com o barrete phrygio” (BRASIL, 1905,
+art. 30, § 2º). A lei mediu o desvio admissível do peso. Do rosto, nomeou o que o cobria.
+
+Há uma dificuldade de leitura. O § 2º remete às moedas do “art. 1º”, que fixa a despesa geral da
+República. Conservo a remissão tal como aparece no texto publicado. Leio a prescrição em relação aos
+500 réis pela tabela do próprio art. 30, pelos §§ 1º e 3º, que individualizam esse valor, e pelo
+art. 31, que autoriza a cunhagem para substituir as notas do Tesouro. O § 3º trata do recebimento.
+Para os 500 réis, o limite era de dez mil réis, ressalvado o consentimento mútuo nos pagamentos
+particulares (BRASIL, 1905, arts. 1º, 30 e 31). A disposição sobre o quanto se devia receber nada
+diz sobre conferir o barrete.
+
+Repare-se ainda no trabalho que a palavra “República” poupa ao legislador. O parágrafo especifica o
+barrete. Deixa sem indicação o sexo da figura, a direção do olhar e os traços do rosto. Reconhecer
+ali uma mulher requer o concurso de uma convenção que o texto da lei pôde dar por entendida. É nesse
+intervalo entre o nome que obriga e a forma que o cumpre que situo a questão da Feminilidade de
+Estado.
+
+No [exemplar com a data de 1906](https://www.moedasdobrasil.com.br/m_catalogo.asp?m=171&s=23), o
+barrete continua. O cabelo termina num coque, há um ramo junto à têmpora e uma fita ondula à altura
+do pescoço. No reverso, leem-se o valor, *Ordem e Progresso* e *V GRAMMAS*. Procure-se a data de 15
+de novembro de 1889, que o § 2º também mandava gravar no reverso. Ela falta (MOEDAS DO BRASIL, [s.
+d.]b). A presença do barrete e a ausência da data, na mesma peça, põem em dúvida a correspondência
+integral entre o desenho prescrito e o executado. Para falar em descumprimento, ainda seria preciso
+identificar o ato que regeu a abertura daquele cunho.
+
+A Lei nº 1.841, de 31 de dezembro de 1907, autorizou o prosseguimento da cunhagem e a abertura de
+novos cunhos. Ao especificar inscrições, deixou a efígie sem menção (BRASIL, 1907, art. 30, itens 6º
+e 7º). Seria precipitado deduzir daí uma ordem de suprimi-la. Também é arriscado datar o trabalho da
+oficina pela data que ela gravou. Caffarelli (2002, p. 128) situa depois de 1907 a fabricação das
+peças datadas de 1906 e 1907. A tabela de cunhagem do mesmo catálogo registra, contudo, produção de
+500 réis de prata em ambos os anos (CAFFARELLI, 2002, p. 314).
+
+Em 8 de março de 1907, a Delegacia Fiscal no Espírito Santo anunciou que, da uma às três da tarde,
+trocava notas, entre elas as de 500 réis, por moedas de prata cunhadas sob a autorização do art. 31
+da lei de 1905 (DELEGACIA FISCAL DO THESOURO FEDERAL NO ESTADO DO ESPÍRITO SANTO, 1907, p. 2). Seis
+dias depois, a Delegacia Fiscal em Florianópolis assinou aviso semelhante, publicado em *O Dia* em
+24 de março (DELEGACIA FISCAL EM FLORIANÓPOLIS, 1907, p. 3). As repartições já anunciavam a troca
+por prata nova de 500 réis antes da lei de dezembro. Os avisos deixam em aberto a data inscrita nas
+peças entregues e a identidade dos cunhos empregados.
+
+Para a pessoa que levava a nota à repartição de Florianópolis, o edital dizia o valor, o metal e que
+a cunhagem era nova. A mulher que a lei fizera questão de vestir com um barrete desaparece do aviso.
+É possível seguir a ordem de cunhar até o balcão. Para saber se alguém virou a moeda à procura da
+mulher, é preciso outra espécie de documento.
+
+Há uma moeda que ajuda a precisar a pergunta sobre o brasão. Nos 500 réis do tipo
+[*Estrelas ligadas*, com data de 1912](https://www.moedasdobrasil.com.br/m_catalogo.asp?m=168&s=22),
+a mulher virou o rosto para a direita. Do outro lado, as Armas Nacionais ocupam o campo acima do
+valor (MOEDAS DO BRASIL, [s. d.]c). Na mão do portador cabiam, sobrepostos na espessura da prata, o
+rosto e o brasão. É por isso que, ao procurar uma escolha entre eles em 1889, importa tanto saber
+para qual das faces se destinava cada desenho.
 
 ## 4. Do mármore ao modelo
 
-Modelos generativos de imagem aprendem com grandes conjuntos de exemplos e produzem imagens
-novas a partir das regularidades que extraem deles. Diante do próprio resultado, o de que os
-rostos sintéticos são avaliados como mais confiáveis do que os reais, Nightingale e Farid
-arriscam uma explicação: esses rostos tenderiam a se parecer com rostos médios, que já são
-julgados mais confiáveis (NIGHTINGALE; FARID, 2022). Apoiam-se em Sofer e colegas, para quem o
-julgamento de confiabilidade atinge o máximo em torno do rosto típico, enquanto a atratividade
-continua a crescer para além dele (SOFER et al., 2015). Se for assim, o rosto sintético seria o *Nachleben* da alegoria em escala industrial, a média
-convertida em modo de produção.
+Há uma tentação de ler no rosto da República a resposta a uma pergunta que só se fez a pessoas
+diante de uma tela. Convém começar pelas perguntas que os participantes de fato responderam.
 
-O que mais aproxima o rosto sintético da alegoria é a função. A tese trata a alegoria feminina
-como operador epistêmico da legitimidade jurídica, a figura que empresta credibilidade a um
-poder que, por definição, não tem rosto. O achado de Sofer e colegas sugere, em leitura deste
-artigo, algo sobre o modo dessa operação: para inspirar confiança, a alegoria de Estado
-precisaria sobretudo de tipicidade, e a beleza viria como acréscimo. O rosto
-sintético parece herdar essa tarefa, agora fora do Estado: credibilidade produzida sem
-ninguém por trás, distribuída em perfis e anúncios. A pergunta jurídica que daí decorre fica
-aberta neste artigo e talvez seja a mais urgente. O que acontece com a legitimidade quando a
-fabricação do rosto confiável sai das mãos do Estado e passa às de quem treina os modelos?
+No primeiro experimento de Elizabeth Miller e colegas, 124 participantes brancos residentes nos
+Estados Unidos tiveram de decidir quais dos rostos brancos apresentados eram humanos. Classificaram
+como humanos 65,9% dos rostos gerados pelo StyleGAN2 e 51,1% dos fotografados. Os autores chamaram o
+fenômeno de hiper-realismo da IA (MILLER et al., 2023). A pergunta dizia respeito à procedência da
+imagem. Uma pessoa pode acertar que outra existe e desconfiar dela inteiramente.
 
-Ernst Kantorowicz mostrou como a teologia política medieval distinguiu no rei um corpo
-natural, mortal, e um corpo político, que não morre (KANTOROWICZ, 1957). A alegoria feminina
-pode ser lida como uma dobradiça entre os dois, emprestando carne visível ao corpo que não
-morre. A leitura é deste artigo. O rosto sintético leva a dobradiça a um ponto curioso:
-oferece carne visível a um corpo que talvez nem seja político, e que mora num servidor.
+Sophie Nightingale e Hany Farid (2022, p. 2) pediram, no terceiro experimento de seu estudo, que os
+participantes avaliassem quanta confiança cada rosto inspirava, numa escala de um a sete. Os rostos
+sintéticos receberam em média 4,82 pontos e os reais, 4,48. Há um segundo contraste que interessa de
+perto a uma história da Feminilidade de Estado. Os rostos femininos receberam 4,94 pontos e os
+masculinos, 4,36. O estudo não encontrou vantagem de confiança para os rostos brancos.
+
+Esses contrastes atravessam a amostra em direções diferentes. Somá-los numa mulher branca sintética,
+presumidamente mais digna de crédito, seria fabricar uma oitava mulher. A dissociação aparece com
+nitidez em dois experimentos posteriores. Rostos produzidos por modelos de difusão pareceram menos
+realistas que os produzidos por redes generativas adversariais e receberam avaliações de confiança
+superiores às destes e às das fotografias (MCGUIRE et al., 2026).
+
+Nightingale e Farid aventam que os rostos sintéticos talvez se aproximem dos rostos médios. Em Sofer
+et al. (2015), o julgamento de confiança atingiu seu máximo nas proximidades do rosto típico,
+enquanto a atratividade continuou a crescer além dele. A tipicidade percebida é uma explicação a
+investigar. Um modelo que aprende regularidades de uma coleção de imagens pode gerar uma face
+atípica. A aparência do resultado, por si só, tampouco revela a operação que o produziu.
+
+O Contrato Racial Visual, conceito da tese, interroga a branquitude da figura que se oferece como
+universal. A pergunta ganha outra precisão diante de uma coleção. Quem escolheu as seis? Quais
+rostos, ainda antes do trabalho de Poole, chegaram a ser gravados e recolhidos pelo museu? Para a
+República brasileira, a investigação passaria pelos modelos admitidos e recusados, pelas instruções
+aos artistas e pelo vocabulário empregado para justificar uma preferência. A cor da prata pouco diz,
+sozinha, sobre a classificação racial de uma mulher.
+
+Ernst Kantorowicz reconstruiu a distinção entre o corpo natural do rei, mortal, e o corpo político,
+que perdura (KANTOROWICZ, 1957). A alegoria feminina empresta carne visível a esse segundo corpo.
+Suponha-se que uma instituição escolha para seu porta-voz o rosto de uma pessoa que nunca existiu.
+Que parcela da confiança no semblante passa à instituição, e a quem cabe responder pelo que se diz
+em seu nome? Para começar a responder, seria preciso apresentar a mesma comunicação com e sem o
+rosto, conservar constantes o emissor e os sinais de autenticação e perguntar separadamente quem
+parece tê-la expedido e por que se reconhece autoridade a quem a expediu. A hipótese de que o rosto
+sintético tenha herdado da alegoria a função de emprestar crédito a um poder sem rosto é uma leitura
+contemporânea do *Nachleben* (WARBURG, 2000). Se a atribuição de autoridade acompanhar apenas os
+sinais de autenticação, a confiança no semblante terá encontrado o seu limite. Os experimentos
+citados deixam essa pergunta em aberto.
 
 ## 5. Devorar o dataset
 
 ### O que torna uma imagem contra-alegoria
 
-Se a alegoria é um híbrido que esconde o próprio enxerto, a contra-alegoria seria a imagem que
-o expõe. O critério que este artigo propõe combina dois elementos. O
-primeiro vem do trabalho da tese sobre a Antropofagia: a contra-alegoria retoma a operação
-alegórica com o vetor invertido, e onde a alegoria jurídica consagra, ela destrona. O segundo
-é a confissão, pela qual a contra-alegoria torna visível a maquinaria que a alegoria trabalha
-para ocultar. Uma imagem que apenas recusa a figura feminina, sem retomar a operação, fica
-fora do critério, e o mesmo vale para a imagem que retoma a operação e mantém o enxerto
-escondido.
+Se a alegoria é um híbrido que esconde o próprio enxerto, a contra-alegoria exige dois gestos. O
+primeiro é a inversão do vetor. A imagem retoma a operação alegórica e, onde a alegoria jurídica
+consagra, destrona. O segundo é a confissão. A imagem dá a ver a maquinaria que a alegoria oculta.
+
+A prancha das romanas põe o critério à prova. Quem olha para o centro pode refazer com os olhos o
+caminho até as seis componentes. Galton foi pródigo em explicar o próprio procedimento. A exposição
+da técnica servia para dar crédito ao perfil que ele apresentava como ideal. Há confissão, mas o
+vetor permanece. A prancha fica, por isso, fora da categoria de contra-alegoria.
 
 ### A Antropofagia como precedente
 
 Em 1928, Tarsila do Amaral pintou o *Abaporu* (AMARAL, 1928), e Oswald de Andrade publicou o
-*Manifesto Antropófago* no primeiro número da *Revista de Antropofagia* (ANDRADE, 1928). O recorte da
-tese se encerra seis anos antes, na Semana de Arte Moderna. A Antropofagia fica fora do corpus
-de alegorias femininas e entra no argumento como caso teórico de contra-alegoria. A operação
-que propõe, devorar a forma herdada que a alegoria reverenciava, faz da mistura um método.
-Devorar e hibridizar são gestos aparentados. Lido a partir daqui, o ciborgue de Haraway
-aparece como avatar tardio de um gesto que a cultura brasileira já tinha formulado, e a
-contra-alegoria ganha uma genealogia que passa por São Paulo antes de chegar à Califórnia dos
-anos 1980.
+*Manifesto Antropófago* no primeiro número da *Revista de Antropofagia* (ANDRADE, 1928). A
+Antropofagia fica fora do recorte brasileiro da tese, de 1822 a 1922. Entra aqui pela operação que
+propõe. Devorar a forma herdada que a alegoria reverencia faz da mistura um método. Lido a partir de
+São Paulo, o ciborgue de Haraway aparece como parente tardio de um gesto que a cultura brasileira já
+formulara.
 
-### O direito já admite o híbrido
+### A pessoa e a personificação
 
-A contra-alegoria ciborgue encontra apoio num movimento já em curso na teoria do direito. Mika
-Viljanen descreve uma virada ciborgue no imaginário jurídico, em que os sujeitos das
-intervenções do direito passam a ser tratados como organismos cibernéticos, atravessando a
-fronteira entre pessoas e coisas (VILJANEN, 2017). Flora Renz mobiliza a figura de Haraway
-contra a concepção essencialista de personalidade jurídica, que mapeia a pessoa sobre um corpo
-normal e íntegro, e discute casos do direito penal inglês em que essa concepção falha (RENZ,
-2023). Se a pessoa de direito já pode ser pensada como híbrida, a personificação do direito
-também pode.
+Mika Viljanen descreve uma virada ciborgue no imaginário jurídico, em que os sujeitos das
+intervenções do direito passam a ser tratados como organismos cibernéticos, atravessando a fronteira
+entre pessoas e coisas (VILJANEN, 2017). Flora Renz mobiliza a figura de Haraway contra a concepção
+essencialista de personalidade jurídica, que mapeia a pessoa sobre um corpo normal e íntegro, e
+discute casos do direito penal inglês em que essa concepção falha (RENZ, 2023). Se a pessoa de
+direito já pode ser pensada como híbrida, a personificação do direito também pode.
+
+A analogia tem um limite. Uma pessoa pode reclamar a proteção de um direito. A mulher dos 500 réis
+comparece no dispositivo que diz como o Estado deve fazê-la aparecer. Sua presença obrigatória no
+metal nada resolve, por si, sobre a autonomia jurídica das mulheres que o recebiam.
 
 ### Contra-alegorias do presente
 
-As colagens de Wangechi Mutu montam corpos femininos com fragmentos humanos, animais, vegetais
-e maquínicos, e Nicole Smith as lê, com Haraway, como ciborgues feministas (SMITH, 2009). O
-enxerto, que a alegoria escondia sob o mármore, fica à mostra em cada corte. O *glitch
-feminism* de Legacy Russell faz do erro técnico uma recusa do corpo legível e normalizado
-(RUSSELL, 2020). A alegoria desincorpora e obtém um emblema; o *glitch* fragmenta, e o que
-sai é ruído. O xenofeminismo do coletivo Laboria Cuboniks recusa a natureza como fundamento
-normativo e propõe reconfigurá-la (LABORIA CUBONIKS, 2018), o que desmonta o eterno natural
-sobre o qual a alegoria se apoiava.
+As colagens de Wangechi Mutu montam corpos femininos com fragmentos humanos, animais, vegetais e
+maquínicos, e Nicole Smith as lê, com Haraway, como ciborgues feministas (SMITH, 2009). O enxerto
+que a alegoria escondia sob o mármore fica à mostra em cada corte. O *glitch feminism* de Legacy
+Russell faz do erro técnico uma recusa do corpo legível e normalizado (RUSSELL, 2020). A alegoria
+desincorpora e obtém um emblema. O *glitch* fragmenta, e o que sai é ruído. O xenofeminismo do
+coletivo Laboria Cuboniks recusa a natureza como fundamento normativo e propõe reconfigurá-la
+(LABORIA CUBONIKS, 2018), o que desmonta o eterno natural sobre o qual a alegoria se apoiava.
 
-Essa leitura permite uma previsão. Se a hipótese da média estiver certa, essas práticas devem
-atacar primeiro a uniformização facial, que é o lugar da média, e só depois o eixo
-burocrático. A previsão entra em tensão com a seção 2, que localizava os enxertos na
-formalização burocrática, e vale manter a tensão: talvez a alegoria tenha duas camadas de
-máquina, a média que produz o rosto e a burocracia que o carimba, e as contra-alegorias de
-cada época escolham uma delas para devorar. A hipótese cairia se a crítica artística à
-inteligência artificial se concentrasse em autoria e trabalho e deixasse o rosto de lado. A
-rival é que o ruído seja apenas a estética da época, sem endereçamento algum ao rosto de
-Estado.
+Para saber se uma dessas operações atinge a alegoria de Estado, seria preciso identificar, em cada
+obra, o sinal cuja autoridade se volta contra quem o emitiu. A visibilidade do corte pode servir à
+crítica do ideal feminino e deixar intacta a autoridade do emissor. O ruído pode ser uma convenção
+estética. A crítica aos modelos generativos pode dirigir-se à apropriação do trabalho de artistas
+sem tocar na tipificação dos rostos. São razões para conservar o critério mesmo quando ele diminui o
+número de exemplos.
 
-Dar à máquina o que ela não consegue tornar médio seria, nesse quadro, a forma contemporânea
-da devoração antropofágica. O programa é especulativo e deve ser apresentado assim. Ele tem,
-contudo, uma consequência jurídica que vale registrar: se a legitimidade se apoiou durante dois
-séculos num rosto médio e branco que inspirava confiança, as práticas que desfazem a média
-tocam no modo como o poder se faz crer.
+Devorar o *dataset* seria devolver à imagem as escolhas que ela fez desaparecer. Diante da prancha
+de Galton, o gesto começaria pelas mulheres que ficaram fora do círculo.
 
-## 6. O que se pode examinar, e o que fica em aberto
+## 6. A volta ao metal
 
-No corpus, sob as regras vigentes da tese (indicadores lidos um a um, nunca somados, e apenas
-itens com dossiê documentado), as frentes possíveis são estas:
+A leitura de indícios exige saber a que pergunta um vestígio pode responder (GINZBURG, 1989). Em
+1905, a lei encontrou no metal uma figura que já se cunhava com barrete em 1889. Ao nomeá-la, tornou
+possível confrontar o que o gravador fizera com uma descrição que qualquer leitor da lei podia
+consultar. Dos cachos e do queixo, deixou o leitor sem medida.
 
-- a distribuição da uniformização facial por tipo de suporte, comparando suportes seriais
-  (moeda, selo, papel-moeda) e únicos (monumento, pintura), para opor a hipótese da máquina à
-  da doutrina estética;
-- o painel *Zwischenraum* com cabeças alegóricas de 1870 a 1900 e compósitos de Galton;
-- uma amostra datada de rostos sintéticos, fora do corpus da tese, lida qualitativamente ao
-  lado das cabeças alegóricas, com atenção ao que Miller et al. (2023) registraram sobre a
-  branquitude.
+A hipótese de que a reprodução em série acentua a uniformização facial admite um exame mais exigente
+do que dispor numa prancha várias moedas iguais. Cada matriz deve contar uma vez. Havendo dossiês,
+cabe confrontar projetos e provas com as peças correspondentes, observar separadamente o que se
+alterou no perfil, no barrete e na legenda e comparar obras únicas e seriadas de época, escala e
+repertório próximos. Se a mesma impessoalidade já estiver no primeiro desenho e permanecer estável
+nas passagens seguintes, perde força a explicação que atribui à reprodução mecânica o trabalho de
+apagar a singularidade.
 
-A objeção mais séria vem de dentro do argumento. Se a alegoria é ciborgue e o ciborgue também,
-o conceito arrisca perder o fio. O critério da confissão é a resposta que este artigo oferece:
-a diferença entre as duas figuras se mede pela visibilidade do enxerto. Outra objeção é o
-determinismo técnico. A técnica entra aqui como condição de possibilidade, e as explicações
-rivais, a doutrina neoclássica e a convergência independente, permanecem no texto para que o
-leitor possa escolher contra o argumento. Resta a questão de autoria: Haraway, Latour, Galton,
-Quetelet e Kantorowicz entram como operadores de leitura, e os quatro conceitos da tese
-continuam pertencendo a ela.
+No painel ainda por montar para *Mnemosyne Viva*, atlas do projeto, o *Zwischenraum* entre as
+cabeças alegóricas de 1870 a 1900 e as romanas de Galton deve acolher também os instrumentos que as
+fizeram. À fotografia das moedas brasileiras caberão as duas faces. Ao lado delas, o ato de
+aprovação, a descrição legal e o modelo K, cada qual com sua data. Uma série contemporânea de rostos
+sintéticos, identificada por modelo e data de geração, permanecerá fora do corpus histórico. Se o
+parentesco se esgotar na semelhança dos perfis, a convergência independente entre convenções
+artísticas e técnicas de composição continuará a explicá-lo.
 
-O painel ainda não existe. Quando existir, a mulher de pedra e o rosto da tela vão ocupar a
-mesma prancha negra, à maneira das pranchas de Warburg, e será possível ver se a média que os
-produziu deixou marcas comuns, ou se o parentesco estava apenas na leitura.
+A sétima mulher sobreviveu ao defeito que Galton lhe apontou. Uma moeda podia voltar ao fogo. Resta
+encontrar, entre os papéis da Casa da Moeda, uma peça de peso certo que tenha voltado ao fogo por
+causa do rosto.
 
 ---
 
-## Referências *(ABNT NBR 6023:2025; chaves do `references.bib`)*
+## Referências
 
 AMARAL, Tarsila do. **Abaporu**. 1928. 1 original de arte, óleo sobre tela, 85 × 72 cm.
 Acervo do Museu de Arte Latino-Americano de Buenos Aires (MALBA). `@amaral1928abaporu`
@@ -329,13 +411,65 @@ Acervo do Museu de Arte Latino-Americano de Buenos Aires (MALBA). `@amaral1928ab
 ANDRADE, Oswald de. Manifesto antropófago. **Revista de Antropofagia**, São Paulo, ano 1,
 n. 1, p. 3, 7, maio 1928. `@oswald1928`
 
+AS MOEDAS da Republica. **A Federação**, Porto Alegre, ano 6, n. 290, p. 2, 18 dez. 1889. Disponível
+em: <https://hemeroteca-pdf.bn.gov.br/388653/per388653_1889_00290.pdf#page=2>. Acesso em: 1 jan.
+2027. `@federacao1889moedas`
+
+BRASIL. **Decreto nº 54-B, de 13 de dezembro de 1889**. Aprova os desenhos e autoriza a cunhagem de
+moedas de novo tipo. Coleção de Leis, v. 1, p. 244, 1889. Disponível em:
+<https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-54-b-13-dezembro-1889-504306-publicacaooriginal-1-pe.html>.
+Acesso em: 1 jan. 2027. `@brasil1889decreto54b`
+
+BRASIL. **Decreto nº 5.169, de 17 de março de 1904**. Dá regulamento à Casa da Moeda. *Diário
+Oficial da União*, seção 1, p. 1655, 8 abr. 1904. Republicação. Regulamento, arts. 69 a 75 e modelo
+K. Disponível em:
+<https://www2.camara.leg.br/legin/fed/decret/1900-1909/decreto-5169-17-marco-1904-523160-republicacao-107273-pe.html>.
+Acesso em: 1 jan. 2027. `@brasil1904decreto5169`
+
+BRASIL. **Lei nº 1.453, de 30 de dezembro de 1905**. Fixa a despesa geral da República para o
+exercício de 1906 e dá outras providências. Senado Federal, Legislação Federal. Arts. 1º, 30 e 31.
+Disponível em: <https://legis.senado.leg.br/norma/543123/publicacao/15714922>. Acesso em: 1 jan.
+2027. `@brasil1905lei1453`
+
+BRASIL. **Lei nº 1.841, de 31 de dezembro de 1907**. Fixa a despesa geral da República para o
+exercício de 1908 e dá outras providências. Câmara dos Deputados, Legislação Informatizada. Art. 30,
+itens 6º e 7º. Disponível em:
+<https://www2.camara.leg.br/legin/fed/lei/1900-1909/lei-1841-31-dezembro-1907-580736-publicacaooriginal-103582-pl.html>.
+Acesso em: 1 jan. 2027. `@brasil1907lei1841`
+
+CAFFARELLI, Eugenio Vergara. **As moedas do Brasil**: desde o Reino Unido, 1818-2000. 2. ed. São
+Paulo: Edição do autor, 2002. Disponível em:
+<https://www.vergaracaffarelli.it/styled-9/files/2002---as-moedas-do-brasil..pdf>. Acesso em: 1 jan.
+2027. `@caffarelli2002moedas`
+
+DELEGACIA FISCAL DO THESOURO FEDERAL NO ESTADO DO ESPÍRITO SANTO. [Aviso sobre a substituição das
+notas por moedas de prata, de 8 de março de 1907]. **Jornal Official**, Vitória, ano 3, n. 55, p. 2,
+10 mar. 1907. Disponível em:
+<https://hemeroteca-pdf.bn.gov.br/165760/per165760_1907_00055.pdf#page=2>. Acesso em: 1 jan. 2027.
+`@delegaciaes1907troco`
+
+DELEGACIA FISCAL EM FLORIANÓPOLIS. Troco da moeda de prata. **O Dia**, Florianópolis, ano 7, n.
+1823, p. 3, 24 mar. 1907. Edital de 14 de março de 1907. Disponível em:
+<https://hemeroteca-pdf.bn.gov.br/217549/per217549_1907_01823.pdf#page=3>. Acesso em: 1 jan. 2027.
+`@delegaciaflorianopolis1907troco`
+
 GALTON, Francis. Composite portraits, made by combining those of many different persons into
 a single resultant figure. **The Journal of the Anthropological Institute of Great Britain
-and Ireland**, v. 8, p. 132-144, 1879. DOI: 10.2307/2841021.
+and Ireland**, v. 8, p. 132-144, 1879a. DOI: 10.2307/2841021.
 `@galton1879`
+
+GALTON, Francis. Generic images. **Proceedings of the Royal Institution**, London, v. 9, n. 71, p.
+161-170, 1879b. Conferência de 25 abr. 1879. Prancha entre as p. 168 e 169. Disponível em:
+<https://www.galton.org/essays/1870-1879/galton-1879-ri-generic-images.pdf>. Acesso em: 1 jan. 2027.
+`@galton1879generic`
 
 GINZBURG, Carlo. **Mitos, emblemas, sinais**: morfologia e história. Tradução de Federico
 Carotti. São Paulo: Companhia das Letras, 1989. `@ginzburg1989`
+
+GSCHREY, Raul. **Composite portraits**: the photographic construction of composite faces at the
+intersection of science and the arts. 2023. Tese (Doutorado) – Faculty of Social Sciences and
+Cultural Studies, Justus Liebig University Giessen, Giessen, 2023. DOI:
+[10.22029/jlupub-15603](https://doi.org/10.22029/jlupub-15603). `@gschrey2023composite`
 
 HARAWAY, Donna. A manifesto for cyborgs: science, technology, and socialist feminism in the
 1980s. **Socialist Review**, v. 15, n. 2 (n. 80), p. 65-107, mar./abr. 1985. `@haraway1985`
@@ -349,9 +483,28 @@ LABORIA CUBONIKS. **The Xenofeminist Manifesto**: a politics for alienation. Lon
 LATOUR, Bruno. **Nous n'avons jamais été modernes**: essai d'anthropologie symétrique. Paris:
 La Découverte, 1991. `@latour1991`
 
+MCGUIRE, Alexis A. *et al.* AI-generated faces are becoming more trustworthy. **Journal of Vision**,
+v. 26, n. 7, art. 3, 2026. DOI: [10.1167/jov.26.7.3](https://doi.org/10.1167/jov.26.7.3).
+`@mcguire2026faces`
+
 MILLER, Elizabeth J. *et al.* AI hyperrealism: why AI faces are perceived as more real than
 human ones. **Psychological Science**, v. 34, n. 12, p. 1390-1403, 2023. DOI:
 10.1177/09567976231207095. `@miller2023`
+
+MOEDAS DO BRASIL. **500 réis (1889)**: República. [S. l.], [s. d.]a. Coleção Eduardo Rezende.
+Exemplar com data de 1889, anverso e reverso. Disponível em:
+<https://www.moedasdobrasil.com.br/m_catalogo.asp?s=26&xm=185>. Acesso em: 1 jan. 2027.
+`@mdb500reis1889`
+
+MOEDAS DO BRASIL. **500 réis (1906-1912)**: Peso em gramas. [S. l.], [s. d.]b. Coleção Eduardo
+Rezende. Exemplar com data de 1906, anverso e reverso. Disponível em:
+<https://www.moedasdobrasil.com.br/m_catalogo.asp?m=171&s=23>. Acesso em: 1 jan. 2027.
+`@mdb500reis1906`
+
+MOEDAS DO BRASIL. **500 réis (1912)**: Estrelas ligadas. [S. l.], [s. d.]c. Coleção Eduardo Rezende.
+Exemplar com data de 1912, anverso e reverso. Disponível em:
+<https://www.moedasdobrasil.com.br/m_catalogo.asp?m=168&s=22>. Acesso em: 1 jan. 2027.
+`@mdb500reis1912`
 
 NIGHTINGALE, Sophie J.; FARID, Hany. AI-synthesized faces are indistinguishable from real
 faces and more trustworthy. **Proceedings of the National Academy of Sciences**, v. 119, n. 8,
@@ -376,7 +529,11 @@ SOFER, Carmel *et al.* What is typical is good: the influence of face typicality
 trustworthiness. **Psychological Science**, v. 26, n. 1, p. 39-47, 2015. DOI:
 10.1177/0956797614554955. `@sofer2015`
 
-VILJANEN, Mika. A cyborg turn in law? **German Law Journal**, v. 18, n. 5, 2017.
+UNIVERSITY COLLEGE LONDON. **Roman Faces**. London: UCL Special Collections, [188-?]. Galton Papers,
+GALTON/2/8/1/12/3. 8 fotografias. Catálogo da Wellcome Collection. Disponível em:
+<https://wellcomecollection.org/works/tarma5ch>. Acesso em: 1 jan. 2027. `@uclRomanFaces`
+
+VILJANEN, Mika. A cyborg turn in law? **German Law Journal**, v. 18, n. 5, 2017. DOI: 10.1017/S2071832200022331.
 `@viljanen2017`
 
 WARBURG, Aby. **Der Bilderatlas Mnemosyne**. Organização de Martin Warnke. Berlin: Akademie
@@ -385,3 +542,7 @@ Verlag, 2000. `@warburg2000`
 WINCKELMANN, Johann Joachim. **Geschichte der Kunst des Alterthums**. Dresden: Walther, 1764. 2 v.
 Disponível em: https://www.deutschestextarchiv.de/book/show/winckelmann_kunstgeschichte01_1764.
 Acesso em: 22 dez. 2026. `@winckelmann1764`
+
+<!-- Nota editorial. Artigo derivado, com filiação ciberfeminista própria (H1, H2, H7).
+Inventário verbal por indicador e somente para itens com dossiê. DEC-2026-07-28,
+DEC-2026-09-22 e DEC-2026-09-24. Referências em ABNT NBR 6023:2025. -->
