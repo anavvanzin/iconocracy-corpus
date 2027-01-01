@@ -106,9 +106,7 @@ entre objetos. O Zwischenraum, como se verá, é literalmente um vazio composici
 
 Desses três critérios decorre a economia dos oito painéis do Capítulo 9. Eles não esgotam o corpus —
 seria impossível, e o Capítulo 6 já cobre a distribuição completa —, mas selecionam as oito transições
-que melhor demonstram a tese: a gênese fundacional, a Justitia normativa, a domesticação do corpo, a
-falha americana do limiar da dessexualização, a petrificação em pedra e bronze, a balança como
-argumento imperial, a branquitude constitutiva e as fissuras contra-alegóricas. Cada painel é um teorema
+que melhor demonstram a tese: a gênese fundacional, a Justitia normativa, a domesticação do corpo, o impasse norte-americano no limiar da dessexualização, a petrificação em pedra e bronze, a balança como argumento imperial, a branquitude constitutiva e as fissuras contra-alegóricas. Cada painel é um teorema
 visual: uma proposição que a montagem *demonstra* em vez de apenas afirmar.
 
 ### 8.3 O Zwischenraum como princípio estruturante
@@ -125,10 +123,7 @@ Três propriedades definem o Zwischenraum como princípio estruturante, e cada u
 de o painel argumentar. A **primeira** é a *invisibilidade operatória*: a Purificação Clássica só é
 eficaz porque não se dá a ver como escolha — a Semeuse parece ter sempre sido perfil, jamais rosto. O
 painel torna visível essa invisibilidade ao materializá-la como vazio central: o espectador é obrigado a
-*produzir*, no intervalo, a operação que a cultura oficial recalcou. A **segunda** é a *reversibilidade
-truncada*: o Zwischenraum tem direção. Ele conduz do corpo vivo ao corpo-máquina, e a resistência a essa
-direção — o corpo que se recusa a atravessar o intervalo — não o inverte, mas o interrompe, produzindo a
-contra-alegoria. O Painel IV do Capítulo 9 analisa essa interrupção como zona de impasse das alegorias que não cruzam o limiar da dessexualização e sofrem deslocamento relativo para outros suportes. A **terceira** é a *carga jurídica*: o que
+*produzir*, no intervalo, a operação que a cultura oficial recalcou. A **segunda** é a *tensão polar não teleológica*: o *Zwischenraum* não descreve uma lei evolutiva de sentido único do corpo vivo ao corpo-máquina, mas um campo de forças entre vitalidade corporal, contenção institucional e ruptura contra-alegórica. Os painéis dispõem polos contrastantes para tornar legível esse atrito — admitindo coexistências, retornos e inversões entre regimes (cf. Cap. 2, §2.3) —, e não para postular um destino irreversível das formas. O Painel IV do Capítulo 9 analisa essa tensão como zona de impasse das alegorias que não estabilizam a dessexualização num suporte específico e sofrem deslocamento relativo para outros meios. A **terceira** é a *carga jurídica*: o que
 atravessa o intervalo não é uma emoção que retorna, mas um contrato que se reencena. O Nachleben
 iconocrático é a sobrevivência do Contrato Sexual Visual — e, na sua dimensão racializada, do Contrato
 Racial Visual (Cap. 3) — através de cada nova cunhagem. O corpo que reaparece no polo direito do painel

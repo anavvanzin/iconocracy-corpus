@@ -1,6 +1,6 @@
 # CAPÍTULO 6
 
-## ANÁLISE QUANTITATIVA: O PANORAMA ICONOMÉTRICO
+## PANORAMA DESCRITIVO DO CORPUS: GEOMETRIA E LIMITES DO INVENTÁRIO
 
 ---
 
@@ -11,7 +11,7 @@
 
 ### 6.1 Panorama Descritivo: A Geometria do Corpus
 
-A análise quantitativa do corpus ICONOCRACIA permite, em primeira instância, mapear a distribuição espacial, temporal e institucional das alegorias femininas que compõem a base empírica desta tese. O corpus é um catálogo documentado em expansão: o instantâneo de trabalho de setembro de 2026 registra **336 itens**, dos quais 286 com codificação de purificação (o ledger operacional segue aberto até a defesa; as distribuições abaixo referem-se a esse instantâneo, e o recorte anterior de N=145 está documentado em §6.3). Os padrões de concentração corroboram a centralidade do modelo franco-atlântico na cultura jurídica do século XIX.
+O panorama descritivo do corpus ICONOCRACIA permite, em primeira instância, mapear a distribuição espacial, temporal e institucional das alegorias femininas que compõem a base empírica desta tese, declarando com transparência seus denominadores e limites de cobertura. O corpus é um catálogo documentado em expansão: o instantâneo de trabalho de setembro de 2026 registra **336 itens** em `records.jsonl` e **286 linhas** em `purification.jsonl` — das quais **209 contêm observações ordinais não nulas** e **77 registros (26,9%), incluindo 26 de 44 entradas brasileiras nesse arquivo, permanecem zerados como espaços reservados de importação ou migração**, aguardando codificação visual direta (o ledger operacional segue aberto até a defesa; as distribuições abaixo referem-se ao instantâneo de 336 itens, o recorte anterior de N=145 está documentado em §6.3, e nenhum dos seis dossiês bifocais brasileiros do Capítulo 7 depende de pontuações numéricas de `purification.jsonl`). Os padrões de concentração corroboram a centralidade do modelo franco-atlântico na cultura jurídica do século XIX.
 
 #### 6.1.1 Distribuição Geográfica e Institucional
 
@@ -70,10 +70,10 @@ Os valores separados sugerem perguntas sobre formalização burocrática e corpo
 
 ### 6.3 Nota metodológica: o congelamento analítico de N=145
 
-As distribuições deste capítulo referem-se ao instantâneo de trabalho de setembro de 2026: 336 itens no catálogo operacional, dos quais 286 com codificação de purificação. **N=145 designa um recorte anterior e menor** — o congelamento analítico sobre o qual foi conduzida a primeira análise estatística da pesquisa, e sobre o qual se fez o diagnóstico do instrumento descrito no Capítulo 4, §4.6.
+As distribuições deste capítulo referem-se ao instantâneo de trabalho de setembro de 2026: 336 itens no catálogo operacional, com 286 linhas em `purification.jsonl` (209 com observações ordinais não nulas e 77 entradas zeradas de importação pendentes de codificação visual). **N=145 designa um recorte anterior e menor** — o congelamento analítico sobre o qual foi conduzido o primeiro diagnóstico quantitativo exploratório do instrumento, e sobre o qual se realizou a auditoria descrita no Capítulo 4, §4.6.
 
 Esse congelamento não é o tamanho da pesquisa e não deve ser lido como denominador dos percentuais apresentados em §6.1. Ele antecede a incorporação dos itens que elevaram o corpus ao patamar atual e permanece registrado como a etapa em que o instrumento de dez indicadores estava em calibragem. Os demais conjuntos citados na tese seguem a mesma lógica: N=165 designa uma etapa intermediária, N=106 o lote inicial de março de 2026 e N=20 as duas rodadas de recodificação de abril de 2026 (Capítulo 4, §4.6). Nenhum desses números deve ser intercambiado com os 336 itens do instantâneo analítico de 21 de setembro de 2026 (o catálogo operacional alcançou 337 registros com a adição posterior de dezembro de 2026), nem tratado como tamanho definitivo da pesquisa.
 
 A verificação que motivou a separação entre indicadores morfológicos e materiais (Capítulo 4, §4.3) foi feita sobre esse recorte: a *monocromatização*, computada sobre o conjunto, não distinguia os regimes; controlada pelo suporte, distinguia-os com força. O resultado tem estatuto de calibragem interna, não de prova. Ele não é reproduzido aqui como escore agregado, porque a agregação dos dez indicadores foi aposentada como afirmação probatória em 28 de julho de 2026 (Capítulo 4, §4.3).
 
-[^cap6-ledger]: Auditoria do ledger (dezembro de 2026): `data/processed/records.jsonl` soma 337 registros (o registro adicional `dfe19295` corresponde a uma segunda entrada catalográfica de *Alegoria à Lei de 13 de Maio de 1888 (estudo)*, sem codificação de purificação, distinta de `06ffa064`, elevando o Brasil a 73 registros e o rótulo interno `48C51` a 77 ocorrências); o instantâneo analítico de 21 de setembro de 2026 (336 itens; 286 linhas em `purification.jsonl`, incluindo entradas pendentes ou marcadas `vault-import`) permanece o denominador fixo das distribuições de §6.1.
+[^cap6-ledger]: Auditoria do ledger (dezembro de 2026): `data/processed/records.jsonl` soma 337 registros (o registro adicional `dfe19295` corresponde a uma segunda entrada catalográfica de *Alegoria à Lei de 13 de Maio de 1888 (estudo)*, sem codificação de purificação, distinta de `06ffa064`, elevando o Brasil a 73 registros e o rótulo interno `48C51` a 77 ocorrências); o instantâneo analítico de 21 de setembro de 2026 (336 itens em `records.jsonl`; 286 linhas em `purification.jsonl`, das quais 209 com observações ordinais não nulas e 77 entradas zeradas de importação/migração — sendo 26 de 44 entradas brasileiras — pendentes de codificação visual direta) permanece o denominador fixo das distribuições de §6.1. Os seis dossiês bifocais do Capítulo 7 apoiam-se diretamente em diplomas legais, fichas de acervo e exame iconográfico, sem depender dos valores numéricos de `purification.jsonl`.
