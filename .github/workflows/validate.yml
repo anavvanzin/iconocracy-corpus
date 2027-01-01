@@ -9,6 +9,7 @@ on:
       - 'tools/scripts/**'
       - 'companion-data.json'
       - 'requirements.txt'
+      - 'requirements-cloud.txt'
       - '.github/workflows/validate.yml'
   pull_request:
     paths:
@@ -18,6 +19,7 @@ on:
       - 'tools/scripts/**'
       - 'companion-data.json'
       - 'requirements.txt'
+      - 'requirements-cloud.txt'
       - '.github/workflows/validate.yml'
 
 jobs:

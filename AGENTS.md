@@ -22,13 +22,13 @@ python tools/scripts/<script>.py           # always from repo root
 pytest tests/                              # full suite (~24 test files)
 ```
 
-> **Cloud Agent note:** the Cursor Cloud environment has **no conda**. It mirrors CI:
-> system Python 3.12 with dependencies installed via `pip install --user` (user site,
-> auto-imported by `python3`). There is no conda env to activate — run scripts directly
-> with `python tools/scripts/<script>.py` and tests with `python -m pytest tests/`.
-> Console scripts live in `~/.local/bin` (not on PATH), so invoke tools through
-> `python -m <tool>` (e.g. `python -m pytest`). `pandoc` is preinstalled for
-> `make -C vault/tese docx`; full-thesis **PDF** additionally needs a LaTeX/TeX Live install.
+> **Cloud Agent note:** Cursor Cloud has no conda. The install hook uses
+> Python 3.12 with venv support to create `.venv` and install `requirements-cloud.txt`.
+> From the repo root, run `. .venv/bin/activate` in each new shell before using
+> the commands below, or invoke `.venv/bin/python -m pytest tests/` directly.
+> Add shared dependencies to `requirements-cloud.txt`. The full `requirements.txt`
+> includes that file and adds training packages. The hook ensures `pandoc` is
+> available for `make -C vault/tese docx`; full-thesis **PDF** additionally needs a LaTeX/TeX Live install.
 
 ## Essential Commands
 

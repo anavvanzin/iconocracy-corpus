@@ -1,0 +1,3 @@
+{
+  "install": "(command -v pandoc >/dev/null 2>&1 || (sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq pandoc)) && python3 -m venv .venv && .venv/bin/python -m pip install --no-input -r requirements-cloud.txt && (command -v pyenv >/dev/null && pyenv rehash || true) && npm ci --prefix shared --no-audit --no-fund && npm ci --prefix deploy/iconocracia-companion --no-audit --no-fund && npm ci --prefix deploy/tropical-atlas --no-audit --no-fund"
+}
