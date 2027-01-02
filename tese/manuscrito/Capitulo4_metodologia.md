@@ -20,6 +20,8 @@ A resposta proposta por esta tese é uma *iconometria jurídica*: um protocolo d
 
 O desenho metodológico segue, assim, a lógica dos métodos mistos sequenciais explanatórios (CRESWELL; PLANO CLARK, 2018): uma fase quantitativa (codificação e análise estatística do corpus) identifica padrões e anomalias, que são então aprofundados por uma fase qualitativa (iconologia de casos), culminando na montagem warburguiana do Atlas Iconocrático.
 
+Cabe delimitar desde já o alcance dessa sequência. As contagens descrevem o catálogo e indicam problemas de investigação; a sustentação de uma leitura jurídico-política depende da inferência construída sobre as imagens e os documentos. Essa inferência é tratada aqui a partir do paradigma indiciário, que parte de detalhes para reconstruir relações não imediatamente acessíveis [@ginzburg1989]. A §4.5 desenvolve a moldura e fixa o que se exige de cada tipo de afirmação, da descrição de um traço à montagem entre objetos.
+
 ---
 
 ### 4.2 O Protocolo IconoCode: três níveis de análise
@@ -77,7 +79,7 @@ Os 10 indicadores não operam independentemente: eles se agrupam em perfis morfo
 
 #### Regime FUNDACIONAL
 
-Alegorias em momentos constituintes: revoluções, proclamações, rupturas constitucionais. O corpo alegórico é **dinâmico**, **narrativo** e **corporalizado** — a Liberté de Delacroix nas barricadas, a Justiça de Chifflart em voo punitivo (corpus FR-001).
+Alegorias em momentos constituintes: revoluções, proclamações, rupturas constitucionais. O corpo alegórico é **dinâmico**, **narrativo** e **corporalizado** — a Liberté de Delacroix nas barricadas, a Justiça de Chifflart em voo punitivo (corpus FR-001 [VERIFICAR: conferir na reprodução se o voo é de FR-001, *La Justice, la Vengeance et la Vérité*, ou de FR-003, *L'envoyé de la Justice*, cuja figura alada é descrita em §4.2]).
 
 #### Regime NORMATIVO
 
@@ -91,7 +93,7 @@ Um achado inesperado dentro do regime MILITAR: a diferença entre artistas. O ca
 
 #### Contra-alegoria
 
-Imagens que subvertem deliberadamente o repertório alegórico oficial. O corpus inclui 7 itens classificados como contra-alegoria, que operam por três mecanismos distintos:
+Imagens que subvertem deliberadamente o repertório alegórico oficial. O instantâneo de 2026-09-21 registra 15 itens classificados como contra-alegoria. Os casos discutidos a seguir exemplificam três mecanismos distintos:
 
 **Subversão por grotesco.** A *République aimable* de Félicien Rops (FR-005, 1871 [VERIFICAR: o ledger registra FR-005 como normativo — recodificação ou correção pendente]) — uma Marianne irônica, mão na cintura, lorgnette ao rosto — e a *Notre-Dame des colonies* de Jean Veber (FR-022, 1909) — uma Marianne grotescamente obesa, flanqueada por figuras colonizadas emaciadas, parodiando simultaneamente a iconografia republicana e religiosa a serviço da crítica anticolonial. A *Madame Anastasie* de André Gill (FR-031, 1874) personifica a censura como velha de tesoura — inversão deliberada de cada código da Feminilidade de Estado.
 
@@ -196,13 +198,13 @@ O corpus é um catálogo documentado em expansão (337 registros no ledger opera
 | Espanha | 10 | Numista, Europeana |
 | Demais | 18 | Diversos |
 
-A cobertura temporal estende-se de comparadores anteriores ao recorte (o mais antigo do século XIII) a itens do século XXI, com concentração no período 1860–1920; mais de três quartos dos 295 itens datados caem dentro do recorte 1800–2000. A distribuição por regime iconocrático no instantâneo de 2026-09-21 é: fundacional (164), normativo (103), militar (54) e contra-alegoria (15).
+A cobertura temporal estende-se de comparadores anteriores à janela do catálogo, 1800–2000 (o mais antigo do século XIII), a itens do século XXI, com concentração no período 1860–1920. No instantâneo de 2026-09-21, 295 itens têm ano identificado: 228 (77%) pertencem a essa janela e 177 (60%) ao intervalo 1822–1922, dos quais 51 estão catalogados no Brasil. Estes últimos correspondem ao recorte argumentativo definido na Introdução; os demais formam o campo comparativo. A distribuição por regime iconocrático no instantâneo de 2026-09-21 é: fundacional (164), normativo (103), militar (54) e contra-alegoria (15).
 
 ---
 
 ### 4.8 Infraestrutura digital e rastreabilidade
 
-O corpus é mantido em regime de ciência aberta no repositório GitHub `anavvanzin/iconocracy-corpus`, seguindo o princípio de rastreabilidade em três pontos:
+O corpus é mantido em regime de ciência aberta no repositório GitHub `anavvanzin/iconocracy-corpus`, seguindo o princípio de rastreabilidade em três pontos (imagem, nota e registro canônico), a que se soma o registro da codificação:
 
 | Ponto | Localização | Formato |
 |-------|-------------|---------|
