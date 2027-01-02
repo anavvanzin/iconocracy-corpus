@@ -198,7 +198,7 @@ O corpus é um catálogo documentado em expansão (337 registros no ledger opera
 | Espanha | 10 | Numista, Europeana |
 | Demais | 18 | Diversos |
 
-A cobertura temporal estende-se de comparadores anteriores à faixa principal do catálogo, 1800–2000 (o mais antigo do século XIII), a itens do século XXI, com concentração no período 1860–1920. No ledger de dezembro de 2026, 295 itens têm ano identificado: 228 (77%) pertencem a essa faixa e 177 (60%) ao intervalo 1822–1922, dos quais 51 estão catalogados no Brasil. Estes últimos correspondem ao recorte argumentativo definido na Introdução; os demais formam o campo comparativo. A distribuição por regime iconocrático no instantâneo de 2026-09-21 é: fundacional (164), normativo (103), militar (54) e contra-alegoria (15).
+A cobertura temporal estende-se de comparadores anteriores à janela do catálogo, 1800–2000 (o mais antigo do século XIII), a itens do século XXI, com concentração no período 1860–1920. No instantâneo de 2026-09-21, 295 itens têm ano identificado: 228 (77%) pertencem a essa janela e 177 (60%) ao intervalo 1822–1922, dos quais 51 estão catalogados no Brasil. Estes últimos correspondem ao recorte argumentativo definido na Introdução; os demais formam o campo comparativo. A distribuição por regime iconocrático no instantâneo de 2026-09-21 é: fundacional (164), normativo (103), militar (54) e contra-alegoria (15).
 
 ---
 
